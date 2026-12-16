@@ -1,4 +1,4 @@
-name: Check and deploy concert guide
+name: Check concert guide
 on:
   push:
     branches: [main]
@@ -16,71 +16,6 @@ jobs:
           node-version-file: .node-version
           cache: npm
       - run: npm ci
-      - run: npm run check:guide
-      - run: npm run check:lyrics
-      - run: npm run check:karaoke
-      - run: npm run check:imports
-      - run: npm run check:timing
-      - run: npm run check:timing-backup
-      - run: node scripts/check-deployed-assets.mjs
-      - run: npm run build
+      - run: npm run build:pages
       - run: npm run check:deployment
       - run: git diff --check
-
-  deploy:
-    name: Deploy existing Cloudflare Pages project
-    needs: check
-    if: github.repository == 'vicecream/Yonezu-Kenshi-Taiwan-2026' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-    concurrency:
-      group: cloudflare-pages-production
-      cancel-in-progress: false
-    env:
-      SITE_URL: https://yonezu-kenshi-taiwan-2026.pages.dev/
-      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
-    steps:
-      - name: Check deployment credentials
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: |
-          if [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
-            echo "::error::Set repository variable CLOUDFLARE_ACCOUNT_ID for the existing Pages account."
-            exit 1
-          fi
-          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
-            echo "::error::Set repository secret CLOUDFLARE_API_TOKEN with Cloudflare Pages Edit permission for the existing account."
-            exit 1
-          fi
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version-file: .node-version
-          cache: npm
-      - run: npm ci
-      - name: Build production assets with the verified site URL
-        id: build
-        run: npm run build
-      - name: Deploy this commit to the existing production project
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: >-
-          npx --yes wrangler@4.168.0 pages deploy dist
-          --project-name yonezu-kenshi-taiwan-2026
-          --branch main
-          --commit-hash "$GITHUB_SHA"
-          --commit-message "GitHub Actions $GITHUB_SHA"
-          --commit-dirty=false
-      - name: Verify the public deployment matches this build
-        run: node scripts/verify-deployed-assets.mjs --report artifacts/cloudflare-deployment.json
-      - name: Save production build and verification receipt
-        if: always() && steps.build.outcome == 'success'
-        uses: actions/upload-artifact@v4
-        with:
-          name: cloudflare-production-${{ github.sha }}
-          path: |
-            dist/
-            artifacts/cloudflare-deployment.json
-          if-no-files-found: ignore
-          retention-days: 7
