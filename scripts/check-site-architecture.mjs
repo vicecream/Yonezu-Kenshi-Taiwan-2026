@@ -5,7 +5,10 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { EVENT, SITE, SONGS as ALL_SONGS, VISIBLE_SONGS as SONGS } from "../src/data.js";
-import { SONG_LYRICS } from "../src/song-lyrics.js";
+import { SONG_LYRICS as BASE_LYRICS } from "../src/song-lyrics.js";
+import { applyReviewedTiming } from "../src/services/reviewed-timing.js";
+const timing = JSON.parse(await fs.readFile(new URL("../src/generated/review-timing.json", import.meta.url), "utf8"));
+const SONG_LYRICS = BASE_LYRICS.map(song => applyReviewedTiming(song, timing.songs.find(profile => profile.id === song.id)));
 import { songCapabilities } from "../src/song-content.js";
 
 if (!process.argv[2]) throw new Error("Pass the installed Playwright Core ESM entry.");
@@ -222,7 +225,7 @@ try {
       assert.ok(await page.locator("#reading-btn").isEnabled());
       assert.ok(await page.locator(".lyric-jp ruby rt").count() > 0);
       for (const selector of ["#karaoke-btn", "#autoscroll-btn"]) assert.equal(await page.locator(selector).isEnabled(), caps.timed, song.id + ": " + selector);
-      assert.match(await page.locator("#song-content-status").innerText(), /LRC.*待校正/);
+      assert.match(await page.locator("#song-content-status").innerText(), /逐字試播.*待聽校/);
       assert.deepEqual(await page.locator(".lyric-line").evaluateAll(rows => rows.map(row => Number(row.dataset.time))), content.lyrics.map(row => row.time));
       assert.ok(await page.locator("#japanese-toggle").isEnabled());
       assert.ok(await page.locator("#chinese-toggle").isEnabled());
@@ -413,6 +416,7 @@ try {
         await offlinePage.waitForFunction(({title,count}) => document.getElementById("song-page-heading")?.textContent === title && document.querySelectorAll("#song-sheet-list > li").length === count, {title:song.title,count:SONGS.length});
         const content = SONG_LYRICS.find(item => item.id === song.id);
         await offlinePage.waitForFunction(() => document.getElementById("reading-btn")?.disabled === false);
+        assert.equal(await offlinePage.locator('.lyric-line[data-karaoke-source="review-word"]').count(), content.reviewedKaraoke.lines.filter(line => line.words).length, song.id + ": offline word clocks");
         if (await offlinePage.locator("#app-banner.offline.show").isVisible()) {
           await offlinePage.locator("#app-banner-close").click({ noWaitAfter: true });
         }

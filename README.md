@@ -4,7 +4,7 @@
 
 [正式網站](https://yonezu-kenshi-taiwan-2026.pages.dev/) · [專案儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [主辦專頁](https://yk2026.abigart.com/?lang=zh) · [藝人官方網站](https://reissuerecords.net/)
 
-目前來源版本為 **3.1.0**，本次發布內容見 [PR #8](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/8) 與[更新紀錄](CHANGELOG.md)。[正式網站](https://yonezu-kenshi-taiwan-2026.pages.dev/)已連接 Cloudflare Pages 原生 GitHub 整合；main 推送後，Cloudflare 執行含驗證的建置並發布 dist，GitHub Actions 另外執行檢查。設定與部署核對方式見[部署指南](CLOUDFLARE_DEPLOY.md)。
+目前來源版本為 **3.2.0**，本次發布內容見 [PR #9](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/9) 與[更新紀錄](CHANGELOG.md)。[正式網站](https://yonezu-kenshi-taiwan-2026.pages.dev/)已連接 Cloudflare Pages 原生 GitHub 整合；main 推送後，Cloudflare 執行含驗證的建置並發布 dist，GitHub Actions 另外執行檢查。設定與部署核對方式見[部署指南](CLOUDFLARE_DEPLOY.md)。
 
 ## 文件導覽
 
@@ -66,6 +66,7 @@ Node 設定見 `.node-version`；CI 直接讀取該檔。可額外傳入外部�
 | `src/show-time.js` | 台灣日期、選定場次、倒數及當日行程狀態 |
 | `src/song-metadata.js` | 28 首固定 ID、名稱、專輯、來源、別名與影片 |
 | `src/song-lyrics.js` | 延後載入的原文、翻譯、時間及逐首出處 |
+| `src/generated/review-timing.json`、`src/services/reviewed-timing.js` | 正式播放器使用的校對時間快照及套用規則 |
 | `src/song-content.js` | 原文、翻譯、讀音及同步功能是否可用 |
 | `furigana.js`、`src/furigana-corrections.js` | 逐行參考假名、羅馬拼音與全文修正 |
 | `lyrics/readings/overrides.json`、`scripts/generate-readings.mjs` | 詞彙讀音修正及本地產生工具 |
@@ -81,7 +82,9 @@ Node 設定見 `.node-version`；CI 直接讀取該檔。可額外傳入外部�
 
 ## 離線與發布
 
-先在線上開啟正式建置，等待 Service Worker 快取完成。已快取的程式、活動資訊、圖片及已匯入的本地歌詞可離線閱讀；影片與外部網站需要網路。
+先在線上開啟正式建置，等待 Service Worker 快取完成。已快取的程式、活動資訊、圖片、歌詞及卡拉 OK 時間可離線載入；影片與外部網站需要網路。
+
+正式播放器優先使用目前保存的 26 首校對快照：864 句可逐字試播，157 句維持逐句同步，仍待逐字聽校。首次使用預設開啟高亮，振り仮名與羅馬拼音共用實際時間；原始 LRC 秒數保留供校對。更新方式見[發布校對資料](lyrics/timing-review/README.md#更新正式播放器)。
 
 瀏覽器偏好、時間來源與 SW 使用 `yonezu-` 命名空間。建置僅複製 `src/data.js` 活動欄位指定的本地圖片，不整批複製圖片資料夾。保留 `public/assets/` 相容資產，但不將其加入新版本的預快取；歷史封存不進入建置輸出。
 

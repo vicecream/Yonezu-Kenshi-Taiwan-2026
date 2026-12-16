@@ -1,14 +1,14 @@
 {
   "name": "yonezu-kenshi-taipei-2026-guide",
   "private": true,
-  "version": "3.1.0",
+  "version": "3.2.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "check:lyrics": "node scripts/check-romaji.mjs",
     "check:karaoke": "node scripts/check-karaoke-alignment.mjs",
     "build": "vite build",
-    "build:pages": "npm run check:guide && npm run check:lyrics && npm run check:karaoke && npm run check:imports && npm run check:timing && npm run check:timing-backup && node scripts/check-deployed-assets.mjs && npm run build",
+    "build:pages": "npm run check:guide && npm run check:lyrics && npm run check:karaoke && npm run check:imports && npm run check:timing && npm run check:timing-backup && npm run check:public-karaoke && node scripts/check-deployed-assets.mjs && npm run build",
     "preview": "vite preview",
     "check:guide": "node scripts/check-guide.mjs",
     "check:imports": "node scripts/check-lyrics-import.mjs && node scripts/check-song-translations.mjs",
@@ -16,6 +16,8 @@
     "timing:review": "node tools/timing-review/server.mjs",
     "timing:export": "node scripts/export-timing-review.mjs",
     "timing:backup": "node scripts/backup-timing-review.mjs",
+    "timing:publish": "npm run timing:backup && node scripts/prepare-public-karaoke.mjs",
+    "check:public-karaoke": "node scripts/prepare-public-karaoke.mjs --check && node scripts/check-public-karaoke.mjs",
     "check:timing-backup": "node scripts/backup-timing-review.mjs --check",
     "check:timing": "node scripts/check-timing-review.mjs",
     "check:timing-candidates": "node scripts/check-timing-candidates.mjs"

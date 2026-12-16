@@ -2,6 +2,14 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
+## [**v3.2.0**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/939d60b29476cd03c0a3878fb87cd9e4835f9403)
+
+2026-12-17 正式播放器接入本機校對的逐字卡拉 OK 資料，採 MINOR 升版。
+
+- [PR #9](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/9)：將目前保存的 26 首、1,021 句校對時間接入正式歌曲頁，包含〈メランコリーキッチン〉；句子跟隨與點句跳轉優先使用修改後的起訖，864 句提供逐字高亮，157 句缺漏或待修而維持逐句同步。
+- [PR #9](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/9)：首次使用預設開啟卡拉 OK，保留手動關閉偏好；振り仮名、羅馬拼音及並列模式共用實際字詞區間，支援倒退、暫停及間奏清除，不平均補造缺少的字詞秒數，仍明示待逐字聽校。
+- [PR #9](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/9)：同步納入〈Flamingo〉與〈IRIS OUT〉最新保存的修正，新增正式播放快照產生與一致性驗證；保留完整校對備份，播放資料可隨網站快取離線載入，Cloudflare 建置會阻擋過期快照。
+
 ## [**v3.1.0**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/5a05bf7c7067f822fc105027f7d5c2b971ad7bd3)
 
 2026-11-27 新增全曲參考讀音及本機逐句／逐字校對功能，採 MINOR 升版。正式網站與 GitHub 來源分別發布及驗收。

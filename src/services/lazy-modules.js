@@ -1,3 +1,5 @@
+import { applyReviewedTiming } from "./reviewed-timing.js";
+
 let furiganaPromise = null;
 let karaokeSourcesPromise = null;
 let songLyricsPromise = null;
@@ -6,8 +8,13 @@ let correctionsPromise = null;
 
 export function loadSongLyrics(){
   if (!songLyricsPromise){
-    songLyricsPromise = import("../song-lyrics.js")
-      .then(({ SONG_LYRICS }) => new Map(SONG_LYRICS.map(song => [song.id, song])))
+    songLyricsPromise = Promise.all([
+      import("../song-lyrics.js"),
+      import("../generated/review-timing.json"),
+    ])
+      .then(([{ SONG_LYRICS }, { default: timing }]) =>
+        new Map(SONG_LYRICS.map(song => [song.id,
+          applyReviewedTiming(song, timing.songs.find(profile => profile.id === song.id))])))
       .catch((error) => {
         songLyricsPromise = null;
         throw error;

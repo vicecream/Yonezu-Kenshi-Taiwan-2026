@@ -2,6 +2,8 @@
 
 [目前卡拉 OK 與人工校對完整備份](timing-review/README.md)包含 26 首目前保存的句子起訖、字詞時間、備註與通過紀錄，可從 GitHub 取得後匯入本機校對頁接續；自動候選仍維持待聽校。
 
+正式播放器已接入播放用校對快照：優先採用保存的句子起訖，864 句提供逐字高亮，缺漏或待修句子維持逐句同步。後續更新執行 `npm run timing:publish` 再提交、部署；詳見[更新正式播放器](timing-review/README.md#更新正式播放器)。
+
 需要逐句核對影片起訖或整理卡拉 OK 字詞時間時，可用[本機時間軸校對網頁](../docs/timing-review.md)，選句後即可聽校。[初步對照 CSV／JSON](../artifacts/timing-review/README.md) 由現有 26 首、1,021 句與音訊候選產生，已補回 1,003 句原始 JSON 句尾；人工修正另外保存，模型秒數仍待逐句實聽。
 
 [專案說明](../README.md) · [28 首來源與 ID](../docs/lyric-sources.md) · [匯入步驟](../docs/karaoke-import.md)

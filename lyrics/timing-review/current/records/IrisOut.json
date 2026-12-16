@@ -1,5 +1,5 @@
 {
-  "revision": "1b4c441d-6656-42c2-bc6e-e139561d91c0",
+  "revision": "1cda99f4-e7f9-444e-839d-b92e6ea30a19",
   "draft": {
     "format": "yonezu-timing-review-v1",
     "songId": "IrisOut",
@@ -1909,55 +1909,61 @@
             "text": "ア",
             "reading": "ア",
             "start": 44.962,
-            "end": 45.07,
+            "end": 45.27,
             "score": 0.0011
           },
           {
             "text": "イ",
             "reading": "イ",
-            "start": 44.623,
-            "end": 44.642,
+            "start": 45.27,
+            "end": 45.48,
             "score": 0
           },
           {
             "text": "リ",
             "reading": "リ",
-            "start": 44.862,
-            "end": 44.883,
+            "start": 45.48,
+            "end": 45.73,
             "score": 0
           },
           {
             "text": "ス",
             "reading": "ス",
-            "start": 45.123,
-            "end": 45.142,
+            "start": 45.73,
+            "end": 45.89,
             "score": 0.0018
           },
           {
             "text": "ア",
             "reading": "ア",
-            "start": 45.263,
-            "end": 45.282,
+            "start": 45.89,
+            "end": 45.98,
             "score": 0.0061
           },
           {
             "text": "ウ",
             "reading": "ウ",
-            "start": 45.383,
-            "end": 45.403,
+            "start": 45.93,
+            "end": 46.18,
             "score": 0.0001
           },
           {
             "text": "ト",
             "reading": "ト",
-            "start": 45.483,
-            "end": 45.502,
+            "start": 46.18,
+            "end": 46.302,
             "score": 0.0019
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "1127CHI",
+          "reviewedAt": "2026-12-16T16:17:45.728Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[44.962,46.302,[[\"ア\",44.962,45.27],[\"イ\",45.27,45.48],[\"リ\",45.48,45.73],[\"ス\",45.73,45.89],[\"ア\",45.89,45.98],[\"ウ\",45.93,46.18],[\"ト\",46.18,46.302]]]"
         },
         "candidateFlags": [
           "low-average-model-score",
@@ -5196,110 +5202,116 @@
           }
         ],
         "start": 99.612,
-        "end": 101.752,
+        "end": 101.852,
         "words": [
           {
             "text": "頸動脈",
             "reading": "けいどうみゃく",
-            "start": 98.552,
-            "end": 99.312,
+            "start": 99.612,
+            "end": 100.5,
             "score": 0.0012
           },
           {
             "text": "か",
             "reading": "か",
-            "start": 99.373,
-            "end": 99.392,
+            "start": 100.5,
+            "end": 100.61,
             "score": 0.0002
           },
           {
             "text": "ら",
             "reading": "ら",
-            "start": 99.472,
-            "end": 99.493,
+            "start": 100.61,
+            "end": 100.7,
             "score": 0.0005
           },
           {
             "text": "ア",
             "reading": "ア",
-            "start": 99.573,
-            "end": 99.593,
+            "start": 100.7,
+            "end": 100.75,
             "score": 0.0027
           },
           {
             "text": "イ",
             "reading": "イ",
-            "start": 99.713,
-            "end": 99.733,
+            "start": 100.75,
+            "end": 100.84,
             "score": 0.0001
           },
           {
             "text": "ラ",
             "reading": "ラ",
-            "start": 99.832,
-            "end": 99.853,
+            "start": 100.84,
+            "end": 100.9,
             "score": 0.2558
           },
           {
             "text": "ブ",
             "reading": "ブ",
-            "start": 99.933,
-            "end": 99.953,
+            "start": 100.9,
+            "end": 100.99,
             "score": 0
           },
           {
             "text": "ユ",
             "reading": "ユ",
-            "start": 100.172,
-            "end": 100.192,
+            "start": 100.99,
+            "end": 101.02,
             "score": 0
           },
           {
             "text": "ー",
             "reading": "ー",
-            "start": 100.252,
-            "end": 100.272,
+            "start": 101.02,
+            "end": 101.19,
             "score": 0.0794
           },
           {
             "text": "が",
             "reading": "が",
-            "start": 100.832,
-            "end": 100.853,
+            "start": 101.19,
+            "end": 101.36,
             "score": 0.1278
           },
           {
             "text": "噴",
             "reading": "ふ",
-            "start": 101.093,
-            "end": 101.112,
+            "start": 101.36,
+            "end": 101.52,
             "score": 0.0721
           },
           {
             "text": "き",
             "reading": "き",
-            "start": 101.493,
-            "end": 101.513,
+            "start": 101.52,
+            "end": 101.61,
             "score": 0.1447
           },
           {
             "text": "出",
             "reading": "で",
-            "start": 101.612,
-            "end": 101.632,
+            "start": 101.61,
+            "end": 101.8,
             "score": 0.0004
           },
           {
             "text": "て",
             "reading": "て",
-            "start": 101.733,
-            "end": 101.752,
+            "start": 101.8,
+            "end": 101.852,
             "score": 0.0145
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "1127CHI",
+          "reviewedAt": "2026-12-16T16:27:58.413Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[99.612,101.852,[[\"頸動脈\",99.612,100.5],[\"か\",100.5,100.61],[\"ら\",100.61,100.7],[\"ア\",100.7,100.75],[\"イ\",100.75,100.84],[\"ラ\",100.84,100.9],[\"ブ\",100.9,100.99],[\"ユ\",100.99,101.02],[\"ー\",101.02,101.19],[\"が\",101.19,101.36],[\"噴\",101.36,101.52],[\"き\",101.52,101.61],[\"出\",101.61,101.8],[\"て\",101.8,101.852]]]"
         },
         "candidateFlags": [
           "analysis-window-edge",
@@ -6696,36 +6708,66 @@
           }
         ],
         "start": 135.53,
-        "end": null,
+        "end": 139.178,
         "words": [
           {
             "text": "Darlin",
             "reading": "Darlin",
-            "start": null,
-            "end": null
+            "start": 135.53,
+            "end": 136.79,
+            "score": 0.5479
           },
           {
             "text": "darlin",
             "reading": "darlin",
-            "start": null,
-            "end": null
+            "start": 136.79,
+            "end": 137.65,
+            "score": 0.8602
           },
           {
             "text": "darlin",
             "reading": "darlin",
-            "start": null,
-            "end": null
+            "start": 137.65,
+            "end": 138.57,
+            "score": 0.9671
           },
           {
             "text": "darlin",
             "reading": "darlin",
-            "start": null,
-            "end": null
+            "start": 138.57,
+            "end": 139.07,
+            "score": 0.8695
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "1127CHI",
+          "reviewedAt": "2026-12-16T16:29:45.579Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[135.53,139.178,[[\"Darlin\",135.53,136.79],[\"darlin\",136.79,137.65],[\"darlin\",137.65,138.57],[\"darlin\",138.57,139.07]]]"
+        },
+        "candidateFlags": [
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "line-realign-OxkLxU",
+          "generatedAt": "2026-12-16T16:28:54.120Z",
+          "rangeStart": 135.53,
+          "rangeEnd": 139.178,
+          "sourceFingerprint": "f29fc3812305537430215b4895a04e749b4f5e0100922d74576a02f8948ce138",
+          "audioSha256": "427cc8ee24940cb88f8ebd36703f231c7ea4a3e19598a4b87b16bba2e1c470c5",
+          "alignmentAudioSha256": "f16f62cd2072db9b5cc94d2d2fdd7e434ce0efd8f3defb258e2a3fa1fd661ad2",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
         }
       }
     ]

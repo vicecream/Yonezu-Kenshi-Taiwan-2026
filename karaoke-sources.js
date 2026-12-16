@@ -882,7 +882,7 @@
      reference units.  The readings are kept as separate units while they
      are transliterated as one stream, so さと + っ + て becomes satotte and
      the resulting word spans all three Japanese timings. */
-  function mapUnitsToReferenceTimings(unitTexts, referenceTexts, referenceTimings) {
+  function mapUnitsToReferenceTimings(unitTexts, referenceTexts, referenceTimings, { fillMissing = true } = {}) {
     const chars = referenceRomajiChars(referenceTexts);
     const text = chars.map(entry => entry.char).join("");
     const out = [];
@@ -946,7 +946,9 @@
       }
       const timing = {
         start: Number(firstTiming.start),
-        end: Math.max(Number(firstTiming.start) + 0.04, Number(lastTiming.end)),
+        end: fillMissing ? Math.max(Number(firstTiming.start) + 0.04, Number(lastTiming.end))
+          : Math.max(...chars.slice(match.position, match.position + match.matchedValue.length)
+            .map(entry => referenceTimings[entry.referenceIndex]?.end).filter(Number.isFinite)),
       };
       out.push(timing);
       if (consumed === 2) out.push({ ...timing });
@@ -955,7 +957,8 @@
       unitIndex += consumed - 1;
     }
 
-    const filled = fillUnmatchedReferenceTimings(unitTexts, out, referenceTimings);
+    const filled = fillMissing ? fillUnmatchedReferenceTimings(unitTexts, out, referenceTimings)
+      : { timings: out, total: units.length };
     return {
       timings: filled.timings,
       matched,

@@ -1128,56 +1128,56 @@
         }
       ],
       "start": 45.53,
-      "end": 49.15,
+      "end": 49.05,
       "words": [
         {
           "text": "薄",
           "reading": "うす",
           "start": 45.53,
-          "end": 46.01,
-          "score": 0.3663
+          "end": 45.99,
+          "score": 0.3732
         },
         {
           "text": "ら",
           "reading": "ら",
-          "start": 46.01,
+          "start": 45.99,
           "end": 46.45,
-          "score": 0.8065
+          "score": 0.8069
         },
         {
           "text": "寒",
           "reading": "さむ",
           "start": 46.45,
           "end": 46.79,
-          "score": 0.4878
+          "score": 0.4826
         },
         {
           "text": "い",
           "reading": "い",
           "start": 46.79,
-          "end": 47.69,
-          "score": 0.9021
+          "end": 47.71,
+          "score": 0.9032
         },
         {
           "text": "笑",
           "reading": "え",
-          "start": 47.69,
+          "start": 47.71,
           "end": 47.97,
-          "score": 0.0091
+          "score": 0.0084
         },
         {
           "text": "み",
           "reading": "み",
           "start": 47.97,
-          "end": 48.39,
-          "score": 0.921
+          "end": 48.35,
+          "score": 0.9181
         },
         {
           "text": "に",
           "reading": "に",
-          "start": 48.39,
-          "end": 49.13,
-          "score": 0.0495
+          "start": 48.35,
+          "end": 49.05,
+          "score": 0.0681
         }
       ],
       "review": {
@@ -1185,10 +1185,10 @@
         "note": "",
         "level": "line",
         "reviewer": "1127CHI",
-        "reviewedAt": "2026-11-26T16:05:00.336Z",
+        "reviewedAt": "2026-12-16T16:42:18.475Z",
         "listened": true,
         "mediaIdentity": "youtube",
-        "timingSignature": "[45.53,49.15,[[\"薄\",45.53,46.01],[\"ら\",46.01,46.45],[\"寒\",46.45,46.79],[\"い\",46.79,47.69],[\"笑\",47.69,47.97],[\"み\",47.97,48.39],[\"に\",48.39,49.13]]]"
+        "timingSignature": "[45.53,49.05,[[\"薄\",45.53,45.99],[\"ら\",45.99,46.45],[\"寒\",46.45,46.79],[\"い\",46.79,47.71],[\"笑\",47.71,47.97],[\"み\",47.97,48.35],[\"に\",48.35,49.05]]]"
       },
       "candidateFlags": [
         "low-model-score"
@@ -1196,10 +1196,10 @@
       "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
       "wordAlignment": {
         "backend": "whisper",
-        "runId": "batch-realign-2026-11-27T07-15-51-877Z",
-        "generatedAt": "2026-11-27T07:34:52.142Z",
+        "runId": "line-realign-ls13K3",
+        "generatedAt": "2026-12-16T16:37:55.978Z",
         "rangeStart": 45.53,
-        "rangeEnd": 49.15,
+        "rangeEnd": 49.05,
         "sourceFingerprint": "7f47fa752a7fa2b473d9844264ecd34743cfda0699bac9126b3caf6ebaeda164",
         "audioSha256": "1b8304fc66d74236449ef9c3c8ba8ab0512750103ed238de854f4a3d9a921cd3",
         "alignmentAudioSha256": "14e2206754386d36aaac73454ddb417c8a571fe63d749d7f21047b90ea8049a7",
@@ -1279,92 +1279,92 @@
           "reading": "ゴ"
         }
       ],
-      "start": 49.15,
+      "start": 49.05,
       "end": 52.86,
       "words": [
         {
           "text": "あ",
           "reading": "あ",
-          "start": null,
-          "end": null
+          "start": 49.05,
+          "end": 49.5
         },
         {
           "text": "な",
           "reading": "な",
-          "start": null,
-          "end": null
+          "start": 49.5,
+          "end": 49.71
         },
         {
           "text": "た",
           "reading": "た",
-          "start": null,
-          "end": null
+          "start": 49.71,
+          "end": 49.93
         },
         {
           "text": "ふ",
           "reading": "ふ",
-          "start": null,
-          "end": null
+          "start": 49.93,
+          "end": 50.3
         },
         {
           "text": "ら",
           "reading": "ら",
-          "start": null,
-          "end": null
+          "start": 50.3,
+          "end": 50.52
         },
         {
           "text": "ふ",
           "reading": "ふ",
-          "start": null,
-          "end": null
+          "start": 50.52,
+          "end": 50.76
         },
         {
           "text": "ら",
           "reading": "ら",
-          "start": null,
-          "end": null
+          "start": 50.76,
+          "end": 50.92
         },
         {
           "text": "ふ",
           "reading": "ふ",
-          "start": null,
-          "end": null
+          "start": 50.92,
+          "end": 51.29
         },
         {
           "text": "ら",
           "reading": "ら",
-          "start": null,
-          "end": null
+          "start": 51.29,
+          "end": 51.45
         },
         {
           "text": "フ",
           "reading": "フ",
-          "start": null,
-          "end": null
+          "start": 51.45,
+          "end": 51.73
         },
         {
           "text": "ラ",
           "reading": "ラ",
-          "start": null,
-          "end": null
+          "start": 51.73,
+          "end": 51.9
         },
         {
           "text": "ミ",
           "reading": "ミ",
-          "start": null,
-          "end": null
+          "start": 51.9,
+          "end": 52.2
         },
         {
           "text": "ン",
           "reading": "ン",
-          "start": null,
-          "end": null
+          "start": 52.2,
+          "end": 52.58
         },
         {
           "text": "ゴ",
           "reading": "ゴ",
-          "start": null,
-          "end": null
+          "start": 52.58,
+          "end": 52.86
         }
       ],
       "review": {
@@ -1372,10 +1372,10 @@
         "note": "",
         "level": "line",
         "reviewer": "1127CHI",
-        "reviewedAt": "2026-11-26T16:05:26.685Z",
+        "reviewedAt": "2026-12-16T17:00:16.581Z",
         "listened": true,
         "mediaIdentity": "youtube",
-        "timingSignature": "[49.15,52.86,[[\"あ\",null,null],[\"な\",null,null],[\"た\",null,null],[\"ふ\",null,null],[\"ら\",null,null],[\"ふ\",null,null],[\"ら\",null,null],[\"ふ\",null,null],[\"ら\",null,null],[\"フ\",null,null],[\"ラ\",null,null],[\"ミ\",null,null],[\"ン\",null,null],[\"ゴ\",null,null]]]"
+        "timingSignature": "[49.05,52.86,[[\"あ\",49.05,49.5],[\"な\",49.5,49.71],[\"た\",49.71,49.93],[\"ふ\",49.93,50.3],[\"ら\",50.3,50.52],[\"ふ\",50.52,50.76],[\"ら\",50.76,50.92],[\"ふ\",50.92,51.29],[\"ら\",51.29,51.45],[\"フ\",51.45,51.73],[\"ラ\",51.73,51.9],[\"ミ\",51.9,52.2],[\"ン\",52.2,52.58],[\"ゴ\",52.58,52.86]]]"
       }
     },
     {
@@ -1456,103 +1456,97 @@
         {
           "text": "鮮",
           "reading": "あざ",
-          "start": null,
-          "end": null
+          "start": 52.86,
+          "end": 53.36
         },
         {
           "text": "や",
           "reading": "や",
-          "start": null,
-          "end": null
+          "start": 53.36,
+          "end": 53.63
         },
         {
           "text": "か",
           "reading": "か",
-          "start": null,
-          "end": null
+          "start": 53.63,
+          "end": 53.84
         },
         {
           "text": "な",
           "reading": "な",
-          "start": null,
-          "end": null
+          "start": 53.84,
+          "end": 54.12
         },
         {
           "text": "ふ",
           "reading": "ふ",
-          "start": null,
-          "end": null
+          "start": 54.12,
+          "end": 54.37
         },
         {
           "text": "ら",
           "reading": "ら",
-          "start": null,
-          "end": null
+          "start": 54.37,
+          "end": 54.52
         },
         {
           "text": "ふ",
           "reading": "ふ",
-          "start": null,
-          "end": null
+          "start": 54.52,
+          "end": 54.77
         },
         {
           "text": "ら",
           "reading": "ら",
-          "start": null,
-          "end": null
+          "start": 54.77,
+          "end": 54.94
         },
         {
           "text": "ふ",
           "reading": "ふ",
-          "start": null,
-          "end": null
+          "start": 54.94,
+          "end": 55.27
         },
         {
           "text": "ら",
           "reading": "ら",
-          "start": null,
-          "end": null
+          "start": 55.27,
+          "end": 55.42
         },
         {
           "text": "フ",
           "reading": "フ",
-          "start": null,
-          "end": null
+          "start": 55.42,
+          "end": 55.97
         },
         {
           "text": "ラ",
           "reading": "ラ",
-          "start": null,
-          "end": null
+          "start": 55.97,
+          "end": 56.24
         },
         {
           "text": "ミ",
           "reading": "ミ",
-          "start": null,
-          "end": null
+          "start": 56.24,
+          "end": 56.54
         },
         {
           "text": "ン",
           "reading": "ン",
-          "start": null,
-          "end": null
+          "start": 56.54,
+          "end": 56.82
         },
         {
           "text": "ゴ",
           "reading": "ゴ",
-          "start": null,
-          "end": null
+          "start": 56.82,
+          "end": 57.07
         }
       ],
       "review": {
-        "status": "passed",
-        "note": "",
-        "level": "line",
-        "reviewer": "1127CHI",
-        "reviewedAt": "2026-11-26T16:06:14.462Z",
-        "listened": true,
-        "mediaIdentity": "youtube",
-        "timingSignature": "[52.86,57.07,[[\"鮮\",null,null],[\"や\",null,null],[\"か\",null,null],[\"な\",null,null],[\"ふ\",null,null],[\"ら\",null,null],[\"ふ\",null,null],[\"ら\",null,null],[\"ふ\",null,null],[\"ら\",null,null],[\"フ\",null,null],[\"ラ\",null,null],[\"ミ\",null,null],[\"ン\",null,null],[\"ゴ\",null,null]]]"
+        "status": "pending",
+        "note": ""
       }
     },
     {
@@ -3366,7 +3360,7 @@
         {
           "text": "そ",
           "reading": "そ",
-          "start": null,
+          "start": 112.2,
           "end": null
         },
         {
@@ -3432,31 +3426,25 @@
         {
           "text": "ミ",
           "reading": "ミ",
-          "start": null,
-          "end": null
+          "start": 115.2,
+          "end": 115.5
         },
         {
           "text": "ン",
           "reading": "ン",
-          "start": null,
-          "end": null
+          "start": 115.5,
+          "end": 115.77
         },
         {
           "text": "ゴ",
           "reading": "ゴ",
-          "start": null,
-          "end": null
+          "start": 115.77,
+          "end": 116
         }
       ],
       "review": {
-        "status": "passed",
-        "note": "",
-        "level": "line",
-        "reviewer": "1127CHI",
-        "reviewedAt": "2026-11-26T16:12:52.139Z",
-        "listened": true,
-        "mediaIdentity": "youtube",
-        "timingSignature": "[112.2,116,[[\"そ\",null,null],[\"れ\",null,null],[\"は\",null,null],[\"ふ\",null,null],[\"ら\",null,null],[\"ふ\",null,null],[\"ら\",null,null],[\"ふ\",null,null],[\"ら\",null,null],[\"フ\",null,null],[\"ラ\",null,null],[\"ミ\",null,null],[\"ン\",null,null],[\"ゴ\",null,null]]]"
+        "status": "pending",
+        "note": ""
       }
     },
     {

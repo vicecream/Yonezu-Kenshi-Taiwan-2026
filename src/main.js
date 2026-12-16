@@ -30,6 +30,7 @@ import { loadFurigana, loadKaraokeSources, loadSongLyrics } from "./services/laz
 import { loadJapaneseFontSubset } from "./services/japanese-font.js";
 import { store } from "./services/storage.js";
 import { createDocumentPip } from "./document-pip.js";
+import { mapReviewedUnits, measuredProgress } from "./services/reviewed-timing.js";
 
 const appBaseUrl = import.meta.env?.BASE_URL || "./";
 
@@ -50,8 +51,8 @@ let showJapanese = store("yonezu-show-japanese") !== "0";
 let showChinese = store("yonezu-show-chinese") !== "0";
 const chantVersion = "jp";
 let chantNotesExpanded = false;
-// 卡拉OK 預設關閉；若使用者曾手動選擇，則沿用保存的設定。
-let karaokeEnabled = store("yonezu-karaoke") === "1";
+// 卡拉 OK 預設開啟；若使用者曾手動關閉，則沿用保存的設定。
+let karaokeEnabled = store("yonezu-karaoke") !== "0";
 let lastActiveIdx = -1;
 let karaokeActiveLine = null;
 let karaokeTiming = null;       // 對齊到目前 YouTube 影片的真實逐字時間
@@ -78,7 +79,7 @@ window.addEventListener("load", ()=> window.setTimeout(attachManifest, 8000), { 
 const SYNC_INTERVAL_MS   = 100;
 
 /* 畫面版本用於辨識裝置快取；須與 sw.js 的 CACHE_VERSION 一致。 */
-const BUILD = "v3.1.0";
+const BUILD = "v3.2.0";
 
 const CC_BY_NC_SA_URL = "https://creativecommons.org/licenses/by-nc-sa/4.0/";
 
@@ -1775,12 +1776,13 @@ function updateSongContentUi(song){
   page.classList.toggle("untimed-lyrics", !caps.timed);
   const status = document.getElementById("song-content-status");
   const preview = song.timingStatus === "preview";
-  status.innerHTML = `<p>${caps.hasOriginal ? (song.lyricsStatus === "partial" ? "原文歌詞部分整理" : song.lyricsStatus === "imported" ? "原文歌詞已匯入" : "原文歌詞已整理") : "原文歌詞整理中"} · ${photoOnly ? (song.photoTranslation.complete ? "照片中文已整理（尚未對齊原文）" : "照片中文部分整理（尚未對齊原文）") : caps.translationComplete ? "繁中翻譯已整理" : caps.hasTranslation ? "繁中翻譯部分整理" : "繁中翻譯整理中"}<br>${preview && caps.timed ? "LRC 逐句同步・影片待校正" : caps.timed ? "同步時間已整理" : "同步時間整理中"}${song.readingsStatus === "pending" ? " · 日文讀音待整理" : song.readingsStatus === "partial" ? " · 日文讀音部分整理" : ""}</p>
+  const timingLabel = song.reviewedKaraoke ? "校對資料逐字試播・仍待聽校" : preview && caps.timed ? "LRC 逐句同步・影片待校正" : caps.timed ? "同步時間已整理" : "同步時間整理中";
+  status.innerHTML = `<p>${caps.hasOriginal ? (song.lyricsStatus === "partial" ? "原文歌詞部分整理" : song.lyricsStatus === "imported" ? "原文歌詞已匯入" : "原文歌詞已整理") : "原文歌詞整理中"} · ${photoOnly ? (song.photoTranslation.complete ? "照片中文已整理（尚未對齊原文）" : "照片中文部分整理（尚未對齊原文）") : caps.translationComplete ? "繁中翻譯已整理" : caps.hasTranslation ? "繁中翻譯部分整理" : "繁中翻譯整理中"}<br>${timingLabel}${song.readingsStatus === "pending" ? " · 日文讀音待整理" : song.readingsStatus === "partial" ? " · 日文讀音部分整理" : ""}</p>
     ${photoOnly ? `<p>目前提供專輯照片中的中文閱讀，日文原文與 LRC 時間待補。${escapeHtml(song.photoTranslation.note || "")}</p>` : !caps.hasOriginal ? "<p>可先使用下方官方入口，歌詞將分批補齊。</p>" : ""}
     ${caps.readings ? '<p>參考讀音：振り仮名／羅馬拼音，可用「讀音」切換。</p>' : ""}
     <a href="${song.sourceUrl}" target="_blank" rel="noopener">官方專輯與曲目資訊 ↗</a>`;
   const notes = document.querySelector(".lyrics-note-copy");
-  if (notes) notes.textContent = preview && caps.timed ? "依 LRC 時間逐句跟隨與跳轉；MV 片頭或段落可能有時差，影片對齊仍待校正。" : caps.timed ? "點選歌詞跳至影片位置，歌詞隨影片同步。" : photoOnly ? "目前提供照片中文閱讀，原文與同步時間待補。" : caps.hasOriginal ? caps.hasTranslation ? "目前提供中日對照閱讀，同步時間整理中。" : "目前提供原文閱讀，同步時間整理中。" : "歌詞整理中，可先開啟官方入口。";
+  if (notes) notes.textContent = song.reviewedKaraoke ? "使用已保存的句子與字詞時間試播；仍待逐字聽校。點選歌詞可跳至對應位置。" : preview && caps.timed ? "依 LRC 時間逐句跟隨與跳轉；MV 片頭或段落可能有時差，影片對齊仍待校正。" : caps.timed ? "點選歌詞跳至影片位置，歌詞隨影片同步。" : photoOnly ? "目前提供照片中文閱讀，原文與同步時間待補。" : caps.hasOriginal ? caps.hasTranslation ? "目前提供中日對照閱讀，同步時間整理中。" : "目前提供原文閱讀，同步時間整理中。" : "歌詞整理中，可先開啟官方入口。";
   document.getElementById("watch-on-yt").href = song.listenUrl;
   document.getElementById("watch-on-yt").textContent = song.youtubeId ? song.videoType === "official-audio" ? "在 YouTube 聆聽 ↗" : "在 YouTube 觀看 ↗" : song.previewUrl ? "官方主題歌公告／預告 ↗" : "官方聆聽與作品資訊 ↗";
   document.querySelector(".lyrics-legend").hidden = !chantGuideFor(song);
@@ -2093,7 +2095,7 @@ function updateLyricDisplayUi(){
 }
 
 function updateKaraokeUi(){
-  const lineTimedPreview = currentSong?.timingStatus === "preview" && songCapabilities(currentSong).timed;
+  const lineTimedPreview = !currentSong?.reviewedKaraoke && currentSong?.timingStatus === "preview" && songCapabilities(currentSong).timed;
   const effectiveKaraoke = karaokeEnabled && songCapabilities(currentSong).timed;
   const timingButton = document.getElementById("karaoke-btn");
   if (timingButton) timingButton.disabled = !songCapabilities(currentSong).timed;
@@ -2837,6 +2839,7 @@ function buildDocumentPipViewModel(activeIdx = lastActiveIdx){
     status: !songCapabilities(currentSong).hasOriginal && songCapabilities(currentSong).hasTranslation ? "目前提供照片中文閱讀，原文與同步時間待補。"
       : !songCapabilities(currentSong).hasOriginal ? "歌詞整理中，可先開啟官方入口。"
       : !songCapabilities(currentSong).timed ? "同步時間整理中，目前提供原文閱讀。"
+      : currentSong?.reviewedKaraoke ? "校對資料逐字試播・仍待聽校"
       : currentSong?.timingStatus === "preview" ? "LRC 逐句同步・影片待校正"
       : playerReady ? "" : "正在等待影片播放器…"
   };
@@ -2858,6 +2861,7 @@ function setKaraokeSourceStatus(state, text){
 }
 
 function karaokeLineTiming(song, index){
+  if (song?.reviewedKaraoke) return song.reviewedKaraoke.lines[index] || null;
   if (!song || !karaokeTiming || karaokeTiming.songId !== song.id) return null;
   return karaokeTiming.lines && karaokeTiming.lines[index] || null;
 }
@@ -2915,6 +2919,18 @@ function nextDisplayedLyricTime(song, index){
 }
 
 async function loadKaraokeTiming(song){
+  if (song?.reviewedKaraoke) {
+    const seq = ++karaokeLoadSeq;
+    karaokeTiming = null;
+    const count = song.reviewedKaraoke.lines.filter(line => line.words?.length).length;
+    setKaraokeSourceStatus("preview", `校對資料逐字試播（${count}／${song.lyrics.length} 句）；仍待逐字聽校。缺漏或待修句子維持逐句同步。`);
+    // Only load the local reading mapper; never query or offset remote providers.
+    await loadKaraokeSources();
+    if (seq !== karaokeLoadSeq || currentSong !== song) return;
+    applyKaraokeTimingToDom(song);
+    updateLyricsSync(true);
+    return;
+  }
   if (song?.timingStatus === "preview") {
     ++karaokeLoadSeq;
     karaokeTiming = null;
@@ -2977,6 +2993,10 @@ function karaokeRange(song, index){
   const line = lines[index];
   const start = Number(line && line.time);
   if (!Number.isFinite(start)) return null;
+  if (song?.reviewedKaraoke) {
+    const saved = song.reviewedKaraoke.lines[index];
+    return saved && Number.isFinite(saved.end) ? { start: saved.start, end: saved.end } : null;
+  }
   if (song.timingStatus === "preview" && Number.isFinite(line.endTime) && line.endTime > start) {
     return { start, end: line.endTime };
   }
@@ -3128,6 +3148,10 @@ function kanaReferenceForLine(line){
 
 function assignKaraokeLineTiming(line, timedLine){
   if (!line) return;
+  if (currentSong?.reviewedKaraoke) {
+    assignReviewedLineTiming(line, timedLine);
+    return;
+  }
   const displayTargets = [...line.querySelectorAll(".lyric-jp, .lyric-romaji")]
     .filter(target => (target.textContent || "").trim());
   const referenceTarget = kanaReferenceForLine(line);
@@ -3210,6 +3234,40 @@ function assignKaraokeLineTiming(line, timedLine){
   line.dataset.karaokeSource = sourceKind;
 }
 
+function assignReviewedLineTiming(line, saved){
+  const reference = kanaReferenceForLine(line);
+  const referenceUnits = reference?._karaokeUnits || [];
+  const sourceTimes = mapReviewedUnits(referenceUnits.map(karaokeUnitSourceText), saved?.words);
+  const mapper = window.KARAOKE_SOURCES?.mapUnitsToReferenceTimings;
+  const ready = !!saved?.words?.length && sourceTimes.some(Boolean);
+  line.querySelectorAll(".lyric-jp, .lyric-romaji").forEach(target => {
+    const units = target._karaokeUnits || [];
+    const japanese = target === reference;
+    const times = japanese ? sourceTimes : ready && mapper
+      ? mapper(units.map(karaokeUnitSourceText), referenceUnits.map(karaokeUnitReadingText), sourceTimes, { fillMissing: false }).timings : [];
+    units.forEach((unit, index) => {
+      const timing = times[index];
+      unit.start = timing?.start ?? null;
+      unit.end = timing?.end ?? null;
+      if (timing) {
+        unit.el.dataset.karaokeStart = String(timing.start);
+        unit.el.dataset.karaokeEnd = String(timing.end);
+      } else {
+        delete unit.el.dataset.karaokeStart;
+        delete unit.el.dataset.karaokeEnd;
+      }
+    });
+  });
+  line.dataset.karaokeSource = ready ? "review-word" : "review-pending";
+  let note = line.querySelector(".karaoke-pending-note");
+  if (!ready && !note) {
+    note = document.createElement("span");
+    note.className = "karaoke-pending-note";
+    note.textContent = "逐字時間待補／待修";
+    line.appendChild(note);
+  } else if (ready) note?.remove();
+}
+
 function decorateKaraokeLines(song){
   karaokeActiveLine = null;
   const list = document.getElementById("lyrics-list");
@@ -3228,14 +3286,34 @@ function decorateKaraokeLines(song){
 
 function clearKaraokeLine(line){
   if (!line) return;
+  line.classList.remove("karaoke-line-preview");
   line.querySelectorAll(".lyric-jp, .lyric-romaji").forEach(target => {
     const units = target._karaokeUnits || [];
     units.forEach(unit => unit.el.classList.remove("karaoke-lit", "karaoke-current"));
     units.forEach(unit => unit.el.style.removeProperty("--karaoke-word-progress"));
+    units.forEach(unit => unit.el.removeAttribute("aria-current"));
   });
 }
 
 function updateKaraokeProgress(line, time){
+  if (currentSong?.reviewedKaraoke){
+    if (karaokeActiveLine && karaokeActiveLine !== line) clearKaraokeLine(karaokeActiveLine);
+    karaokeActiveLine = line || null;
+    if (!karaokeEnabled) { clearKaraokeLine(line); return; }
+    if (!line) return;
+    line.classList.toggle("karaoke-line-preview", line.dataset.karaokeSource === "review-pending");
+    line.querySelectorAll(".lyric-jp, .lyric-romaji").forEach(target => {
+      (target._karaokeUnits || []).forEach(unit => {
+        const progress = measuredProgress(time, unit.start, unit.end);
+        unit.el.classList.toggle("karaoke-lit", progress.sung);
+        unit.el.classList.toggle("karaoke-current", progress.current);
+        if (progress.current) unit.el.setAttribute("aria-current", "true");
+        else unit.el.removeAttribute("aria-current");
+        unit.el.style.setProperty("--karaoke-word-progress", progress.fill.toFixed(3));
+      });
+    });
+    return;
+  }
   if (currentSong?.timingStatus === "preview"){
     if (karaokeActiveLine && karaokeActiveLine !== line) karaokeActiveLine.classList.remove("karaoke-line-preview");
     karaokeActiveLine = line || null;
