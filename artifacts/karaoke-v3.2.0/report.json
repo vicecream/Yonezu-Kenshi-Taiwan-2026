@@ -1,0 +1,163 @@
+{
+  "base": "http://localhost:4186/",
+  "mediaMode": "Saved production timing + controlled YouTube clock; live streaming not verified",
+  "songs": [
+    {
+      "id": "YellowGhost",
+      "lines": 34,
+      "wordLines": 26,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "Shunrai",
+      "lines": 40,
+      "wordLines": 37,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "Kanden",
+      "lines": 55,
+      "wordLines": 50,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "Flamingo",
+      "lines": 45,
+      "wordLines": 37,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "Lady",
+      "lines": 35,
+      "wordLines": 20,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "Yumeutsutsu",
+      "lines": 46,
+      "wordLines": 42,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "CranberryAndPancake",
+      "lines": 49,
+      "wordLines": 36,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "Shinigami",
+      "lines": 53,
+      "wordLines": 47,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "SayonaraMataItsuka",
+      "lines": 35,
+      "wordLines": 33,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "MelancholyKitchen",
+      "lines": 47,
+      "wordLines": 47,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "NineteenNinetyOne",
+      "lines": 18,
+      "wordLines": 17,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "Lemon",
+      "lines": 37,
+      "wordLines": 37,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "JaneDoe",
+      "lines": 16,
+      "wordLines": 14,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "UmiNoYuurei",
+      "lines": 25,
+      "wordLines": 25,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "Yodaka",
+      "lines": 33,
+      "wordLines": 32,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "Loser",
+      "lines": 74,
+      "wordLines": 40,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "BowAndArrow",
+      "lines": 22,
+      "wordLines": 22,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "PeaceSign",
+      "lines": 60,
+      "wordLines": 52,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "KickBack",
+      "lines": 46,
+      "wordLines": 34,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "IrisOut",
+      "lines": 44,
+      "wordLines": 41,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "Karasu",
+      "lines": 32,
+      "wordLines": 31,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "MayoeruHitsuji",
+      "lines": 24,
+      "wordLines": 24,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "Plazma",
+      "lines": 28,
+      "wordLines": 28,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "M87",
+      "lines": 26,
+      "wordLines": 24,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "Chikyugi",
+      "lines": 45,
+      "wordLines": 45,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    },
+    {
+      "id": "EineKleine",
+      "lines": 52,
+      "wordLines": 23,
+      "checks": "exact timing, first/middle/last/backward, pause, kana/both, mobile"
+    }
+  ],
+  "errors": []
+}
