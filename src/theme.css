@@ -563,6 +563,12 @@ button{touch-action:manipulation;}
 .song-page .lyric-line:not(.chant-partial) .lyric-jp .seg-chant,
 .song-page .lyric-line:not(.chant-partial) .lyric-romaji .seg-chant,
 .song-page .lyric-line:not(.chant-partial) .lyric-zh .seg-chant{color:inherit;}
+.song-page .karaoke-pending-note{display:none;font-size:.75rem;color:var(--ui-muted);margin-top:.4rem;}
+.song-page .lyric-line.active .karaoke-pending-note{display:block;}
+.song-page:not(.karaoke-off) .lyric-line.active[data-karaoke-source="review-word"] .karaoke-current{
+  color:var(--clap);background:rgba(79,168,224,.2);border-radius:.15em;
+  text-shadow:0 0 7px rgba(79,168,224,.55);
+}
 .song-page .lyric-line.is-chant:not(.chant-partial) .lyric-jp .karaoke-unit,
 .song-page .lyric-line.is-chant:not(.chant-partial) .lyric-romaji .karaoke-unit,
 .song-page .lyric-line.is-chant.chant-partial .seg-chant .karaoke-unit{color:rgba(245,148,44,.72);}

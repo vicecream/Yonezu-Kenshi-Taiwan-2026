@@ -1,10 +1,14 @@
 // Controlled API fixtures exercise app media states; they do not certify live YouTube playback.
 import assert from "node:assert/strict";
+import { youtubeFixture as fixture } from "./lib/youtube-fixture.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { SONGS, VISIBLE_SONGS } from "../src/song-metadata.js";
-import { SONG_LYRICS } from "../src/song-lyrics.js";
+import { SONG_LYRICS as BASE_LYRICS } from "../src/song-lyrics.js";
+import { applyReviewedTiming } from "../src/services/reviewed-timing.js";
+const timing = JSON.parse(await fs.readFile(new URL("../src/generated/review-timing.json", import.meta.url), "utf8"));
+const SONG_LYRICS = BASE_LYRICS.map(song => applyReviewedTiming(song, timing.songs.find(profile => profile.id === song.id)));
 if (!process.argv[2]) throw new Error("Pass the installed Playwright Core ESM entry.");
 const { chromium } = await import(pathToFileURL(path.resolve(process.argv[2])).href);
 const base = process.env.YONEZU_QA_BASE_URL || "http://localhost:4174/";
@@ -14,39 +18,7 @@ const report = { mediaMode: "Controlled YouTube API fixture; live streaming not 
 const check = (name, condition) => { assert.ok(condition, name); report.checks.push(name); console.log("PASS " + name); };
 const songViewIsOffstage = page => page.locator("#song-view").evaluate(element => element.inert && element.classList.contains("offstage") && element.getBoundingClientRect().right <= 0);
 const browser = await chromium.launch({ channel: "msedge", headless: true });
-const fixture = `
-window.__ytTest = { instances: [], requests: [] };
-window.YT = {
-  PlayerState: { UNSTARTED:-1, ENDED:0, PLAYING:1, PAUSED:2, BUFFERING:3, CUED:5 },
-  Player: class {
-    constructor(id, options) {
-      this.options=options; this.id=options.videoId; this.state=-1; this.rate=1; this.volume=100;
-      this.iframe=document.createElement('iframe'); this.iframe.id=id; this.iframe.src='about:blank';
-      document.getElementById(id).replaceWith(this.iframe); window.__ytTest.instances.push(this);
-    }
-    emit(name, data) { if(name==='onStateChange') this.state=data; this.options.events[name]?.({target:this,data}); }
-    loadVideoById(id) { this.id=id; this.state=-1; window.__ytTest.requests.push(id); }
-    playVideo() { this.emit('onStateChange',1); }
-    pauseVideo() { this.emit('onStateChange',2); }
-    getPlayerState() { return this.state; }
-    getVideoUrl() { return 'https://www.youtube.com/watch?v='+this.id; }
-    getIframe() { return this.iframe; }
-    getCurrentTime() { return this.time || 0; }
-    getDuration() { return 600; }
-    getAvailablePlaybackRates() { return [.5,.75,1,1.25,1.5,2]; }
-    getPlaybackRate() { return this.rate; }
-    setPlaybackRate(rate) { this.rate=rate; this.emit('onPlaybackRateChange',rate); }
-    setVolume(v) { this.volume=v; }
-    getVolume() { return this.volume; }
-    mute() { this.muted=true; }
-    unMute() { this.muted=false; }
-    isMuted() { return !!this.muted; }
-    seekTo(time) { this.time=time; this.lastSeek=time; }
-    destroy() { this.iframe.remove(); }
-  }
-};
-window.onYouTubeIframeAPIReady();
-`;
+
 try {
   const context = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: "zh-TW", timezoneId: "America/Los_Angeles", serviceWorkers: "block" });
   await context.addInitScript(() => {
