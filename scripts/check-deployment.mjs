@@ -35,6 +35,7 @@ for (const [name, configured] of [["unset", {}], ["configured", { SITE_URL: "htt
   }
   const worker = await fs.readFile(path.join(output, "sw.js"), "utf8");
   const assets = JSON.parse(worker.match(/const VITE_BUILD_ASSETS = (\[[^;]*\]);/)[1]);
+  assert.deepEqual(assets, [...new Set(assets)].sort(), "Precache ordering must be deterministic across build platforms");
   assert.ok(assets.some(asset => asset.includes("song-lyrics-")));
   assert.ok(assets.every(asset => !asset.includes("archive") && !asset.includes("prema")));
   for (const asset of assets) await fs.access(path.join(output, asset));

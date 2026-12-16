@@ -46,7 +46,7 @@ function copyRootStaticAssets(siteUrl){
         cpSync(resolve(file), resolve(outputDir, file));
       }
       const workerPath = resolve(outputDir, "sw.js");
-      const worker = readFileSync(workerPath, "utf8").replace("const VITE_BUILD_ASSETS = [];", `const VITE_BUILD_ASSETS = ${JSON.stringify([...new Set(buildAssetUrls)])};`);
+      const worker = readFileSync(workerPath, "utf8").replace("const VITE_BUILD_ASSETS = [];", `const VITE_BUILD_ASSETS = ${JSON.stringify([...new Set(buildAssetUrls)].sort())};`);
       writeFileSync(workerPath, worker);
     },
   };
