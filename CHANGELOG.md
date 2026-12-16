@@ -2,7 +2,7 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
-## v3.2.0
+## [**v3.2.0**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/939d60b29476cd03c0a3878fb87cd9e4835f9403)
 
 2026-12-17 正式播放器接入本機校對的逐字卡拉 OK 資料，採 MINOR 升版。
 
