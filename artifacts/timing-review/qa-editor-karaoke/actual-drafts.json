@@ -1,0 +1,43 @@
+{
+  "mode": "Read-only copies of current first-five drafts; no media playback or listening attestation",
+  "checks": [
+    {
+      "id": "YellowGhost",
+      "line": 1,
+      "wordGroups": 11,
+      "state": "word timings rendered"
+    },
+    {
+      "id": "Shunrai",
+      "line": 1,
+      "wordGroups": 23,
+      "state": "word timings rendered"
+    },
+    {
+      "id": "Kanden",
+      "line": 1,
+      "wordGroups": 13,
+      "state": "word timings rendered"
+    },
+    {
+      "id": "Flamingo",
+      "line": 1,
+      "wordGroups": 4,
+      "state": "word timings rendered"
+    },
+    {
+      "id": "Lady",
+      "line": 1,
+      "wordGroups": 10,
+      "state": "word timings rendered"
+    },
+    {
+      "id": "Lady",
+      "line": 7,
+      "state": "explicit missing-word hint",
+      "hint": "逐字時間尚未完整，暫時無法標示唱到的字詞。"
+    }
+  ],
+  "errors": [],
+  "noDraftMutations": true
+}

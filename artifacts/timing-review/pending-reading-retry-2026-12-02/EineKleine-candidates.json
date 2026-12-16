@@ -1,0 +1,123 @@
+{
+  "songId": "EineKleine",
+  "sourceFingerprint": "ca54a419dad41112f64d2e1c8ea2556d72a1f3ddea2a300103155ff648dc7da5",
+  "originalRevision": "ba2d4e17-93f4-451a-8ff4-a8ab49f5f511",
+  "status": "unreviewed",
+  "lines": [
+    {
+      "index": 24,
+      "text": "今 ささやかで確かな見ないふり",
+      "start": 120.34,
+      "end": 125.41,
+      "words": [
+        {
+          "text": "今",
+          "reading": "いま",
+          "start": 120.34,
+          "end": 121.82,
+          "score": 0.5025
+        },
+        {
+          "text": "さ",
+          "reading": "さ",
+          "start": 121.82,
+          "end": 121.9,
+          "score": 0.0301
+        },
+        {
+          "text": "さ",
+          "reading": "さ",
+          "start": 121.9,
+          "end": 122.26,
+          "score": 0.9917
+        },
+        {
+          "text": "や",
+          "reading": "や",
+          "start": 122.26,
+          "end": 122.78,
+          "score": 0.9993
+        },
+        {
+          "text": "か",
+          "reading": "か",
+          "start": 122.78,
+          "end": 122.82,
+          "score": 0.997
+        },
+        {
+          "text": "で",
+          "reading": "で",
+          "start": 122.82,
+          "end": 123.54,
+          "score": 0.9531
+        },
+        {
+          "text": "確",
+          "reading": "たし",
+          "start": 123.54,
+          "end": 123.84,
+          "score": 0.2316
+        },
+        {
+          "text": "かな",
+          "reading": "かな",
+          "start": 123.84,
+          "end": 124.24,
+          "score": 0.9984
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "start": 124.24,
+          "end": 124.9,
+          "score": 0.081
+        },
+        {
+          "text": "ない",
+          "reading": "ない",
+          "start": 124.9,
+          "end": 125.08,
+          "score": 0.2054
+        },
+        {
+          "text": "ふ",
+          "reading": "ふ",
+          "start": 125.08,
+          "end": 125.34,
+          "score": 0.0085
+        },
+        {
+          "text": "り",
+          "reading": "り",
+          "start": 125.34,
+          "end": 125.4,
+          "score": 0.5651
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "pronunciation-text-retry",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-reading",
+        "runId": "batch-realign-2026-12-02T12-53-36-722Z",
+        "generatedAt": "2026-12-02T13:12:11.992Z",
+        "rangeStart": 120.34,
+        "rangeEnd": 125.41,
+        "sourceFingerprint": "ca54a419dad41112f64d2e1c8ea2556d72a1f3ddea2a300103155ff648dc7da5",
+        "audioSha256": "2afbef2a7f34d8382b7adabb73c4958f216787c942b20a495bfa761ff432ad6e",
+        "alignmentAudioSha256": "bac30433aa9a94ab48fe26ef491f7c68f096f2fb656224b940d3153da08d59b4",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    }
+  ]
+}

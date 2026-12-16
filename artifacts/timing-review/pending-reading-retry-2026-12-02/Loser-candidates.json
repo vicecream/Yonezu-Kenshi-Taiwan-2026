@@ -1,0 +1,217 @@
+{
+  "songId": "Loser",
+  "sourceFingerprint": "ec01f8aeb401610b5beb32666fd1e68bde3ac7fff261c6804c5b5558da8165ab",
+  "originalRevision": "b29af77f-ab30-4c7d-bda6-93a03ca945da",
+  "status": "unreviewed",
+  "lines": [
+    {
+      "index": 5,
+      "text": "ぼんくらな夜に飽き飽き",
+      "start": 40.582,
+      "end": 42.664,
+      "words": [
+        {
+          "text": "ぼ",
+          "reading": "ぼ",
+          "start": 40.582,
+          "end": 41.242,
+          "score": 0.1051
+        },
+        {
+          "text": "ん",
+          "reading": "ん",
+          "start": 41.242,
+          "end": 41.342,
+          "score": 0.735
+        },
+        {
+          "text": "く",
+          "reading": "く",
+          "start": 41.342,
+          "end": 41.522,
+          "score": 0.5938
+        },
+        {
+          "text": "ら",
+          "reading": "ら",
+          "start": 41.522,
+          "end": 41.582,
+          "score": 0.9871
+        },
+        {
+          "text": "な",
+          "reading": "な",
+          "start": 41.582,
+          "end": 41.762,
+          "score": 0.8243
+        },
+        {
+          "text": "夜",
+          "reading": "よる",
+          "start": 41.762,
+          "end": 42.002,
+          "score": 0.3526
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 42.002,
+          "end": 42.102,
+          "score": 0.9604
+        },
+        {
+          "text": "飽",
+          "reading": "あ",
+          "start": 42.102,
+          "end": 42.242,
+          "score": 0.0222
+        },
+        {
+          "text": "き",
+          "reading": "き",
+          "start": 42.242,
+          "end": 42.482,
+          "score": 0.9807
+        },
+        {
+          "text": "飽",
+          "reading": "あ",
+          "start": 42.482,
+          "end": 42.522,
+          "score": 0.2001
+        },
+        {
+          "text": "き",
+          "reading": "き",
+          "start": 42.522,
+          "end": 42.642,
+          "score": 0.4165
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "pronunciation-text-retry",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-reading",
+        "runId": "batch-realign-2026-12-02T12-53-36-722Z",
+        "generatedAt": "2026-12-02T13:00:59.986Z",
+        "rangeStart": 40.582,
+        "rangeEnd": 42.664,
+        "sourceFingerprint": "ec01f8aeb401610b5beb32666fd1e68bde3ac7fff261c6804c5b5558da8165ab",
+        "audioSha256": "5b0b8dcb64697cffe26ba41297a8d0c97dde251f905060704b2a0446d4cce5f3",
+        "alignmentAudioSha256": "ee0594b3a23f9b1658482b21c41e21a8311d93b31258f65ca666dcfd879c0c0b",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 42,
+      "text": "深く転がる 俺は負け犬",
+      "start": 128.236,
+      "end": 130.084,
+      "words": [
+        {
+          "text": "深",
+          "reading": "ふか",
+          "start": 128.236,
+          "end": 128.676,
+          "score": 0.3796
+        },
+        {
+          "text": "く",
+          "reading": "く",
+          "start": 128.676,
+          "end": 128.836,
+          "score": 0.6433
+        },
+        {
+          "text": "転",
+          "reading": "ころ",
+          "start": 128.836,
+          "end": 128.956,
+          "score": 0.0309
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 128.956,
+          "end": 129.076,
+          "score": 0.9983
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 129.076,
+          "end": 129.316,
+          "score": 0.9897
+        },
+        {
+          "text": "俺",
+          "reading": "おれ",
+          "start": 129.316,
+          "end": 129.616,
+          "score": 0.0987
+        },
+        {
+          "text": "は",
+          "reading": "は",
+          "start": 129.616,
+          "end": 129.716,
+          "score": 0.8672
+        },
+        {
+          "text": "負",
+          "reading": "ま",
+          "start": 129.716,
+          "end": 129.856,
+          "score": 0.0243
+        },
+        {
+          "text": "け",
+          "reading": "け",
+          "start": 129.856,
+          "end": 129.956,
+          "score": 0.8385
+        },
+        {
+          "text": "犬",
+          "reading": "いぬ",
+          "start": 129.956,
+          "end": 130.056,
+          "score": 0.0316
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "pronunciation-text-retry",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-reading",
+        "runId": "batch-realign-2026-12-02T12-53-36-722Z",
+        "generatedAt": "2026-12-02T13:00:59.990Z",
+        "rangeStart": 128.236,
+        "rangeEnd": 130.084,
+        "sourceFingerprint": "ec01f8aeb401610b5beb32666fd1e68bde3ac7fff261c6804c5b5558da8165ab",
+        "audioSha256": "5b0b8dcb64697cffe26ba41297a8d0c97dde251f905060704b2a0446d4cce5f3",
+        "alignmentAudioSha256": "ee0594b3a23f9b1658482b21c41e21a8311d93b31258f65ca666dcfd879c0c0b",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    }
+  ]
+}

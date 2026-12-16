@@ -1,0 +1,165 @@
+{
+  "songId": "Kanden",
+  "sourceFingerprint": "23ac6c45b7cf63f8ac260e95fadd27b2028a862a0f1901ae883bf73975f102f8",
+  "originalRevision": "850904b7-adcf-401d-b50c-4103dd36edfe",
+  "status": "unreviewed",
+  "lines": [
+    {
+      "index": 21,
+      "text": "馬鹿みたいについてないね 茶化してくれハイウェイ・スター",
+      "start": 115.61,
+      "end": 121.04,
+      "words": [
+        {
+          "text": "馬鹿",
+          "reading": "ばか",
+          "start": 115.61,
+          "end": 116.19,
+          "score": 0.6453
+        },
+        {
+          "text": "みたい",
+          "reading": "みたい",
+          "start": 116.19,
+          "end": 116.31,
+          "score": 0.9725
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 116.31,
+          "end": 116.89,
+          "score": 0.9915
+        },
+        {
+          "text": "つ",
+          "reading": "つ",
+          "start": 116.89,
+          "end": 117.13,
+          "score": 0.6356
+        },
+        {
+          "text": "いて",
+          "reading": "いて",
+          "start": 117.13,
+          "end": 117.29,
+          "score": 0.9978
+        },
+        {
+          "text": "ない",
+          "reading": "ない",
+          "start": 117.29,
+          "end": 117.47,
+          "score": 0.9833
+        },
+        {
+          "text": "ね",
+          "reading": "ね",
+          "start": 117.47,
+          "end": 117.87,
+          "score": 0.0858
+        },
+        {
+          "text": "茶化",
+          "reading": "ちゃか",
+          "start": 117.87,
+          "end": 118.41,
+          "score": 0.5032
+        },
+        {
+          "text": "して",
+          "reading": "して",
+          "start": 118.41,
+          "end": 118.83,
+          "score": 0.9927
+        },
+        {
+          "text": "く",
+          "reading": "く",
+          "start": 118.83,
+          "end": 119.11,
+          "score": 0.9272
+        },
+        {
+          "text": "れ",
+          "reading": "れ",
+          "start": 119.11,
+          "end": 119.21,
+          "score": 0.9938
+        },
+        {
+          "text": "ハ",
+          "reading": "ハ",
+          "start": 119.21,
+          "end": 119.33,
+          "score": 0.381
+        },
+        {
+          "text": "イ",
+          "reading": "イ",
+          "start": 119.33,
+          "end": 119.49,
+          "score": 0.9909
+        },
+        {
+          "text": "ウ",
+          "reading": "ウ",
+          "start": 119.49,
+          "end": 119.57,
+          "score": 0.8105
+        },
+        {
+          "text": "ェ",
+          "reading": "ェ",
+          "start": 119.57,
+          "end": 119.67,
+          "score": 0.9628
+        },
+        {
+          "text": "イ",
+          "reading": "イ",
+          "start": 119.67,
+          "end": 119.75,
+          "score": 0.9964
+        },
+        {
+          "text": "ス",
+          "reading": "ス",
+          "start": 119.75,
+          "end": 119.87,
+          "score": 0.1297
+        },
+        {
+          "text": "ター",
+          "reading": "ター",
+          "start": 119.87,
+          "end": 120.01,
+          "score": 0.7457
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "zero-duration",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-dynamic",
+        "runId": "batch-realign-2026-11-27T07-39-30-474Z",
+        "generatedAt": "2026-11-27T07:42:13.415Z",
+        "rangeStart": 115.61,
+        "rangeEnd": 121.04,
+        "sourceFingerprint": "23ac6c45b7cf63f8ac260e95fadd27b2028a862a0f1901ae883bf73975f102f8",
+        "audioSha256": "3dc678e8c360fc5a985bdbce4b8602f3fb1a795e967ea46876e59b657692d25c",
+        "alignmentAudioSha256": "e60d14990fbacd4964dfd6bdb6df2245076a001561062762f3c0642fdb9cb590",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3689 @@
+{
+  "songId": "SayonaraMataItsuka",
+  "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+  "originalRevision": "1bbb1b28-2ad3-435c-b2ad-db6388a4c0a1",
+  "status": "unreviewed",
+  "lines": [
+    {
+      "index": 2,
+      "text": "見上げた先には燕が飛んでた",
+      "start": 16.301,
+      "end": 20.811,
+      "words": [
+        {
+          "text": "見上",
+          "reading": "みあ",
+          "start": 16.644,
+          "end": 17.064,
+          "score": 0.0013
+        },
+        {
+          "text": "げ",
+          "reading": "げ",
+          "start": 17.164,
+          "end": 17.184,
+          "score": 0.0062
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 17.404,
+          "end": 17.424,
+          "score": 0.8514
+        },
+        {
+          "text": "先",
+          "reading": "さき",
+          "start": 17.644,
+          "end": 18.104,
+          "score": 0.705
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 18.144,
+          "end": 18.164,
+          "score": 0.0024
+        },
+        {
+          "text": "は",
+          "reading": "は",
+          "start": 18.484,
+          "end": 18.504,
+          "score": 0.0009
+        },
+        {
+          "text": "燕",
+          "reading": "つばめ",
+          "start": 18.624,
+          "end": 20.004,
+          "score": 0.1045
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 20.204,
+          "end": 20.224,
+          "score": 0.0004
+        },
+        {
+          "text": "飛",
+          "reading": "と",
+          "start": 20.364,
+          "end": 20.384,
+          "score": 0.5556
+        },
+        {
+          "text": "ん",
+          "reading": "ん",
+          "start": 20.424,
+          "end": 20.444,
+          "score": 0
+        },
+        {
+          "text": "で",
+          "reading": "で",
+          "start": 20.484,
+          "end": 20.504,
+          "score": 0
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 20.624,
+          "end": 20.644,
+          "score": 0.9292
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "ctc",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:45:32.666Z",
+        "rangeStart": 16.301,
+        "rangeEnd": 20.811,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "ja": {
+            "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+            "revision": "cf031e020336460d15a417eba710bbc5bb43be9a"
+          }
+        }
+      }
+    },
+    {
+      "index": 3,
+      "text": "気のない顔で",
+      "start": 20.811,
+      "end": 23.651,
+      "words": [
+        {
+          "text": "気",
+          "reading": "き",
+          "start": 21.094,
+          "end": 21.114,
+          "score": 0.0052
+        },
+        {
+          "text": "の",
+          "reading": "の",
+          "start": 21.214,
+          "end": 21.234,
+          "score": 0.9995
+        },
+        {
+          "text": "な",
+          "reading": "な",
+          "start": 21.354,
+          "end": 21.374,
+          "score": 0.9998
+        },
+        {
+          "text": "い",
+          "reading": "い",
+          "start": 21.474,
+          "end": 21.494,
+          "score": 0.0014
+        },
+        {
+          "text": "顔",
+          "reading": "かお",
+          "start": 22.074,
+          "end": 22.094,
+          "score": 0.991
+        },
+        {
+          "text": "で",
+          "reading": "で",
+          "start": 22.594,
+          "end": 22.614,
+          "score": 0.0012
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "ctc",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:45:32.666Z",
+        "rangeStart": 20.811,
+        "rangeEnd": 23.651,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "ja": {
+            "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+            "revision": "cf031e020336460d15a417eba710bbc5bb43be9a"
+          }
+        }
+      }
+    },
+    {
+      "index": 4,
+      "text": "もしもわたしに翼があれば",
+      "start": 23.651,
+      "end": 27.711,
+      "words": [
+        {
+          "text": "も",
+          "reading": "も",
+          "start": 23.994,
+          "end": 24.014,
+          "score": 0.5597
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 24.274,
+          "end": 24.294,
+          "score": 0.9033
+        },
+        {
+          "text": "も",
+          "reading": "も",
+          "start": 24.554,
+          "end": 24.574,
+          "score": 0
+        },
+        {
+          "text": "わ",
+          "reading": "わ",
+          "start": 24.794,
+          "end": 24.814,
+          "score": 0.0034
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 25.014,
+          "end": 25.034,
+          "score": 0.0029
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 25.234,
+          "end": 25.254,
+          "score": 0.9964
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 26.034,
+          "end": 26.054,
+          "score": 0.0009
+        },
+        {
+          "text": "翼",
+          "reading": "つばさ",
+          "start": 26.374,
+          "end": 26.394,
+          "score": 0.0013
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 26.754,
+          "end": 26.774,
+          "score": 0.0948
+        },
+        {
+          "text": "あ",
+          "reading": "あ",
+          "start": 26.874,
+          "end": 26.894,
+          "score": 0.0111
+        },
+        {
+          "text": "れ",
+          "reading": "れ",
+          "start": 27.374,
+          "end": 27.394,
+          "score": 0.0024
+        },
+        {
+          "text": "ば",
+          "reading": "ば",
+          "start": 27.474,
+          "end": 27.494,
+          "score": 0.0366
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "ctc",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:45:32.666Z",
+        "rangeStart": 23.651,
+        "rangeEnd": 27.711,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "ja": {
+            "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+            "revision": "cf031e020336460d15a417eba710bbc5bb43be9a"
+          }
+        }
+      }
+    },
+    {
+      "index": 7,
+      "text": "心配しないで",
+      "start": 36.341,
+      "end": 40.111,
+      "words": [
+        {
+          "text": "心配",
+          "reading": "しんぱい",
+          "start": 36.804,
+          "end": 37.084,
+          "score": 0.0006
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 37.544,
+          "end": 37.564,
+          "score": 0.0626
+        },
+        {
+          "text": "な",
+          "reading": "な",
+          "start": 37.824,
+          "end": 37.844,
+          "score": 0.0001
+        },
+        {
+          "text": "い",
+          "reading": "い",
+          "start": 38.064,
+          "end": 38.084,
+          "score": 0
+        },
+        {
+          "text": "で",
+          "reading": "で",
+          "start": 39.044,
+          "end": 39.064,
+          "score": 0.8749
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "ctc",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:45:32.666Z",
+        "rangeStart": 36.341,
+        "rangeEnd": 40.111,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "ja": {
+            "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+            "revision": "cf031e020336460d15a417eba710bbc5bb43be9a"
+          }
+        }
+      }
+    },
+    {
+      "index": 19,
+      "text": "見上げた先には何も居なかった",
+      "start": 108.911,
+      "end": 113.041,
+      "words": [
+        {
+          "text": "見上",
+          "reading": "みあ",
+          "start": 109.114,
+          "end": 109.534,
+          "score": 0.0126
+        },
+        {
+          "text": "げ",
+          "reading": "げ",
+          "start": 109.634,
+          "end": 109.654,
+          "score": 0.0589
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 109.854,
+          "end": 109.874,
+          "score": 0.0239
+        },
+        {
+          "text": "先",
+          "reading": "さき",
+          "start": 109.994,
+          "end": 110.014,
+          "score": 0.0005
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 110.614,
+          "end": 110.634,
+          "score": 0.5999
+        },
+        {
+          "text": "は",
+          "reading": "は",
+          "start": 111.094,
+          "end": 111.114,
+          "score": 0
+        },
+        {
+          "text": "何",
+          "reading": "なに",
+          "start": 111.334,
+          "end": 111.354,
+          "score": 0
+        },
+        {
+          "text": "も",
+          "reading": "も",
+          "start": 111.574,
+          "end": 111.594,
+          "score": 0.2171
+        },
+        {
+          "text": "居",
+          "reading": "い",
+          "start": 112.054,
+          "end": 112.074,
+          "score": 0
+        },
+        {
+          "text": "な",
+          "reading": "な",
+          "start": 112.314,
+          "end": 112.334,
+          "score": 0.0004
+        },
+        {
+          "text": "か",
+          "reading": "か",
+          "start": 112.454,
+          "end": 112.474,
+          "score": 0.1041
+        },
+        {
+          "text": "っ",
+          "reading": "っ",
+          "start": 112.774,
+          "end": 112.814,
+          "score": 0.9967
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 112.814,
+          "end": 112.834,
+          "score": 0.0338
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "ctc",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:45:32.668Z",
+        "rangeStart": 108.911,
+        "rangeEnd": 113.041,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "ja": {
+            "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+            "revision": "cf031e020336460d15a417eba710bbc5bb43be9a"
+          }
+        }
+      }
+    },
+    {
+      "index": 29,
+      "text": "さよーならまたいつか！",
+      "start": 164.714,
+      "end": 167.673,
+      "words": [
+        {
+          "text": "さ",
+          "reading": "さ",
+          "start": 164.717,
+          "end": 164.737,
+          "score": 0
+        },
+        {
+          "text": "よ",
+          "reading": "よ",
+          "start": 164.917,
+          "end": 164.937,
+          "score": 0.0004
+        },
+        {
+          "text": "ー",
+          "reading": "ー",
+          "start": 165.557,
+          "end": 165.577,
+          "score": 0.0289
+        },
+        {
+          "text": "な",
+          "reading": "な",
+          "start": 165.697,
+          "end": 165.717,
+          "score": 0.0029
+        },
+        {
+          "text": "ら",
+          "reading": "ら",
+          "start": 165.797,
+          "end": 165.817,
+          "score": 0.4343
+        },
+        {
+          "text": "ま",
+          "reading": "ま",
+          "start": 165.937,
+          "end": 165.957,
+          "score": 0.4859
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 166.157,
+          "end": 166.177,
+          "score": 0.8586
+        },
+        {
+          "text": "い",
+          "reading": "い",
+          "start": 166.537,
+          "end": 166.557,
+          "score": 0.0207
+        },
+        {
+          "text": "つ",
+          "reading": "つ",
+          "start": 166.657,
+          "end": 166.677,
+          "score": 0.0168
+        },
+        {
+          "text": "か",
+          "reading": "か",
+          "start": 167.197,
+          "end": 167.217,
+          "score": 0.0083
+        }
+      ],
+      "flags": [
+        "low-model-score",
+        "repeated-occurrence-listen"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "ctc",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:45:32.672Z",
+        "rangeStart": 164.714,
+        "rangeEnd": 167.673,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "ja": {
+            "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+            "revision": "cf031e020336460d15a417eba710bbc5bb43be9a"
+          }
+        }
+      }
+    },
+    {
+      "index": 1,
+      "text": "知らず知らず大人になった",
+      "start": 11.911,
+      "end": 16.301,
+      "words": [
+        {
+          "text": "知",
+          "reading": "し",
+          "start": 11.911,
+          "end": 12.591,
+          "score": 0.4129
+        },
+        {
+          "text": "ら",
+          "reading": "ら",
+          "start": 12.591,
+          "end": 12.791,
+          "score": 0.9961
+        },
+        {
+          "text": "ず",
+          "reading": "ず",
+          "start": 12.791,
+          "end": 13.171,
+          "score": 0.9971
+        },
+        {
+          "text": "知",
+          "reading": "し",
+          "start": 13.171,
+          "end": 13.531,
+          "score": 0.7978
+        },
+        {
+          "text": "ら",
+          "reading": "ら",
+          "start": 13.531,
+          "end": 13.751,
+          "score": 0.9998
+        },
+        {
+          "text": "ず",
+          "reading": "ず",
+          "start": 13.751,
+          "end": 14.271,
+          "score": 0.9999
+        },
+        {
+          "text": "大人",
+          "reading": "おとな",
+          "start": 14.271,
+          "end": 14.931,
+          "score": 0.7604
+        },
+        {
+          "text": "にな",
+          "reading": "にな",
+          "start": 14.931,
+          "end": 15.451,
+          "score": 0.9985
+        },
+        {
+          "text": "った",
+          "reading": "った",
+          "start": 15.451,
+          "end": 16.071,
+          "score": 0.9948
+        }
+      ],
+      "flags": [],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.663Z",
+        "rangeStart": 11.911,
+        "rangeEnd": 16.301,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 5,
+      "text": "願う度に悲しみに暮れた",
+      "start": 27.711,
+      "end": 31.871,
+      "words": [
+        {
+          "text": "願",
+          "reading": "ねが",
+          "start": 27.711,
+          "end": 28.431,
+          "score": 0.4518
+        },
+        {
+          "text": "う",
+          "reading": "う",
+          "start": 28.431,
+          "end": 29.031,
+          "score": 0.9963
+        },
+        {
+          "text": "度",
+          "reading": "たび",
+          "start": 29.031,
+          "end": 29.391,
+          "score": 0.2886
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 29.391,
+          "end": 30.011,
+          "score": 0.9963
+        },
+        {
+          "text": "悲",
+          "reading": "かな",
+          "start": 30.011,
+          "end": 30.611,
+          "score": 0.7995
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 30.611,
+          "end": 30.791,
+          "score": 0.9983
+        },
+        {
+          "text": "み",
+          "reading": "み",
+          "start": 30.791,
+          "end": 30.891,
+          "score": 0.9986
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 30.891,
+          "end": 31.111,
+          "score": 0.9933
+        },
+        {
+          "text": "暮",
+          "reading": "く",
+          "start": 31.111,
+          "end": 31.391,
+          "score": 0.5114
+        },
+        {
+          "text": "れた",
+          "reading": "れた",
+          "start": 31.391,
+          "end": 31.631,
+          "score": 0.9544
+        }
+      ],
+      "flags": [],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.663Z",
+        "rangeStart": 27.711,
+        "rangeEnd": 31.871,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 6,
+      "text": "さよなら 100年先でまた会いましょう",
+      "start": 31.871,
+      "end": 36.341,
+      "words": [
+        {
+          "text": "さ",
+          "reading": "さ",
+          "start": 31.871,
+          "end": 32.771,
+          "score": 0.0003
+        },
+        {
+          "text": "よ",
+          "reading": "よ",
+          "start": 32.771,
+          "end": 33.051,
+          "score": 0.9168
+        },
+        {
+          "text": "なら",
+          "reading": "なら",
+          "start": 33.051,
+          "end": 33.351,
+          "score": 0.9995
+        },
+        {
+          "text": "100",
+          "reading": "ひゃく",
+          "start": 33.351,
+          "end": 33.851,
+          "score": 0.1389
+        },
+        {
+          "text": "年",
+          "reading": "ねん",
+          "start": 33.851,
+          "end": 34.311,
+          "score": 0.7578
+        },
+        {
+          "text": "先",
+          "reading": "さき",
+          "start": 34.311,
+          "end": 34.791,
+          "score": 0.9665
+        },
+        {
+          "text": "で",
+          "reading": "で",
+          "start": 34.791,
+          "end": 35.211,
+          "score": 0.0912
+        },
+        {
+          "text": "また",
+          "reading": "また",
+          "start": 35.211,
+          "end": 35.631,
+          "score": 0.756
+        },
+        {
+          "text": "会",
+          "reading": "あ",
+          "start": 35.631,
+          "end": 35.971,
+          "score": 0.8834
+        },
+        {
+          "text": "い",
+          "reading": "い",
+          "start": 35.971,
+          "end": 36.031,
+          "score": 0.9907
+        },
+        {
+          "text": "ましょう",
+          "reading": "ましょう",
+          "start": 36.031,
+          "end": 36.291,
+          "score": 0.9798
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.663Z",
+        "rangeStart": 31.871,
+        "rangeEnd": 36.341,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 8,
+      "text": "いつの間にか 花が落ちた",
+      "start": 40.111,
+      "end": 44.091,
+      "words": [
+        {
+          "text": "い",
+          "reading": "い",
+          "start": 40.111,
+          "end": 40.851,
+          "score": 0.0004
+        },
+        {
+          "text": "つ",
+          "reading": "つ",
+          "start": 40.851,
+          "end": 41.031,
+          "score": 0.9993
+        },
+        {
+          "text": "の",
+          "reading": "の",
+          "start": 41.031,
+          "end": 41.271,
+          "score": 0.9429
+        },
+        {
+          "text": "間",
+          "reading": "ま",
+          "start": 41.271,
+          "end": 41.571,
+          "score": 0.9093
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 41.571,
+          "end": 41.851,
+          "score": 0.9913
+        },
+        {
+          "text": "か",
+          "reading": "か",
+          "start": 41.851,
+          "end": 42.491,
+          "score": 0.9985
+        },
+        {
+          "text": "花",
+          "reading": "はな",
+          "start": 42.491,
+          "end": 42.831,
+          "score": 0.6458
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 42.831,
+          "end": 43.171,
+          "score": 0.9977
+        },
+        {
+          "text": "落",
+          "reading": "お",
+          "start": 43.171,
+          "end": 43.591,
+          "score": 0.9322
+        },
+        {
+          "text": "ち",
+          "reading": "ち",
+          "start": 43.591,
+          "end": 43.811,
+          "score": 0.9998
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 43.811,
+          "end": 44.071,
+          "score": 0.9946
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.663Z",
+        "rangeStart": 40.111,
+        "rangeEnd": 44.091,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 9,
+      "text": "誰かがわたしに嘘をついた",
+      "start": 44.091,
+      "end": 48.061,
+      "words": [
+        {
+          "text": "誰",
+          "reading": "だれ",
+          "start": 44.131,
+          "end": 44.851,
+          "score": 0.4922
+        },
+        {
+          "text": "か",
+          "reading": "か",
+          "start": 44.851,
+          "end": 45.171,
+          "score": 0.9974
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 45.171,
+          "end": 45.511,
+          "score": 0.9729
+        },
+        {
+          "text": "わ",
+          "reading": "わ",
+          "start": 45.511,
+          "end": 45.771,
+          "score": 0.0376
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 45.771,
+          "end": 45.871,
+          "score": 0.9996
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 45.871,
+          "end": 46.091,
+          "score": 0.9969
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 46.091,
+          "end": 46.471,
+          "score": 0.9905
+        },
+        {
+          "text": "嘘",
+          "reading": "うそ",
+          "start": 46.471,
+          "end": 46.931,
+          "score": 0.9544
+        },
+        {
+          "text": "を",
+          "reading": "を",
+          "start": 46.931,
+          "end": 47.291,
+          "score": 0.815
+        },
+        {
+          "text": "つ",
+          "reading": "つ",
+          "start": 47.291,
+          "end": 47.511,
+          "score": 0.9725
+        },
+        {
+          "text": "いた",
+          "reading": "いた",
+          "start": 47.511,
+          "end": 48.031,
+          "score": 0.9872
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.663Z",
+        "rangeStart": 44.091,
+        "rangeEnd": 48.061,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 10,
+      "text": "土砂降りでも構わず飛んでく",
+      "start": 48.061,
+      "end": 52.051,
+      "words": [
+        {
+          "text": "土砂降",
+          "reading": "どしゃぶ",
+          "start": 48.061,
+          "end": 49.081,
+          "score": 0.3637
+        },
+        {
+          "text": "り",
+          "reading": "り",
+          "start": 49.081,
+          "end": 49.421,
+          "score": 0.9977
+        },
+        {
+          "text": "でも",
+          "reading": "でも",
+          "start": 49.421,
+          "end": 49.861,
+          "score": 0.5224
+        },
+        {
+          "text": "構",
+          "reading": "かま",
+          "start": 49.861,
+          "end": 50.321,
+          "score": 0.8648
+        },
+        {
+          "text": "わ",
+          "reading": "わ",
+          "start": 50.321,
+          "end": 50.601,
+          "score": 0.9964
+        },
+        {
+          "text": "ず",
+          "reading": "ず",
+          "start": 50.601,
+          "end": 50.901,
+          "score": 0.9988
+        },
+        {
+          "text": "飛",
+          "reading": "と",
+          "start": 50.901,
+          "end": 51.241,
+          "score": 0.794
+        },
+        {
+          "text": "んで",
+          "reading": "んで",
+          "start": 51.241,
+          "end": 51.821,
+          "score": 0.0509
+        },
+        {
+          "text": "く",
+          "reading": "く",
+          "start": 51.821,
+          "end": 52.041,
+          "score": 0.4026
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.663Z",
+        "rangeStart": 48.061,
+        "rangeEnd": 52.051,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 11,
+      "text": "その力が欲しかった",
+      "start": 52.051,
+      "end": 57.891,
+      "words": [
+        {
+          "text": "そ",
+          "reading": "そ",
+          "start": 52.051,
+          "end": 52.531,
+          "score": 0.0003
+        },
+        {
+          "text": "の",
+          "reading": "の",
+          "start": 52.531,
+          "end": 52.891,
+          "score": 0.9833
+        },
+        {
+          "text": "力",
+          "reading": "ちから",
+          "start": 52.891,
+          "end": 53.711,
+          "score": 0.9427
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 53.711,
+          "end": 54.231,
+          "score": 0.9954
+        },
+        {
+          "text": "欲",
+          "reading": "ほ",
+          "start": 54.231,
+          "end": 54.531,
+          "score": 0.9883
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 54.531,
+          "end": 54.771,
+          "score": 0.995
+        },
+        {
+          "text": "かった",
+          "reading": "かった",
+          "start": 54.771,
+          "end": 55.731,
+          "score": 0.9996
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.663Z",
+        "rangeStart": 52.051,
+        "rangeEnd": 57.891,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 12,
+      "text": "誰かと恋に落ちて また砕けて やがて離れ離れ",
+      "start": 57.891,
+      "end": 65.961,
+      "words": [
+        {
+          "text": "誰",
+          "reading": "だれ",
+          "start": 57.891,
+          "end": 58.671,
+          "score": 0.4606
+        },
+        {
+          "text": "か",
+          "reading": "か",
+          "start": 58.671,
+          "end": 59.111,
+          "score": 0.9992
+        },
+        {
+          "text": "と",
+          "reading": "と",
+          "start": 59.111,
+          "end": 59.691,
+          "score": 0.9896
+        },
+        {
+          "text": "恋",
+          "reading": "こい",
+          "start": 59.691,
+          "end": 60.171,
+          "score": 0.9518
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 60.171,
+          "end": 60.551,
+          "score": 0.999
+        },
+        {
+          "text": "落",
+          "reading": "お",
+          "start": 60.551,
+          "end": 60.831,
+          "score": 0.8983
+        },
+        {
+          "text": "ち",
+          "reading": "ち",
+          "start": 60.831,
+          "end": 61.051,
+          "score": 0.9993
+        },
+        {
+          "text": "て",
+          "reading": "て",
+          "start": 61.051,
+          "end": 61.651,
+          "score": 0.9136
+        },
+        {
+          "text": "ま",
+          "reading": "ま",
+          "start": 61.651,
+          "end": 61.951,
+          "score": 0.4654
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 61.951,
+          "end": 62.171,
+          "score": 0.9759
+        },
+        {
+          "text": "砕",
+          "reading": "くだ",
+          "start": 62.171,
+          "end": 62.671,
+          "score": 0.7706
+        },
+        {
+          "text": "けて",
+          "reading": "けて",
+          "start": 62.671,
+          "end": 63.451,
+          "score": 0.9545
+        },
+        {
+          "text": "や",
+          "reading": "や",
+          "start": 63.451,
+          "end": 63.951,
+          "score": 0.8336
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 63.951,
+          "end": 64.251,
+          "score": 0.9981
+        },
+        {
+          "text": "て",
+          "reading": "て",
+          "start": 64.251,
+          "end": 64.391,
+          "score": 0.9986
+        },
+        {
+          "text": "離",
+          "reading": "はな",
+          "start": 64.391,
+          "end": 64.891,
+          "score": 0.9711
+        },
+        {
+          "text": "れ",
+          "reading": "れ",
+          "start": 64.891,
+          "end": 65.411,
+          "score": 0.9986
+        },
+        {
+          "text": "離",
+          "reading": "ばな",
+          "start": 65.411,
+          "end": 65.691,
+          "score": 0.7696
+        },
+        {
+          "text": "れ",
+          "reading": "れ",
+          "start": 65.691,
+          "end": 65.951,
+          "score": 0.7207
+        }
+      ],
+      "flags": [],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.663Z",
+        "rangeStart": 57.891,
+        "rangeEnd": 65.961,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 13,
+      "text": "口の中はたと血が滲んで 空に唾を吐く",
+      "start": 65.961,
+      "end": 73.611,
+      "words": [
+        {
+          "text": "口",
+          "reading": "くち",
+          "start": 65.961,
+          "end": 66.801,
+          "score": 0.2687
+        },
+        {
+          "text": "の",
+          "reading": "の",
+          "start": 66.801,
+          "end": 67.381,
+          "score": 0.9967
+        },
+        {
+          "text": "中",
+          "reading": "なか",
+          "start": 67.381,
+          "end": 67.801,
+          "score": 0.9672
+        },
+        {
+          "text": "は",
+          "reading": "は",
+          "start": 67.801,
+          "end": 68.121,
+          "score": 0.104
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 68.121,
+          "end": 68.281,
+          "score": 0.4685
+        },
+        {
+          "text": "と",
+          "reading": "と",
+          "start": 68.281,
+          "end": 68.541,
+          "score": 0.9073
+        },
+        {
+          "text": "血",
+          "reading": "ち",
+          "start": 68.541,
+          "end": 69.121,
+          "score": 0.417
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 69.121,
+          "end": 69.361,
+          "score": 0.9711
+        },
+        {
+          "text": "滲",
+          "reading": "にじ",
+          "start": 69.361,
+          "end": 69.701,
+          "score": 0.9964
+        },
+        {
+          "text": "んで",
+          "reading": "んで",
+          "start": 69.701,
+          "end": 70.321,
+          "score": 0.0182
+        },
+        {
+          "text": "空",
+          "reading": "そら",
+          "start": 70.321,
+          "end": 71.201,
+          "score": 0.1672
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 71.201,
+          "end": 71.601,
+          "score": 0.9867
+        },
+        {
+          "text": "唾",
+          "reading": "つば",
+          "start": 71.601,
+          "end": 72.021,
+          "score": 0.6522
+        },
+        {
+          "text": "を",
+          "reading": "を",
+          "start": 72.021,
+          "end": 72.401,
+          "score": 0.9946
+        },
+        {
+          "text": "吐",
+          "reading": "は",
+          "start": 72.401,
+          "end": 72.621,
+          "score": 0.9839
+        },
+        {
+          "text": "く",
+          "reading": "く",
+          "start": 72.621,
+          "end": 73.001,
+          "score": 0.9977
+        }
+      ],
+      "flags": [
+        "low-model-score",
+        "repeated-occurrence-listen"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.663Z",
+        "rangeStart": 65.961,
+        "rangeEnd": 73.611,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 14,
+      "text": "瞬け 羽を広げ 気儘に飛べ どこまでもゆけ",
+      "start": 73.611,
+      "end": 81.561,
+      "words": [
+        {
+          "text": "瞬",
+          "reading": "またた",
+          "start": 73.611,
+          "end": 74.471,
+          "score": 0.6581
+        },
+        {
+          "text": "け",
+          "reading": "け",
+          "start": 74.471,
+          "end": 75.431,
+          "score": 0.9493
+        },
+        {
+          "text": "羽",
+          "reading": "はね",
+          "start": 75.431,
+          "end": 75.871,
+          "score": 0.8399
+        },
+        {
+          "text": "を",
+          "reading": "を",
+          "start": 75.871,
+          "end": 76.231,
+          "score": 0.4687
+        },
+        {
+          "text": "広",
+          "reading": "ひろ",
+          "start": 76.231,
+          "end": 76.711,
+          "score": 0.8735
+        },
+        {
+          "text": "げ",
+          "reading": "げ",
+          "start": 76.711,
+          "end": 77.251,
+          "score": 0.9991
+        },
+        {
+          "text": "気儘",
+          "reading": "きまま",
+          "start": 77.251,
+          "end": 78.111,
+          "score": 0.6824
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 78.111,
+          "end": 78.531,
+          "score": 0.9959
+        },
+        {
+          "text": "飛",
+          "reading": "と",
+          "start": 78.531,
+          "end": 78.751,
+          "score": 0.9292
+        },
+        {
+          "text": "べ",
+          "reading": "べ",
+          "start": 78.751,
+          "end": 79.091,
+          "score": 0.6981
+        },
+        {
+          "text": "ど",
+          "reading": "ど",
+          "start": 79.091,
+          "end": 79.511,
+          "score": 0.8679
+        },
+        {
+          "text": "こ",
+          "reading": "こ",
+          "start": 79.511,
+          "end": 79.751,
+          "score": 0.9983
+        },
+        {
+          "text": "ま",
+          "reading": "ま",
+          "start": 79.751,
+          "end": 80.031,
+          "score": 0.9943
+        },
+        {
+          "text": "でも",
+          "reading": "でも",
+          "start": 80.031,
+          "end": 80.351,
+          "score": 0.9995
+        },
+        {
+          "text": "ゆ",
+          "reading": "ゆ",
+          "start": 80.351,
+          "end": 80.711,
+          "score": 0.0474
+        },
+        {
+          "text": "け",
+          "reading": "け",
+          "start": 80.711,
+          "end": 81.091,
+          "score": 0.8219
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.663Z",
+        "rangeStart": 73.611,
+        "rangeEnd": 81.561,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 15,
+      "text": "100年先も憶えてるかな 知らねえけれど",
+      "start": 81.561,
+      "end": 87.601,
+      "words": [
+        {
+          "text": "100",
+          "reading": "ひゃく",
+          "start": 81.561,
+          "end": 82.321,
+          "score": 0.0022
+        },
+        {
+          "text": "年",
+          "reading": "ねん",
+          "start": 82.321,
+          "end": 83.041,
+          "score": 0.8411
+        },
+        {
+          "text": "先",
+          "reading": "さき",
+          "start": 83.041,
+          "end": 83.261,
+          "score": 0.966
+        },
+        {
+          "text": "も",
+          "reading": "も",
+          "start": 83.261,
+          "end": 84.121,
+          "score": 0.9911
+        },
+        {
+          "text": "憶",
+          "reading": "おぼ",
+          "start": 84.121,
+          "end": 84.561,
+          "score": 0.5144
+        },
+        {
+          "text": "えて",
+          "reading": "えて",
+          "start": 84.561,
+          "end": 85.001,
+          "score": 0.9939
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 85.001,
+          "end": 85.221,
+          "score": 0.9183
+        },
+        {
+          "text": "かな",
+          "reading": "かな",
+          "start": 85.221,
+          "end": 85.861,
+          "score": 0.9772
+        },
+        {
+          "text": "知",
+          "reading": "し",
+          "start": 85.861,
+          "end": 86.301,
+          "score": 0.6928
+        },
+        {
+          "text": "ら",
+          "reading": "ら",
+          "start": 86.301,
+          "end": 86.401,
+          "score": 0.9967
+        },
+        {
+          "text": "ね",
+          "reading": "ね",
+          "start": 86.401,
+          "end": 87.001,
+          "score": 0.6943
+        },
+        {
+          "text": "え",
+          "reading": "え",
+          "start": 87.001,
+          "end": 87.101,
+          "score": 0.8793
+        },
+        {
+          "text": "けれ",
+          "reading": "けれ",
+          "start": 87.101,
+          "end": 87.261,
+          "score": 0.9255
+        },
+        {
+          "text": "ど",
+          "reading": "ど",
+          "start": 87.261,
+          "end": 87.541,
+          "score": 0.9936
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.663Z",
+        "rangeStart": 81.561,
+        "rangeEnd": 87.601,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 17,
+      "text": "しぐるるやしぐるる町へ歩み入る",
+      "start": 100.321,
+      "end": 105.531,
+      "words": [
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 100.601,
+          "end": 101.101,
+          "score": 0.0006
+        },
+        {
+          "text": "ぐ",
+          "reading": "ぐ",
+          "start": 101.101,
+          "end": 101.381,
+          "score": 0.9765
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 101.381,
+          "end": 101.501,
+          "score": 0.9886
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 101.501,
+          "end": 101.741,
+          "score": 0.971
+        },
+        {
+          "text": "や",
+          "reading": "や",
+          "start": 101.741,
+          "end": 102.001,
+          "score": 0.6576
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 102.001,
+          "end": 102.361,
+          "score": 0.2808
+        },
+        {
+          "text": "ぐ",
+          "reading": "ぐ",
+          "start": 102.361,
+          "end": 102.821,
+          "score": 0.9987
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 102.821,
+          "end": 103.141,
+          "score": 0.9924
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 103.141,
+          "end": 103.361,
+          "score": 0.9582
+        },
+        {
+          "text": "町",
+          "reading": "まち",
+          "start": 103.361,
+          "end": 103.801,
+          "score": 0.5208
+        },
+        {
+          "text": "へ",
+          "reading": "へ",
+          "start": 103.801,
+          "end": 104.201,
+          "score": 0.9966
+        },
+        {
+          "text": "歩",
+          "reading": "あゆ",
+          "start": 104.201,
+          "end": 104.661,
+          "score": 0.9502
+        },
+        {
+          "text": "み",
+          "reading": "み",
+          "start": 104.661,
+          "end": 105.161,
+          "score": 0.9911
+        },
+        {
+          "text": "入",
+          "reading": "い",
+          "start": 105.161,
+          "end": 105.341,
+          "score": 0.6705
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 105.341,
+          "end": 105.501,
+          "score": 0.7368
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.663Z",
+        "rangeStart": 100.321,
+        "rangeEnd": 105.531,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 18,
+      "text": "そこかしこで袖触れる",
+      "start": 105.531,
+      "end": 108.911,
+      "words": [
+        {
+          "text": "そ",
+          "reading": "そ",
+          "start": 105.531,
+          "end": 105.931,
+          "score": 0.0001
+        },
+        {
+          "text": "こ",
+          "reading": "こ",
+          "start": 105.931,
+          "end": 106.271,
+          "score": 0.992
+        },
+        {
+          "text": "か",
+          "reading": "か",
+          "start": 106.271,
+          "end": 106.611,
+          "score": 0.4309
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 106.611,
+          "end": 106.791,
+          "score": 0.9842
+        },
+        {
+          "text": "こ",
+          "reading": "こ",
+          "start": 106.791,
+          "end": 107.051,
+          "score": 0.9589
+        },
+        {
+          "text": "で",
+          "reading": "で",
+          "start": 107.051,
+          "end": 107.231,
+          "score": 0.871
+        },
+        {
+          "text": "袖",
+          "reading": "そで",
+          "start": 107.231,
+          "end": 107.671,
+          "score": 0.6447
+        },
+        {
+          "text": "触",
+          "reading": "ふ",
+          "start": 107.671,
+          "end": 108.091,
+          "score": 0.8346
+        },
+        {
+          "text": "れる",
+          "reading": "れる",
+          "start": 108.091,
+          "end": 108.531,
+          "score": 0.1816
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 105.531,
+        "rangeEnd": 108.911,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 20,
+      "text": "ああ居なかった",
+      "start": 113.041,
+      "end": 116.871,
+      "words": [
+        {
+          "text": "あ",
+          "reading": "あ",
+          "start": 113.041,
+          "end": 114.021,
+          "score": 0.001
+        },
+        {
+          "text": "あ",
+          "reading": "あ",
+          "start": 114.021,
+          "end": 114.801,
+          "score": 0.5333
+        },
+        {
+          "text": "居",
+          "reading": "い",
+          "start": 114.801,
+          "end": 115.081,
+          "score": 0.501
+        },
+        {
+          "text": "な",
+          "reading": "な",
+          "start": 115.081,
+          "end": 115.421,
+          "score": 0.3086
+        },
+        {
+          "text": "かった",
+          "reading": "かった",
+          "start": 115.421,
+          "end": 115.961,
+          "score": 0.4019
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 113.041,
+        "rangeEnd": 116.871,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 21,
+      "text": "したり顔で 触らないで",
+      "start": 116.871,
+      "end": 120.851,
+      "words": [
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 116.871,
+          "end": 117.591,
+          "score": 0.0061
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 117.591,
+          "end": 117.731,
+          "score": 0.0584
+        },
+        {
+          "text": "り",
+          "reading": "り",
+          "start": 117.731,
+          "end": 118.051,
+          "score": 0.9966
+        },
+        {
+          "text": "顔",
+          "reading": "がお",
+          "start": 118.051,
+          "end": 118.491,
+          "score": 0.9897
+        },
+        {
+          "text": "で",
+          "reading": "で",
+          "start": 118.491,
+          "end": 119.191,
+          "score": 0.9498
+        },
+        {
+          "text": "触",
+          "reading": "さわ",
+          "start": 119.191,
+          "end": 119.631,
+          "score": 0.7624
+        },
+        {
+          "text": "ら",
+          "reading": "ら",
+          "start": 119.631,
+          "end": 119.911,
+          "score": 0.9816
+        },
+        {
+          "text": "ない",
+          "reading": "ない",
+          "start": 119.911,
+          "end": 120.491,
+          "score": 0.9984
+        },
+        {
+          "text": "で",
+          "reading": "で",
+          "start": 120.491,
+          "end": 120.831,
+          "score": 0.9975
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 116.871,
+        "rangeEnd": 120.851,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 22,
+      "text": "背中を殴りつける的外れ",
+      "start": 120.851,
+      "end": 124.851,
+      "words": [
+        {
+          "text": "背中",
+          "reading": "せなか",
+          "start": 120.891,
+          "end": 121.731,
+          "score": 0.7474
+        },
+        {
+          "text": "を",
+          "reading": "を",
+          "start": 121.731,
+          "end": 121.891,
+          "score": 0.9978
+        },
+        {
+          "text": "殴",
+          "reading": "なぐ",
+          "start": 121.891,
+          "end": 122.351,
+          "score": 0.9788
+        },
+        {
+          "text": "り",
+          "reading": "り",
+          "start": 122.351,
+          "end": 122.611,
+          "score": 0.9947
+        },
+        {
+          "text": "つ",
+          "reading": "つ",
+          "start": 122.611,
+          "end": 122.891,
+          "score": 0.7489
+        },
+        {
+          "text": "ける",
+          "reading": "ける",
+          "start": 122.891,
+          "end": 123.331,
+          "score": 0.9941
+        },
+        {
+          "text": "的外",
+          "reading": "まとはず",
+          "start": 123.331,
+          "end": 124.411,
+          "score": 0.3529
+        },
+        {
+          "text": "れ",
+          "reading": "れ",
+          "start": 124.411,
+          "end": 124.831,
+          "score": 0.9645
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 120.851,
+        "rangeEnd": 124.851,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 24,
+      "text": "わたしは春を見る",
+      "start": 129.331,
+      "end": 134.651,
+      "words": [
+        {
+          "text": "わ",
+          "reading": "わ",
+          "start": 129.331,
+          "end": 129.791,
+          "score": 0.0085
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 129.791,
+          "end": 130.311,
+          "score": 0.9987
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 130.311,
+          "end": 130.591,
+          "score": 0.9875
+        },
+        {
+          "text": "は",
+          "reading": "は",
+          "start": 130.591,
+          "end": 130.811,
+          "score": 0.9757
+        },
+        {
+          "text": "春",
+          "reading": "はる",
+          "start": 130.811,
+          "end": 131.211,
+          "score": 0.9147
+        },
+        {
+          "text": "を",
+          "reading": "を",
+          "start": 131.211,
+          "end": 131.711,
+          "score": 0.9973
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "start": 131.711,
+          "end": 132.131,
+          "score": 0.6956
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 132.131,
+          "end": 132.871,
+          "score": 0.9942
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 129.331,
+        "rangeEnd": 134.651,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 25,
+      "text": "誰かを愛したくて でも痛くて いつしか雨霰",
+      "start": 134.651,
+      "end": 142.701,
+      "words": [
+        {
+          "text": "誰",
+          "reading": "だれ",
+          "start": 134.651,
+          "end": 135.451,
+          "score": 0.4801
+        },
+        {
+          "text": "か",
+          "reading": "か",
+          "start": 135.451,
+          "end": 135.871,
+          "score": 0.9981
+        },
+        {
+          "text": "を",
+          "reading": "を",
+          "start": 135.871,
+          "end": 136.511,
+          "score": 0.9713
+        },
+        {
+          "text": "愛",
+          "reading": "あい",
+          "start": 136.511,
+          "end": 136.911,
+          "score": 0.9196
+        },
+        {
+          "text": "した",
+          "reading": "した",
+          "start": 136.911,
+          "end": 137.391,
+          "score": 0.9984
+        },
+        {
+          "text": "く",
+          "reading": "く",
+          "start": 137.391,
+          "end": 137.771,
+          "score": 0.9976
+        },
+        {
+          "text": "て",
+          "reading": "て",
+          "start": 137.771,
+          "end": 138.351,
+          "score": 0.994
+        },
+        {
+          "text": "でも",
+          "reading": "でも",
+          "start": 138.351,
+          "end": 138.971,
+          "score": 0.8389
+        },
+        {
+          "text": "痛",
+          "reading": "いた",
+          "start": 138.971,
+          "end": 139.331,
+          "score": 0.9248
+        },
+        {
+          "text": "く",
+          "reading": "く",
+          "start": 139.331,
+          "end": 139.731,
+          "score": 0.9981
+        },
+        {
+          "text": "て",
+          "reading": "て",
+          "start": 139.731,
+          "end": 140.391,
+          "score": 0.9988
+        },
+        {
+          "text": "い",
+          "reading": "い",
+          "start": 140.391,
+          "end": 140.731,
+          "score": 0.7917
+        },
+        {
+          "text": "つ",
+          "reading": "つ",
+          "start": 140.731,
+          "end": 140.931,
+          "score": 0.9995
+        },
+        {
+          "text": "しか",
+          "reading": "しか",
+          "start": 140.931,
+          "end": 141.391,
+          "score": 0.9883
+        },
+        {
+          "text": "雨霰",
+          "reading": "あめあられ",
+          "start": 141.391,
+          "end": 142.531,
+          "score": 0.4693
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 134.651,
+        "rangeEnd": 142.701,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 26,
+      "text": "繋がれてた縄を握りしめて しかと噛みちぎる",
+      "start": 142.701,
+      "end": 150.291,
+      "words": [
+        {
+          "text": "繋",
+          "reading": "つな",
+          "start": 142.701,
+          "end": 143.581,
+          "score": 0.6579
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 143.581,
+          "end": 144.001,
+          "score": 0.9993
+        },
+        {
+          "text": "れて",
+          "reading": "れて",
+          "start": 144.001,
+          "end": 144.321,
+          "score": 0.9147
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 144.321,
+          "end": 144.541,
+          "score": 0.7036
+        },
+        {
+          "text": "縄",
+          "reading": "なわ",
+          "start": 144.541,
+          "end": 144.921,
+          "score": 0.5421
+        },
+        {
+          "text": "を",
+          "reading": "を",
+          "start": 144.921,
+          "end": 145.301,
+          "score": 0.94
+        },
+        {
+          "text": "握",
+          "reading": "にぎ",
+          "start": 145.301,
+          "end": 146.001,
+          "score": 0.9804
+        },
+        {
+          "text": "り",
+          "reading": "り",
+          "start": 146.001,
+          "end": 146.281,
+          "score": 0.9971
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 146.281,
+          "end": 146.641,
+          "score": 0.2999
+        },
+        {
+          "text": "めて",
+          "reading": "めて",
+          "start": 146.641,
+          "end": 147.081,
+          "score": 0.9718
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 147.081,
+          "end": 147.761,
+          "score": 0.0373
+        },
+        {
+          "text": "か",
+          "reading": "か",
+          "start": 147.761,
+          "end": 148.021,
+          "score": 0.6348
+        },
+        {
+          "text": "と",
+          "reading": "と",
+          "start": 148.021,
+          "end": 148.261,
+          "score": 0.3255
+        },
+        {
+          "text": "噛",
+          "reading": "か",
+          "start": 148.261,
+          "end": 148.541,
+          "score": 0.835
+        },
+        {
+          "text": "み",
+          "reading": "み",
+          "start": 148.541,
+          "end": 148.781,
+          "score": 0.9952
+        },
+        {
+          "text": "ち",
+          "reading": "ち",
+          "start": 148.781,
+          "end": 149.081,
+          "score": 0.7849
+        },
+        {
+          "text": "ぎ",
+          "reading": "ぎ",
+          "start": 149.081,
+          "end": 149.381,
+          "score": 0.9969
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 149.381,
+          "end": 149.821,
+          "score": 0.9978
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 142.701,
+        "rangeEnd": 150.291,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 27,
+      "text": "貫け 狙い定め 蓋し虎へ どこまでもゆけ",
+      "start": 150.291,
+      "end": 158.491,
+      "words": [
+        {
+          "text": "貫",
+          "reading": "つらぬ",
+          "start": 150.291,
+          "end": 151.211,
+          "score": 0.6589
+        },
+        {
+          "text": "け",
+          "reading": "け",
+          "start": 151.211,
+          "end": 151.891,
+          "score": 0.9873
+        },
+        {
+          "text": "狙",
+          "reading": "ねら",
+          "start": 151.891,
+          "end": 152.631,
+          "score": 0.8941
+        },
+        {
+          "text": "い",
+          "reading": "い",
+          "start": 152.631,
+          "end": 153.031,
+          "score": 0.9984
+        },
+        {
+          "text": "定",
+          "reading": "さだ",
+          "start": 153.031,
+          "end": 153.431,
+          "score": 0.4252
+        },
+        {
+          "text": "め",
+          "reading": "め",
+          "start": 153.431,
+          "end": 154.071,
+          "score": 0.9923
+        },
+        {
+          "text": "蓋",
+          "reading": "けだ",
+          "start": 154.071,
+          "end": 154.551,
+          "score": 0.5888
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 154.551,
+          "end": 154.931,
+          "score": 0.6361
+        },
+        {
+          "text": "虎",
+          "reading": "とら",
+          "start": 154.931,
+          "end": 155.291,
+          "score": 0.3478
+        },
+        {
+          "text": "へ",
+          "reading": "へ",
+          "start": 155.291,
+          "end": 155.811,
+          "score": 0.7189
+        },
+        {
+          "text": "ど",
+          "reading": "ど",
+          "start": 155.811,
+          "end": 156.251,
+          "score": 0.6959
+        },
+        {
+          "text": "こ",
+          "reading": "こ",
+          "start": 156.251,
+          "end": 156.491,
+          "score": 0.9985
+        },
+        {
+          "text": "ま",
+          "reading": "ま",
+          "start": 156.491,
+          "end": 156.711,
+          "score": 0.993
+        },
+        {
+          "text": "でも",
+          "reading": "でも",
+          "start": 156.711,
+          "end": 157.031,
+          "score": 0.9996
+        },
+        {
+          "text": "ゆ",
+          "reading": "ゆ",
+          "start": 157.031,
+          "end": 157.431,
+          "score": 0.039
+        },
+        {
+          "text": "け",
+          "reading": "け",
+          "start": 157.431,
+          "end": 157.851,
+          "score": 0.9724
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 150.291,
+        "rangeEnd": 158.491,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 28,
+      "text": "100年先のあなたに会いたい 消え失せるなよ",
+      "start": 158.491,
+      "end": 164.714,
+      "words": [
+        {
+          "text": "100",
+          "reading": "ひゃく",
+          "start": 158.491,
+          "end": 159.051,
+          "score": 0.0011
+        },
+        {
+          "text": "年",
+          "reading": "ねん",
+          "start": 159.051,
+          "end": 159.751,
+          "score": 0.8018
+        },
+        {
+          "text": "先",
+          "reading": "さき",
+          "start": 159.751,
+          "end": 159.991,
+          "score": 0.98
+        },
+        {
+          "text": "の",
+          "reading": "の",
+          "start": 159.991,
+          "end": 160.871,
+          "score": 0.9967
+        },
+        {
+          "text": "あ",
+          "reading": "あ",
+          "start": 160.871,
+          "end": 160.971,
+          "score": 0.2509
+        },
+        {
+          "text": "なた",
+          "reading": "なた",
+          "start": 160.971,
+          "end": 161.351,
+          "score": 0.7327
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 161.351,
+          "end": 161.771,
+          "score": 0.9728
+        },
+        {
+          "text": "会",
+          "reading": "あ",
+          "start": 161.771,
+          "end": 161.971,
+          "score": 0.6198
+        },
+        {
+          "text": "いた",
+          "reading": "いた",
+          "start": 161.971,
+          "end": 162.211,
+          "score": 0.8994
+        },
+        {
+          "text": "い",
+          "reading": "い",
+          "start": 162.211,
+          "end": 162.711,
+          "score": 0.9987
+        },
+        {
+          "text": "消",
+          "reading": "き",
+          "start": 162.711,
+          "end": 162.991,
+          "score": 0.8662
+        },
+        {
+          "text": "え",
+          "reading": "え",
+          "start": 162.991,
+          "end": 163.291,
+          "score": 0.9111
+        },
+        {
+          "text": "失",
+          "reading": "う",
+          "start": 163.291,
+          "end": 163.631,
+          "score": 0.4318
+        },
+        {
+          "text": "せ",
+          "reading": "せ",
+          "start": 163.631,
+          "end": 163.811,
+          "score": 0.915
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 163.811,
+          "end": 163.951,
+          "score": 0.9936
+        },
+        {
+          "text": "な",
+          "reading": "な",
+          "start": 163.951,
+          "end": 164.051,
+          "score": 0.9888
+        },
+        {
+          "text": "よ",
+          "reading": "よ",
+          "start": 164.051,
+          "end": 164.451,
+          "score": 0.9996
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 158.491,
+        "rangeEnd": 164.714,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 30,
+      "text": "今恋に落ちて また砕けて 離れ離れ",
+      "start": 167.521,
+      "end": 174.171,
+      "words": [
+        {
+          "text": "今",
+          "reading": "いま",
+          "start": 167.521,
+          "end": 168.641,
+          "score": 0.4521
+        },
+        {
+          "text": "恋",
+          "reading": "こい",
+          "start": 168.641,
+          "end": 169.381,
+          "score": 0.8007
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 169.381,
+          "end": 169.721,
+          "score": 0.9908
+        },
+        {
+          "text": "落",
+          "reading": "お",
+          "start": 169.721,
+          "end": 170.021,
+          "score": 0.8608
+        },
+        {
+          "text": "ち",
+          "reading": "ち",
+          "start": 170.021,
+          "end": 170.241,
+          "score": 0.9995
+        },
+        {
+          "text": "て",
+          "reading": "て",
+          "start": 170.241,
+          "end": 170.641,
+          "score": 0.135
+        },
+        {
+          "text": "ま",
+          "reading": "ま",
+          "start": 170.641,
+          "end": 171.141,
+          "score": 0.6942
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 171.141,
+          "end": 171.381,
+          "score": 0.8327
+        },
+        {
+          "text": "砕",
+          "reading": "くだ",
+          "start": 171.381,
+          "end": 171.821,
+          "score": 0.9692
+        },
+        {
+          "text": "けて",
+          "reading": "けて",
+          "start": 171.821,
+          "end": 172.741,
+          "score": 0.1698
+        },
+        {
+          "text": "離",
+          "reading": "はな",
+          "start": 172.741,
+          "end": 173.361,
+          "score": 0.6796
+        },
+        {
+          "text": "れ",
+          "reading": "れ",
+          "start": 173.361,
+          "end": 173.721,
+          "score": 0.9725
+        },
+        {
+          "text": "離",
+          "reading": "ばな",
+          "start": 173.721,
+          "end": 173.941,
+          "score": 0.8649
+        },
+        {
+          "text": "れ",
+          "reading": "れ",
+          "start": 173.941,
+          "end": 174.141,
+          "score": 0.9909
+        }
+      ],
+      "flags": [],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 167.521,
+        "rangeEnd": 174.171,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 31,
+      "text": "口の中はたと血が滲んで 空に唾を吐く",
+      "start": 174.171,
+      "end": 183.171,
+      "words": [
+        {
+          "text": "口",
+          "reading": "くち",
+          "start": 174.171,
+          "end": 175.011,
+          "score": 0.4568
+        },
+        {
+          "text": "の",
+          "reading": "の",
+          "start": 175.011,
+          "end": 175.611,
+          "score": 0.999
+        },
+        {
+          "text": "中",
+          "reading": "なか",
+          "start": 175.611,
+          "end": 175.991,
+          "score": 0.9531
+        },
+        {
+          "text": "は",
+          "reading": "は",
+          "start": 175.991,
+          "end": 176.331,
+          "score": 0.155
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 176.331,
+          "end": 176.531,
+          "score": 0.4744
+        },
+        {
+          "text": "と",
+          "reading": "と",
+          "start": 176.531,
+          "end": 176.751,
+          "score": 0.8196
+        },
+        {
+          "text": "血",
+          "reading": "ち",
+          "start": 176.751,
+          "end": 177.291,
+          "score": 0.0046
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 177.291,
+          "end": 177.591,
+          "score": 0.9852
+        },
+        {
+          "text": "滲",
+          "reading": "にじ",
+          "start": 177.591,
+          "end": 178.011,
+          "score": 0.9903
+        },
+        {
+          "text": "んで",
+          "reading": "んで",
+          "start": 178.011,
+          "end": 178.611,
+          "score": 0.973
+        },
+        {
+          "text": "空",
+          "reading": "そら",
+          "start": 178.611,
+          "end": 179.391,
+          "score": 0.7488
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 179.391,
+          "end": 179.751,
+          "score": 0.9978
+        },
+        {
+          "text": "唾",
+          "reading": "つば",
+          "start": 179.751,
+          "end": 180.191,
+          "score": 0.6655
+        },
+        {
+          "text": "を",
+          "reading": "を",
+          "start": 180.191,
+          "end": 180.671,
+          "score": 0.9956
+        },
+        {
+          "text": "吐",
+          "reading": "は",
+          "start": 180.671,
+          "end": 180.951,
+          "score": 0.9922
+        },
+        {
+          "text": "く",
+          "reading": "く",
+          "start": 180.951,
+          "end": 181.711,
+          "score": 0.9974
+        }
+      ],
+      "flags": [
+        "low-model-score",
+        "repeated-occurrence-listen"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 174.171,
+        "rangeEnd": 183.171,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 32,
+      "text": "今羽を広げ 気儘に飛べ どこまでもゆけ",
+      "start": 183.171,
+      "end": 189.971,
+      "words": [
+        {
+          "text": "今",
+          "reading": "いま",
+          "start": 183.171,
+          "end": 184.331,
+          "score": 0.43
+        },
+        {
+          "text": "羽",
+          "reading": "はね",
+          "start": 184.331,
+          "end": 185.031,
+          "score": 0.5209
+        },
+        {
+          "text": "を",
+          "reading": "を",
+          "start": 185.031,
+          "end": 185.351,
+          "score": 0.4526
+        },
+        {
+          "text": "広",
+          "reading": "ひろ",
+          "start": 185.351,
+          "end": 185.811,
+          "score": 0.6781
+        },
+        {
+          "text": "げ",
+          "reading": "げ",
+          "start": 185.811,
+          "end": 186.491,
+          "score": 0.995
+        },
+        {
+          "text": "気儘",
+          "reading": "きまま",
+          "start": 186.491,
+          "end": 187.311,
+          "score": 0.2462
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 187.311,
+          "end": 187.731,
+          "score": 0.9725
+        },
+        {
+          "text": "飛",
+          "reading": "と",
+          "start": 187.731,
+          "end": 187.891,
+          "score": 0.1567
+        },
+        {
+          "text": "べ",
+          "reading": "べ",
+          "start": 187.891,
+          "end": 188.271,
+          "score": 0.8218
+        },
+        {
+          "text": "ど",
+          "reading": "ど",
+          "start": 188.271,
+          "end": 188.671,
+          "score": 0.001
+        },
+        {
+          "text": "こ",
+          "reading": "こ",
+          "start": 188.671,
+          "end": 188.931,
+          "score": 0.9928
+        },
+        {
+          "text": "ま",
+          "reading": "ま",
+          "start": 188.931,
+          "end": 189.191,
+          "score": 0.9457
+        },
+        {
+          "text": "でも",
+          "reading": "でも",
+          "start": 189.191,
+          "end": 189.511,
+          "score": 0.9993
+        },
+        {
+          "text": "ゆ",
+          "reading": "ゆ",
+          "start": 189.511,
+          "end": 189.891,
+          "score": 0.0452
+        },
+        {
+          "text": "け",
+          "reading": "け",
+          "start": 189.891,
+          "end": 189.951,
+          "score": 0.9578
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 183.171,
+        "rangeEnd": 189.971,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 33,
+      "text": "生まれた日からわたしでいたんだ 知らなかっただろ",
+      "start": 189.971,
+      "end": 195.831,
+      "words": [
+        {
+          "text": "生",
+          "reading": "う",
+          "start": 189.971,
+          "end": 190.591,
+          "score": 0.4732
+        },
+        {
+          "text": "ま",
+          "reading": "ま",
+          "start": 190.591,
+          "end": 191.031,
+          "score": 0.999
+        },
+        {
+          "text": "れた",
+          "reading": "れた",
+          "start": 191.031,
+          "end": 191.251,
+          "score": 0.8252
+        },
+        {
+          "text": "日",
+          "reading": "ひ",
+          "start": 191.251,
+          "end": 191.411,
+          "score": 0.9632
+        },
+        {
+          "text": "から",
+          "reading": "から",
+          "start": 191.411,
+          "end": 192.171,
+          "score": 0.9912
+        },
+        {
+          "text": "わ",
+          "reading": "わ",
+          "start": 192.171,
+          "end": 192.451,
+          "score": 0.0087
+        },
+        {
+          "text": "た",
+          "reading": "た",
+          "start": 192.451,
+          "end": 192.591,
+          "score": 0.9843
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 192.591,
+          "end": 193.071,
+          "score": 0.7917
+        },
+        {
+          "text": "で",
+          "reading": "で",
+          "start": 193.071,
+          "end": 193.191,
+          "score": 0.9813
+        },
+        {
+          "text": "いた",
+          "reading": "いた",
+          "start": 193.191,
+          "end": 193.391,
+          "score": 0.9539
+        },
+        {
+          "text": "んだ",
+          "reading": "んだ",
+          "start": 193.391,
+          "end": 194.011,
+          "score": 0.9948
+        },
+        {
+          "text": "知",
+          "reading": "し",
+          "start": 194.011,
+          "end": 194.451,
+          "score": 0.806
+        },
+        {
+          "text": "ら",
+          "reading": "ら",
+          "start": 194.451,
+          "end": 194.731,
+          "score": 0.9948
+        },
+        {
+          "text": "な",
+          "reading": "な",
+          "start": 194.731,
+          "end": 195.051,
+          "score": 0.9974
+        },
+        {
+          "text": "かった",
+          "reading": "かった",
+          "start": 195.051,
+          "end": 195.351,
+          "score": 0.9995
+        },
+        {
+          "text": "だ",
+          "reading": "だ",
+          "start": 195.351,
+          "end": 195.471,
+          "score": 0.9679
+        },
+        {
+          "text": "ろ",
+          "reading": "ろ",
+          "start": 195.471,
+          "end": 195.711,
+          "score": 0.0746
+        }
+      ],
+      "flags": [
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:48:53.664Z",
+        "rangeStart": 189.971,
+        "rangeEnd": 195.831,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 0,
+      "text": "どこから春が巡り来るのか",
+      "start": 8.011,
+      "end": 11.911,
+      "words": [
+        {
+          "text": "ど",
+          "reading": "ど",
+          "start": 8.011,
+          "end": 8.511,
+          "score": 0.538
+        },
+        {
+          "text": "こ",
+          "reading": "こ",
+          "start": 8.511,
+          "end": 8.731,
+          "score": 0.9988
+        },
+        {
+          "text": "から",
+          "reading": "から",
+          "start": 8.731,
+          "end": 9.111,
+          "score": 0.0029
+        },
+        {
+          "text": "春",
+          "reading": "はる",
+          "start": 9.111,
+          "end": 9.671,
+          "score": 0.0313
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 9.671,
+          "end": 9.911,
+          "score": 0.9799
+        },
+        {
+          "text": "巡",
+          "reading": "めぐ",
+          "start": 9.911,
+          "end": 10.871,
+          "score": 0.8329
+        },
+        {
+          "text": "り",
+          "reading": "り",
+          "start": 10.871,
+          "end": 10.911,
+          "score": 0.9401
+        },
+        {
+          "text": "来",
+          "reading": "く",
+          "start": 10.911,
+          "end": 11.011,
+          "score": 0.5098
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 11.011,
+          "end": 11.431,
+          "score": 0.9944
+        },
+        {
+          "text": "の",
+          "reading": "の",
+          "start": 11.431,
+          "end": 11.631,
+          "score": 0.9943
+        },
+        {
+          "text": "か",
+          "reading": "か",
+          "start": 11.631,
+          "end": 11.711,
+          "score": 0.934
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-dynamic",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:49:33.003Z",
+        "rangeStart": 8.011,
+        "rangeEnd": 11.911,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 23,
+      "text": "人が宣う地獄の先にこそ",
+      "start": 124.851,
+      "end": 129.331,
+      "words": [
+        {
+          "text": "人",
+          "reading": "ひと",
+          "start": 124.851,
+          "end": 125.351,
+          "score": 0.7607
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 125.351,
+          "end": 125.571,
+          "score": 0.8638
+        },
+        {
+          "text": "宣",
+          "reading": "のたま",
+          "start": 125.571,
+          "end": 126.251,
+          "score": 0.074
+        },
+        {
+          "text": "う",
+          "reading": "う",
+          "start": 126.251,
+          "end": 126.791,
+          "score": 0.9527
+        },
+        {
+          "text": "地獄",
+          "reading": "じごく",
+          "start": 126.791,
+          "end": 127.511,
+          "score": 0.6576
+        },
+        {
+          "text": "の",
+          "reading": "の",
+          "start": 127.511,
+          "end": 127.691,
+          "score": 0.9967
+        },
+        {
+          "text": "先",
+          "reading": "さき",
+          "start": 127.691,
+          "end": 128.331,
+          "score": 0.9917
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 128.331,
+          "end": 128.971,
+          "score": 0.9911
+        },
+        {
+          "text": "こ",
+          "reading": "こ",
+          "start": 128.971,
+          "end": 129.171,
+          "score": 0.886
+        },
+        {
+          "text": "そ",
+          "reading": "そ",
+          "start": 129.171,
+          "end": 129.211,
+          "score": 0.9954
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-dynamic",
+        "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+        "generatedAt": "2026-11-27T09:49:33.003Z",
+        "rangeStart": 124.851,
+        "rangeEnd": 129.331,
+        "sourceFingerprint": "504247f014504d31818f497ff568040a4b9b9abf303d88c2ae4ec72c48117fc7",
+        "audioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+        "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    }
+  ]
+}

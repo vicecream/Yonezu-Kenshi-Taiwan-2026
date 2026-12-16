@@ -1,0 +1,16 @@
+{
+  "basis": "Exact original audio decoded in browser; saved timings checked against its media clock in isolated storage. No human listening or live YouTube verification.",
+  "songId": "JaneDoe",
+  "audioSha256": "5d193db5f84b7dfa46a8c59582cf61357ef0dbf78fb5192e18f66e3625fdc18f",
+  "line": 1,
+  "checks": [
+    "Real audio gap retains its preceding word and table row",
+    "Raw mode exposes the same gap on the real media clock",
+    "Real audio seeking switches to the next word at its recorded onset",
+    "Real audio playback advances the highlight and table together",
+    "Actual lyrics and continuity controls fit mobile",
+    "Original saved review remains byte-for-byte unchanged",
+    "No browser errors"
+  ],
+  "errors": []
+}

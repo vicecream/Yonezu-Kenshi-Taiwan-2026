@@ -1,0 +1,854 @@
+{
+  "format": "yonezu-reviewed-bounds-word-alignment-v1",
+  "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+  "startedAt": "2026-11-27T09:30:09.694Z",
+  "method": "Known-text audio alignment inside the saved manual start/end of each line; no interpolation or line-bound changes",
+  "listeningPerformed": false,
+  "write": true,
+  "base": "http://localhost:5176/",
+  "work": "D:\\Codex\\.yonezu-karaoke-tools\\batch-realign-2026-11-27T09-30-09-693Z",
+  "output": "D:\\Codex\\Yonezu-Kenshi-Taiwan-2026\\artifacts\\timing-review\\songs-6-9-word-alignment-2026-11-27",
+  "backup": "D:\\Codex\\.yonezu-timing-review\\before-word-alignment\\batch-realign-2026-11-27T09-30-09-693Z",
+  "state": "complete-with-pending-lines",
+  "songs": [
+    {
+      "id": "Yumeutsutsu",
+      "title": "ゆめうつつ",
+      "lines": 46,
+      "originalRevision": "70c73022-a530-4f70-a43e-f91d357e65a6",
+      "beforeWordReady": 0,
+      "sourceAudioSha256": "f1c539615babf4e455050bec4fe2984244f48ca282b85f966746c5bab5a4f0d9",
+      "alignmentAudioSha256": "a5da380e1a24c98a15bc17d0b2cca3d8d42f9a753e3062f2079ea6c41113ec53",
+      "state": "saved",
+      "ctcFailures": [
+        {
+          "line": 1,
+          "reason": "Low average model score: 0.0858"
+        },
+        {
+          "line": 2,
+          "reason": "Low average model score: 0.0385"
+        },
+        {
+          "line": 3,
+          "reason": "Low average model score: 0.0447"
+        },
+        {
+          "line": 4,
+          "reason": "Low average model score: 0.0238"
+        },
+        {
+          "line": 5,
+          "reason": "Low average model score: 0.0024"
+        },
+        {
+          "line": 6,
+          "reason": "Low average model score: 0.0602"
+        },
+        {
+          "line": 8,
+          "reason": "Low average model score: 0.1078"
+        },
+        {
+          "line": 9,
+          "reason": "Low average model score: 0.0084"
+        },
+        {
+          "line": 10,
+          "reason": "Low average model score: 0.1221"
+        },
+        {
+          "line": 11,
+          "reason": "Low average model score: 0.0656"
+        },
+        {
+          "line": 12,
+          "reason": "Low average model score: 0.1128"
+        },
+        {
+          "line": 13,
+          "reason": "Low average model score: 0.0448"
+        },
+        {
+          "line": 14,
+          "reason": "Low average model score: 0.0665"
+        },
+        {
+          "line": 15,
+          "reason": "Low average model score: 0.0185"
+        },
+        {
+          "line": 16,
+          "reason": "Low average model score: 0.0054"
+        },
+        {
+          "line": 17,
+          "reason": "Low average model score: 0.0351"
+        },
+        {
+          "line": 18,
+          "reason": "Low average model score: 0.0141"
+        },
+        {
+          "line": 19,
+          "reason": "Low average model score: 0.0047"
+        },
+        {
+          "line": 20,
+          "reason": "Low average model score: 0.0160"
+        },
+        {
+          "line": 21,
+          "reason": "Low average model score: 0.0025"
+        },
+        {
+          "line": 22,
+          "reason": "Low average model score: 0.0658"
+        },
+        {
+          "line": 23,
+          "reason": "Low average model score: 0.0553"
+        },
+        {
+          "line": 24,
+          "reason": "Low average model score: 0.1404"
+        },
+        {
+          "line": 26,
+          "reason": "Low average model score: 0.1127"
+        },
+        {
+          "line": 28,
+          "reason": "Low average model score: 0.0243"
+        },
+        {
+          "line": 29,
+          "reason": "Low average model score: 0.0077"
+        },
+        {
+          "line": 30,
+          "reason": "Low average model score: 0.0248"
+        },
+        {
+          "line": 31,
+          "reason": "Low average model score: 0.0030"
+        },
+        {
+          "line": 32,
+          "reason": "Low average model score: 0.1340"
+        },
+        {
+          "line": 33,
+          "reason": "Low average model score: 0.0740"
+        },
+        {
+          "line": 34,
+          "reason": "Low average model score: 0.0307"
+        },
+        {
+          "line": 35,
+          "reason": "Low average model score: 0.1027"
+        },
+        {
+          "line": 36,
+          "reason": "Low average model score: 0.0062"
+        },
+        {
+          "line": 37,
+          "reason": "Low average model score: 0.0498"
+        },
+        {
+          "line": 38,
+          "reason": "Low average model score: 0.0000"
+        },
+        {
+          "line": 39,
+          "reason": "Low average model score: 0.0501"
+        },
+        {
+          "line": 41,
+          "reason": "Low average model score: 0.0578"
+        },
+        {
+          "line": 43,
+          "reason": "Low average model score: 0.0412"
+        },
+        {
+          "line": 44,
+          "reason": "Low average model score: 0.0199"
+        },
+        {
+          "line": 45,
+          "reason": "Low average model score: 0.0670"
+        },
+        {
+          "line": 46,
+          "reason": "Low average model score: 0.0823"
+        }
+      ],
+      "unresolved": [
+        {
+          "line": 13,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 17,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 30,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 34,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 42,
+      "afterWordReady": 42,
+      "words": 525,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "69d51cde-1688-4fe1-b675-be4e0cb66b89"
+    },
+    {
+      "id": "CranberryAndPancake",
+      "title": "クランベリーとパンケーキ",
+      "lines": 49,
+      "originalRevision": "f03f3be7-9851-41df-8e36-4da997585a05",
+      "beforeWordReady": 3,
+      "sourceAudioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+      "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+      "state": "saved",
+      "ctcFailures": [
+        {
+          "line": 1,
+          "reason": "Low average model score: 0.0167"
+        },
+        {
+          "line": 2,
+          "reason": "Low average model score: 0.0902"
+        },
+        {
+          "line": 3,
+          "reason": "Low average model score: 0.0826"
+        },
+        {
+          "line": 4,
+          "reason": "Low average model score: 0.0724"
+        },
+        {
+          "line": 5,
+          "reason": "Low average model score: 0.1012"
+        },
+        {
+          "line": 6,
+          "reason": "Low average model score: 0.0042"
+        },
+        {
+          "line": 7,
+          "reason": "Low average model score: 0.0162"
+        },
+        {
+          "line": 8,
+          "reason": "Low average model score: 0.1047"
+        },
+        {
+          "line": 9,
+          "reason": "Low average model score: 0.0079"
+        },
+        {
+          "line": 10,
+          "reason": "Low average model score: 0.0387"
+        },
+        {
+          "line": 11,
+          "reason": "Low average model score: 0.0110"
+        },
+        {
+          "line": 12,
+          "reason": "Low average model score: 0.0616"
+        },
+        {
+          "line": 13,
+          "reason": "Low average model score: 0.0005"
+        },
+        {
+          "line": 14,
+          "reason": "Low average model score: 0.0859"
+        },
+        {
+          "line": 15,
+          "reason": "Low average model score: 0.0019"
+        },
+        {
+          "line": 16,
+          "reason": "Low average model score: 0.0173"
+        },
+        {
+          "line": 17,
+          "reason": "Low average model score: 0.0227"
+        },
+        {
+          "line": 18,
+          "reason": "Low average model score: 0.0125"
+        },
+        {
+          "line": 20,
+          "reason": "Low average model score: 0.0466"
+        },
+        {
+          "line": 21,
+          "reason": "Low average model score: 0.0078"
+        },
+        {
+          "line": 22,
+          "reason": "Low average model score: 0.0750"
+        },
+        {
+          "line": 23,
+          "reason": "Low average model score: 0.1447"
+        },
+        {
+          "line": 24,
+          "reason": "Low average model score: 0.0056"
+        },
+        {
+          "line": 25,
+          "reason": "Low average model score: 0.0069"
+        },
+        {
+          "line": 26,
+          "reason": "Low average model score: 0.0616"
+        },
+        {
+          "line": 27,
+          "reason": "Low average model score: 0.0058"
+        },
+        {
+          "line": 28,
+          "reason": "Low average model score: 0.0854"
+        },
+        {
+          "line": 29,
+          "reason": "Low average model score: 0.0128"
+        },
+        {
+          "line": 30,
+          "reason": "Low average model score: 0.0003"
+        },
+        {
+          "line": 31,
+          "reason": "Low average model score: 0.0745"
+        },
+        {
+          "line": 32,
+          "reason": "Low average model score: 0.0562"
+        },
+        {
+          "line": 33,
+          "reason": "Low average model score: 0.0296"
+        },
+        {
+          "line": 34,
+          "reason": "Low average model score: 0.0427"
+        },
+        {
+          "line": 35,
+          "reason": "Low average model score: 0.0566"
+        },
+        {
+          "line": 36,
+          "reason": "Low average model score: 0.1088"
+        },
+        {
+          "line": 38,
+          "reason": "Low average model score: 0.0352"
+        },
+        {
+          "line": 39,
+          "reason": "Low average model score: 0.0000"
+        },
+        {
+          "line": 40,
+          "reason": "Low average model score: 0.0047"
+        },
+        {
+          "line": 41,
+          "reason": "Low average model score: 0.1104"
+        },
+        {
+          "line": 42,
+          "reason": "Low average model score: 0.0272"
+        },
+        {
+          "line": 43,
+          "reason": "Low average model score: 0.0065"
+        },
+        {
+          "line": 44,
+          "reason": "Low average model score: 0.0785"
+        },
+        {
+          "line": 45,
+          "reason": "Low average model score: 0.0227"
+        },
+        {
+          "line": 46,
+          "reason": "Low average model score: 0.0729"
+        },
+        {
+          "line": 47,
+          "reason": "Low average model score: 0.0094"
+        },
+        {
+          "line": 48,
+          "reason": "Low average model score: 0.0733"
+        },
+        {
+          "line": 49,
+          "reason": "Low average model score: 0.0286"
+        }
+      ],
+      "unresolved": [
+        {
+          "line": 1,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 5,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 6,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 9,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 10,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 13,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 14,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 26,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 28,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 30,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 31,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 39,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 40,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 43,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 35,
+      "afterWordReady": 36,
+      "words": 520,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "10c97454-a38a-43e9-9d62-4658d5ccd5cd"
+    },
+    {
+      "id": "Shinigami",
+      "title": "死神",
+      "lines": 53,
+      "originalRevision": "411a37a1-0565-4b3d-b33f-33f421267ed7",
+      "beforeWordReady": 5,
+      "sourceAudioSha256": "65794ce7942f92e6465211e40b29e6d807315445eb268dc35be4d91a378db564",
+      "alignmentAudioSha256": "b8e8c95e70a03d8e8f051d0339410b6fa686db8af3312503543c7c1318cc37f5",
+      "state": "saved",
+      "ctcFailures": [
+        {
+          "line": 1,
+          "reason": "Low average model score: 0.0198"
+        },
+        {
+          "line": 2,
+          "reason": "Low average model score: 0.0682"
+        },
+        {
+          "line": 3,
+          "reason": "Low average model score: 0.0018"
+        },
+        {
+          "line": 4,
+          "reason": "Low average model score: 0.0968"
+        },
+        {
+          "line": 5,
+          "reason": "Low average model score: 0.1172"
+        },
+        {
+          "line": 6,
+          "reason": "Low average model score: 0.1276"
+        },
+        {
+          "line": 7,
+          "reason": "Low average model score: 0.0672"
+        },
+        {
+          "line": 8,
+          "reason": "Low average model score: 0.0226"
+        },
+        {
+          "line": 10,
+          "reason": "Low average model score: 0.1027"
+        },
+        {
+          "line": 11,
+          "reason": "Low average model score: 0.0905"
+        },
+        {
+          "line": 12,
+          "reason": "Low average model score: 0.0095"
+        },
+        {
+          "line": 13,
+          "reason": "Low average model score: 0.0264"
+        },
+        {
+          "line": 14,
+          "reason": "Low average model score: 0.0607"
+        },
+        {
+          "line": 15,
+          "reason": "Low average model score: 0.0853"
+        },
+        {
+          "line": 17,
+          "reason": "Low average model score: 0.0085"
+        },
+        {
+          "line": 18,
+          "reason": "Low average model score: 0.0135"
+        },
+        {
+          "line": 19,
+          "reason": "Low average model score: 0.1103"
+        },
+        {
+          "line": 20,
+          "reason": "Low average model score: 0.0201"
+        },
+        {
+          "line": 21,
+          "reason": "Low average model score: 0.1475"
+        },
+        {
+          "line": 23,
+          "reason": "Low average model score: 0.0009"
+        },
+        {
+          "line": 24,
+          "reason": "Low average model score: 0.0577"
+        },
+        {
+          "line": 26,
+          "reason": "Low average model score: 0.0699"
+        },
+        {
+          "line": 27,
+          "reason": "Low average model score: 0.0992"
+        },
+        {
+          "line": 28,
+          "reason": "Low average model score: 0.0518"
+        },
+        {
+          "line": 30,
+          "reason": "Low average model score: 0.0850"
+        },
+        {
+          "line": 31,
+          "reason": "Low average model score: 0.0024"
+        },
+        {
+          "line": 32,
+          "reason": "Low average model score: 0.0653"
+        },
+        {
+          "line": 33,
+          "reason": "Low average model score: 0.1159"
+        },
+        {
+          "line": 34,
+          "reason": "Low average model score: 0.1082"
+        },
+        {
+          "line": 35,
+          "reason": "Low average model score: 0.0872"
+        },
+        {
+          "line": 36,
+          "reason": "Low average model score: 0.0253"
+        },
+        {
+          "line": 37,
+          "reason": "Low average model score: 0.0867"
+        },
+        {
+          "line": 39,
+          "reason": "Low average model score: 0.0027"
+        },
+        {
+          "line": 40,
+          "reason": "Low average model score: 0.0439"
+        },
+        {
+          "line": 41,
+          "reason": "Low average model score: 0.1114"
+        },
+        {
+          "line": 43,
+          "reason": "Low average model score: 0.0070"
+        },
+        {
+          "line": 44,
+          "reason": "Low average model score: 0.0532"
+        },
+        {
+          "line": 45,
+          "reason": "Low average model score: 0.0055"
+        },
+        {
+          "line": 46,
+          "reason": "Low average model score: 0.0828"
+        },
+        {
+          "line": 47,
+          "reason": "Low average model score: 0.0945"
+        },
+        {
+          "line": 49,
+          "reason": "Low average model score: 0.0212"
+        },
+        {
+          "line": 51,
+          "reason": "Low average model score: 0.0911"
+        },
+        {
+          "line": 52,
+          "reason": "Low average model score: 0.1432"
+        },
+        {
+          "line": 53,
+          "reason": "Low average model score: 0.1224"
+        }
+      ],
+      "unresolved": [
+        {
+          "line": 3,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 8,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 17,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 41,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 45,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 47,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 53,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 46,
+      "afterWordReady": 47,
+      "words": 528,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "66db72a4-0f01-45ed-ae86-0440b6ae1cca"
+    },
+    {
+      "id": "SayonaraMataItsuka",
+      "title": "さよーならまたいつか！",
+      "lines": 35,
+      "originalRevision": "1bbb1b28-2ad3-435c-b2ad-db6388a4c0a1",
+      "beforeWordReady": 1,
+      "sourceAudioSha256": "ff1f24c6d1fc49318a83310cc727ad812fd4023e945f7d3b8cc93894b2745a72",
+      "alignmentAudioSha256": "47b1ba40991db6cc3638b362f70fc85ef8402b00c155872d99d2eb53a63cbf0a",
+      "state": "saved",
+      "ctcFailures": [
+        {
+          "line": 1,
+          "reason": "Low average model score: 0.1078"
+        },
+        {
+          "line": 2,
+          "reason": "Low average model score: 0.0938"
+        },
+        {
+          "line": 6,
+          "reason": "Low average model score: 0.1134"
+        },
+        {
+          "line": 7,
+          "reason": "Low average model score: 0.0047"
+        },
+        {
+          "line": 9,
+          "reason": "Low average model score: 0.0859"
+        },
+        {
+          "line": 10,
+          "reason": "Low average model score: 0.0554"
+        },
+        {
+          "line": 11,
+          "reason": "Low average model score: 0.0573"
+        },
+        {
+          "line": 12,
+          "reason": "Low average model score: 0.0108"
+        },
+        {
+          "line": 13,
+          "reason": "Low average model score: 0.0323"
+        },
+        {
+          "line": 14,
+          "reason": "Low average model score: 0.1133"
+        },
+        {
+          "line": 15,
+          "reason": "Low average model score: 0.0896"
+        },
+        {
+          "line": 16,
+          "reason": "Low average model score: 0.0087"
+        },
+        {
+          "line": 17,
+          "reason": "Low average model score: 0.0206"
+        },
+        {
+          "line": 18,
+          "reason": "Low average model score: 0.0262"
+        },
+        {
+          "line": 19,
+          "reason": "Low average model score: 0.0131"
+        },
+        {
+          "line": 21,
+          "reason": "Low average model score: 0.0635"
+        },
+        {
+          "line": 22,
+          "reason": "Low average model score: 0.1391"
+        },
+        {
+          "line": 23,
+          "reason": "Low average model score: 0.0246"
+        },
+        {
+          "line": 24,
+          "reason": "Low average model score: 0.0837"
+        },
+        {
+          "line": 25,
+          "reason": "Low average model score: 0.0057"
+        },
+        {
+          "line": 26,
+          "reason": "Low average model score: 0.1007"
+        },
+        {
+          "line": 27,
+          "reason": "Low average model score: 0.0804"
+        },
+        {
+          "line": 28,
+          "reason": "Low average model score: 0.0368"
+        },
+        {
+          "line": 29,
+          "reason": "Low average model score: 0.0474"
+        },
+        {
+          "line": 31,
+          "reason": "Low average model score: 0.0298"
+        },
+        {
+          "line": 32,
+          "reason": "Low average model score: 0.1081"
+        },
+        {
+          "line": 33,
+          "reason": "Low average model score: 0.0508"
+        },
+        {
+          "line": 34,
+          "reason": "Low average model score: 0.0093"
+        },
+        {
+          "line": 35,
+          "reason": "Low average model score: 0.0335"
+        }
+      ],
+      "unresolved": [
+        {
+          "line": 17,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 35,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 33,
+      "afterWordReady": 33,
+      "words": 414,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "92aae715-c3da-4bae-9799-7c892e6e4c4c"
+    }
+  ],
+  "finishedAt": "2026-11-27T09:49:33.077Z",
+  "summary": {
+    "songs": 4,
+    "lines": 183,
+    "alignedLines": 156,
+    "unresolvedLines": 27
+  }
+}

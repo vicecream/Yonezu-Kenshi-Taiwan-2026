@@ -718,9 +718,9 @@ const prepared = {
         "endTime": 232.24
       },
       {
-        "jp": "いつか消える日まで そのままでいて",
+        "jp": "いつか消える日まで ah ah",
         "sourceTime": 232.24,
-        "tr": "到哪天消失之前　就維持現在這樣",
+        "tr": "到哪天消失之前",
         "translationUserRef": 35,
         "translationMapping": "user-provided-text",
         "time": 232.24,
@@ -778,7 +778,7 @@ const prepared = {
       "method": "user-provided local text",
       "file": "Shunrai.txt",
       "providedAt": "2026-11-20",
-      "scope": "已核對 40／40 列；拆句、合句及重複段落依明確映射保留原稿措辭。",
+      "scope": "已核對 40／40 列；第 36 列依使用者回報改為「いつか消える日まで ah ah」，中文只取原稿「到哪天消失之前」；前三次重複保留完整原句，ah ah 為無語意吟唱。",
       "complete": true,
       "alignmentFile": "line-map.json",
       "sha256": "1b68dfde9878e24a7d448dd05f43c13a9c75acf4358864af78f86f8549ddd521"

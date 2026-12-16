@@ -33,6 +33,7 @@
           <div class="transport"><button id="toggle-play">播放／暫停</button><button id="rewind">倒退 2 秒</button><label>速度<select id="rate"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option></select></label><output id="clock">00:00.000</output></div>
           <div class="preview"><p class="eyebrow">卡拉 OK 預覽 · 目前草稿</p><p id="preview-jp" lang="ja"></p><p id="preview-tr"></p><p id="preview-state" class="muted"></p></div>
           <label class="inline"><input id="follow" type="checkbox" checked>播放時跟隨句子</label>
+          <label class="inline"><input id="bridge-word-gaps" type="checkbox" checked>連續預覽：空檔保留上一字詞，下一字開始時切換</label>
         </section>
         <section class="panel source-panel" aria-label="時間資料與整曲偏移">
           <h2>時間資料</h2><p id="source-info" class="muted"></p>
@@ -50,7 +51,8 @@
         </section>
         <section class="panel editor" aria-label="目前句子校對">
           <div class="section-head"><h2 id="line-title"></h2><div><button id="previous">上一句</button><button id="next">下一句</button></div></div>
-          <p id="line-jp" lang="ja"></p><p id="line-tr"></p><p id="line-flags" class="flags"></p>
+          <p id="line-jp" lang="ja" aria-describedby="line-karaoke-status"></p><p id="line-tr"></p>
+          <p id="line-karaoke-status" class="muted"></p><p id="line-flags" class="flags"></p>
           <div class="baseline"><div><span>原始 LRC</span><strong id="source-time"></strong></div><div><span>目前網站時間</span><strong id="baseline-time"></strong></div></div>
           <div class="bounds">
             <div class="bound-field">
@@ -66,7 +68,7 @@
           </div>
           <p id="timing-shortcuts" class="muted">開始與結束可分開調整，不會連動字詞時間。焦點在對應欄位時，按 Alt + ↓／↑ 可減／加 0.1 秒；也可直接輸入秒數。</p>
           <div class="line-actions"><button id="play-line" class="primary">試聽本句</button><button id="shift-back">整句 −0.10 秒</button><button id="shift-forward">整句 ＋0.10 秒</button><label class="inline"><input id="loop" type="checkbox">循環本句</label></div>
-          <details id="word-panel"><summary>逐字／詞時間與卡拉 OK 對照表</summary><p>新草稿會先保守填入已有的音訊候選，其餘留白待補。重新對齊會分析目前修正起訖內的原音，只更新字詞時間，保留本句起訖與既有逐句通過；新字詞仍需實聽校正，不平均分配時間。分析期間可取消。</p><button id="apply-candidate">依目前區段重新對齊字詞</button><button id="cancel-word-alignment" hidden>取消重新對齊</button><p id="word-align-status" class="muted" role="status"></p><div class="table-scroll"><table><thead><tr><th>字詞／讀音</th><th>開始（秒）</th><th>結束（秒）</th><th>試聽</th></tr></thead><tbody id="words"></tbody></table></div><button id="fit-bounds">依字詞起訖更新本句</button><button id="export-words">匯出本曲字詞 CSV</button></details>
+          <details id="word-panel"><summary>逐字／詞時間與卡拉 OK 對照表</summary><p>新草稿會先保守填入已有的音訊候選，其餘留白待補。重新對齊會分析目前修正起訖內的原音，只更新字詞時間，保留本句起訖與既有逐句通過；新字詞仍需實聽校正，不平均分配時間。分析期間可取消。</p><button id="apply-candidate">依目前區段重新對齊字詞</button><button id="cancel-word-alignment" hidden>取消重新對齊</button><p id="word-align-status" class="muted" role="status"></p><button id="connect-word-bounds" aria-describedby="word-connect-help">將前字結束銜接到下一字開始</button><p id="word-connect-help" class="muted">連續預覽只影響反白，不改秒數；虛線表示保留在空檔的上一字。按此銜接會修改本句草稿與匯出秒數，包含句內停頓，並撤銷本句通過；各字起點、本句起訖與末字結束保留。可先匯出 JSON 備份，銜接後請重新試聽確認。</p><div class="table-scroll"><table><thead><tr><th>字詞／讀音</th><th>開始（秒）</th><th>結束（秒）</th><th>試聽</th></tr></thead><tbody id="words"></tbody></table></div><button id="fit-bounds">依字詞起訖更新本句</button><button id="export-words">匯出本曲字詞 CSV</button></details>
           <label>備註／待修原因<textarea id="note" rows="2" placeholder="例如：副歌第一個字偏早、句尾有延音"></textarea></label>
           <div class="review-controls"><label>通過範圍<select id="level"><option value="line">逐句時間</option><option value="word">逐字／詞時間</option></select></label><label class="inline"><input id="listened" type="checkbox">我已實際聽過這份修正</label><button id="pass" class="primary">標記本句通過</button><button id="needs-fix">標記待修</button><button id="pending">重設待聽校</button></div>
           <p id="review-status" role="status"></p>

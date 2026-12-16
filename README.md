@@ -15,6 +15,7 @@
 | YouTube、LRC、翻譯要填在哪裡 | [來源欄位與匯入入口](docs/song-source-fields.md) |
 | 提供原文或 LRC | [歌詞資料夾](lyrics/README.md) · [匯入流程](docs/karaoke-import.md) |
 | 歌詞時間軸逐句／逐字聽校 | [本機校對網頁與匯出](docs/timing-review.md) · [初始對照資料](artifacts/timing-review/README.md) |
+| 目前卡拉 OK 與人工修改備份 | [完整 JSON、CSV 與接續說明](lyrics/timing-review/README.md) · [快照版本與雜湊](lyrics/timing-review/current/manifest.json) |
 | 提供繁體中文翻譯 | [供稿說明](lyrics/translations/README.md) · [翻譯匯入](docs/translation-import.md) |
 | 假名與羅馬字 | [讀音維護](docs/furigana.md) |
 | 設定新網站 | [Cloudflare Pages 部署](CLOUDFLARE_DEPLOY.md) |

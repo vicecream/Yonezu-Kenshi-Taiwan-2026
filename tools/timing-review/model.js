@@ -64,6 +64,33 @@ export function wordSegments(line) {
   if (cursor < line.text.length) segments.push({ text: line.text.slice(cursor), wordIndex: null });
   return segments;
 }
+// Playback may hold a completed word through a gap; measured times stay unchanged.
+export function wordPlayback(line, time, { bridgeGaps = true } = {}) {
+  const inLine = isTime(time) && isTime(line.start) && isTime(line.end) && time >= line.start && time < line.end;
+  return line.words.map((word, index) => {
+    const next = line.words[index + 1];
+    const timed = isTime(word.start) && isTime(word.end) && word.end > word.start;
+    const nextStart = isTime(next?.start) ? next.start : null;
+    const end = nextStart !== null && (bridgeGaps || nextStart < word.end) ? nextStart : word.end;
+    const current = inLine && timed && time >= word.start && time < end;
+    return { current, held: current && time >= word.end,
+      sung: isTime(time) && timed && time >= word.end,
+      fill: isTime(time) && timed ? Math.max(0, Math.min(1, (time - word.start) / (word.end - word.start))) : 0 };
+  });
+}
+export function connectWordBoundaries(line) {
+  if (lineIssues(line, null, null, "word").length || !wordSegments(line)) throw new Error("請先補齊本句有效且完整的字詞時間。");
+  const words = structuredClone(line.words);
+  let changed = 0;
+  for (let index = 0; index < words.length - 1; index++) {
+    const word = words[index], next = words[index + 1];
+    if (next.start <= word.start) throw new Error("相鄰字詞起點相同，無法自動銜接；請先依實聽調整起點。");
+    if (word.end !== next.start) { word.end = next.start; changed++; }
+  }
+  // Commit only after every boundary is valid. Keep the line and final word's end.
+  if (changed) { line.words = words; invalidate(line); }
+  return changed;
+}
 export function shiftLines(lines, delta) {
   if (!Number.isFinite(delta)) throw new Error("請填寫有效的偏移秒數。");
   const shifted = structuredClone(lines);

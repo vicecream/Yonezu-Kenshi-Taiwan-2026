@@ -1,0 +1,722 @@
+{
+  "format": "yonezu-reviewed-bounds-word-alignment-v1",
+  "runId": "batch-realign-2026-12-02T12-53-36-722Z",
+  "startedAt": "2026-12-02T12:53:36.723Z",
+  "method": "Known-text audio alignment inside the saved manual start/end of each line; no interpolation or line-bound changes",
+  "listeningPerformed": false,
+  "write": true,
+  "skipInvalidLines": true,
+  "retryBackend": "whisper-reading",
+  "retryLowScore": true,
+  "base": "http://localhost:5176/",
+  "work": "D:\\Codex\\.yonezu-karaoke-tools\\batch-realign-2026-12-02T12-53-36-722Z",
+  "output": "D:\\Codex\\Yonezu-Kenshi-Taiwan-2026\\artifacts\\timing-review\\pending-reading-retry-2026-12-02",
+  "backup": "D:\\Codex\\.yonezu-timing-review\\before-word-alignment\\batch-realign-2026-12-02T12-53-36-722Z",
+  "state": "complete-with-pending-lines",
+  "songs": [
+    {
+      "id": "MelancholyKitchen",
+      "title": "メランコリーキッチン",
+      "lines": 47,
+      "originalRevision": "36155af0-bab4-43c9-a2d0-809b770aecbc",
+      "eligibleLines": 47,
+      "skipped": [],
+      "attemptedLines": 3,
+      "beforeWordReady": 44,
+      "sourceAudioSha256": "b081972c96e8af67c5dc640fd25032eeb479b6753e92fa6cf76fc6dd98aed672",
+      "alignmentAudioSha256": "d7c00c267f30ddff146825d42abccb916d1351db14d19164402b80433c604547",
+      "state": "saved",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [
+        {
+          "line": 8,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 26,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 1,
+      "afterWordReady": 45,
+      "words": 545,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "1c70bf73-d43f-4e7c-b153-7e47f43cd7f0"
+    },
+    {
+      "id": "Lemon",
+      "title": "Lemon",
+      "lines": 37,
+      "originalRevision": "23fe1e90-7142-4f06-8b15-c96d689669be",
+      "eligibleLines": 37,
+      "skipped": [],
+      "attemptedLines": 4,
+      "beforeWordReady": 34,
+      "sourceAudioSha256": "45a09d8d796ca61697539a6ce1f87dfe2275a530a063575d76a2fff34682fc78",
+      "alignmentAudioSha256": "6ac665b5a47e3bed3c2b7fb4ef0f206dc4d212edc51bc0f27d2e0918fca928de",
+      "state": "saved",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [],
+      "alignedLines": 4,
+      "afterWordReady": 37,
+      "words": 423,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "732ab403-68a9-4eb2-8d31-9699135b3920"
+    },
+    {
+      "id": "JaneDoe",
+      "title": "JANE DOE",
+      "lines": 16,
+      "originalRevision": "bf90c517-60af-4f65-af16-048af609a4ad",
+      "eligibleLines": 16,
+      "skipped": [],
+      "attemptedLines": 2,
+      "beforeWordReady": 14,
+      "sourceAudioSha256": "d03aa38d7d3727b5858f938472c26833435c7bdc69aec38acefde78104918286",
+      "alignmentAudioSha256": "5d193db5f84b7dfa46a8c59582cf61357ef0dbf78fb5192e18f66e3625fdc18f",
+      "state": "no-valid-candidates",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [
+        {
+          "line": 9,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 12,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 0,
+      "afterWordReady": 14,
+      "words": 251,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true
+    },
+    {
+      "id": "Yodaka",
+      "title": "夜鷹",
+      "lines": 33,
+      "originalRevision": "12f21c3d-c7ad-4703-b31d-aada09ac14df",
+      "eligibleLines": 33,
+      "skipped": [],
+      "attemptedLines": 1,
+      "beforeWordReady": 32,
+      "sourceAudioSha256": "dafb90479f3de198ff46dde6f2590689f694b14da312772f935b05971ac81fd8",
+      "alignmentAudioSha256": "7dbab7b98639d8fbe0fa21c072977b2808063b10b5c3562f4643a5f51719091b",
+      "state": "no-valid-candidates",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [
+        {
+          "line": 20,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 0,
+      "afterWordReady": 32,
+      "words": 248,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true
+    },
+    {
+      "id": "Loser",
+      "title": "LOSER",
+      "lines": 74,
+      "originalRevision": "b29af77f-ab30-4c7d-bda6-93a03ca945da",
+      "eligibleLines": 74,
+      "skipped": [],
+      "attemptedLines": 36,
+      "beforeWordReady": 38,
+      "sourceAudioSha256": "5b0b8dcb64697cffe26ba41297a8d0c97dde251f905060704b2a0446d4cce5f3",
+      "alignmentAudioSha256": "ee0594b3a23f9b1658482b21c41e21a8311d93b31258f65ca666dcfd879c0c0b",
+      "state": "saved",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [
+        {
+          "line": 2,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 5,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 9,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 10,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 13,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 14,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 15,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 16,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 17,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 19,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 21,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 22,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 26,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 30,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 32,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 33,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 34,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 35,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 36,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 38,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 39,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 40,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 44,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 46,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 47,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 49,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 50,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 52,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 53,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 54,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 57,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 65,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 66,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 69,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 2,
+      "afterWordReady": 40,
+      "words": 764,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "3bda9a3a-0ea2-4a70-b645-2497df5931c2"
+    },
+    {
+      "id": "PeaceSign",
+      "title": "ピースサイン",
+      "lines": 60,
+      "originalRevision": "633a2306-530f-4610-be18-51589b00b553",
+      "eligibleLines": 60,
+      "skipped": [],
+      "attemptedLines": 10,
+      "beforeWordReady": 50,
+      "sourceAudioSha256": "e4dcccc8fcb2a12e0a345b0760fba17315fba2d26565a793ec3d142f4c047a0f",
+      "alignmentAudioSha256": "9a1e588f5cada7d3ac2d9971fc2e8cec7318af3af334836571672d9271b899d4",
+      "state": "saved",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [
+        {
+          "line": 12,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 20,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 36,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 39,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 48,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 49,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 51,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 55,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 2,
+      "afterWordReady": 52,
+      "words": 606,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "18901655-5eae-4df5-924a-de7c15401e48"
+    },
+    {
+      "id": "KickBack",
+      "title": "KICK BACK",
+      "lines": 46,
+      "originalRevision": "3bb25890-93b9-43d7-8cf9-011a463d5039",
+      "eligibleLines": 46,
+      "skipped": [],
+      "attemptedLines": 15,
+      "beforeWordReady": 32,
+      "sourceAudioSha256": "e6e3d8a123f25addb31c69548247a951d03094f8d9dedae1a027710f49cea705",
+      "alignmentAudioSha256": "4713959a18d90c842d963863927ac611bd8d6d95fa1126500165f93f1d5075ac",
+      "state": "saved",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [
+        {
+          "line": 3,
+          "reason": "Low average model score: 0.0100"
+        },
+        {
+          "line": 5,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 14,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 15,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 16,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 18,
+          "reason": "Low average model score: 0.0151"
+        },
+        {
+          "line": 20,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 21,
+          "reason": "Low average model score: 0.0068"
+        },
+        {
+          "line": 29,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 36,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 38,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 43,
+          "reason": "Low average model score: 0.0068"
+        },
+        {
+          "line": 46,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 2,
+      "afterWordReady": 34,
+      "words": 470,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "1c4d2bb2-d514-453a-921f-c4b096f392fe"
+    },
+    {
+      "id": "IrisOut",
+      "title": "IRIS OUT",
+      "lines": 44,
+      "originalRevision": "f6edfbab-2061-49d4-ac97-3442d76bf4ef",
+      "eligibleLines": 43,
+      "skipped": [
+        {
+          "line": 44,
+          "reason": "句尾時間待補",
+          "skipped": true
+        }
+      ],
+      "attemptedLines": 9,
+      "beforeWordReady": 37,
+      "sourceAudioSha256": "427cc8ee24940cb88f8ebd36703f231c7ea4a3e19598a4b87b16bba2e1c470c5",
+      "alignmentAudioSha256": "f16f62cd2072db9b5cc94d2d2fdd7e434ce0efd8f3defb258e2a3fa1fd661ad2",
+      "state": "saved",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [
+        {
+          "line": 11,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 12,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 13,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 34,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 35,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 36,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 37,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 41,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 44,
+          "reason": "句尾時間待補",
+          "skipped": true
+        }
+      ],
+      "alignedLines": 1,
+      "afterWordReady": 37,
+      "words": 425,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "02c263cf-6f4b-4897-a65b-ecfb05309b75"
+    },
+    {
+      "id": "Karasu",
+      "title": "烏",
+      "lines": 32,
+      "originalRevision": "b311045c-4a7b-4d33-a39f-bebee1e767cb",
+      "eligibleLines": 32,
+      "skipped": [],
+      "attemptedLines": 1,
+      "beforeWordReady": 31,
+      "sourceAudioSha256": "475a388d518c7215e3d8e81e9e95408deb7c0e696342a64e980246c7342c24ac",
+      "alignmentAudioSha256": "91e27fb6f42b368a56e730849383b3155c45a985b1e022d9012ad99c0ffe8303",
+      "state": "no-valid-candidates",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [
+        {
+          "line": 9,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 0,
+      "afterWordReady": 31,
+      "words": 476,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true
+    },
+    {
+      "id": "MayoeruHitsuji",
+      "title": "迷える羊",
+      "lines": 24,
+      "originalRevision": "3a32afcb-417f-45de-b34d-4897e6ed8245",
+      "eligibleLines": 24,
+      "skipped": [],
+      "attemptedLines": 1,
+      "beforeWordReady": 23,
+      "sourceAudioSha256": "e791498dae8a1baf07af03b97c093bd1758fb944170f0838b47470d460e3d225",
+      "alignmentAudioSha256": "71ef7208aa10d7d16a3938ef57dd562d20797725ddb61c7b01c9321ce9f8f8cc",
+      "state": "saved",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [],
+      "alignedLines": 1,
+      "afterWordReady": 24,
+      "words": 260,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "1c822bd1-1dc3-4cbc-80a9-72840d58f360"
+    },
+    {
+      "id": "Plazma",
+      "title": "Plazma",
+      "lines": 28,
+      "originalRevision": "a4d66149-8005-454d-a242-a6b355689958",
+      "eligibleLines": 28,
+      "skipped": [],
+      "attemptedLines": 2,
+      "beforeWordReady": 26,
+      "sourceAudioSha256": "0cd64495aeca5ae908503336f8ebb08c8a2e1736cd332f14b9a0fa806103f731",
+      "alignmentAudioSha256": "cdcf3e3fbed8494487fcf105e7b2a615a3aadc87c4e78791bb9230e098e8a51c",
+      "state": "saved",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [],
+      "alignedLines": 2,
+      "afterWordReady": 28,
+      "words": 455,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "3ba34651-4dd4-436e-b8c4-e9cc86004f0f"
+    },
+    {
+      "id": "M87",
+      "title": "M八七",
+      "lines": 26,
+      "originalRevision": "5d5d9fbf-f6bb-4c62-90ba-a72638459728",
+      "eligibleLines": 26,
+      "skipped": [],
+      "attemptedLines": 2,
+      "beforeWordReady": 24,
+      "sourceAudioSha256": "0ce1acc07abb021402b13234f65ca6f33bd815c42dfbdb8c4244e83742981181",
+      "alignmentAudioSha256": "4ae59e8ac03b43b041ad40d5d30748f6a3402878961fdaebc23aeb69d54aae72",
+      "state": "no-valid-candidates",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [
+        {
+          "line": 10,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 11,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 0,
+      "afterWordReady": 24,
+      "words": 311,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true
+    },
+    {
+      "id": "EineKleine",
+      "title": "アイネクライネ",
+      "lines": 52,
+      "originalRevision": "ba2d4e17-93f4-451a-8ff4-a8ab49f5f511",
+      "eligibleLines": 52,
+      "skipped": [],
+      "attemptedLines": 31,
+      "beforeWordReady": 22,
+      "sourceAudioSha256": "2afbef2a7f34d8382b7adabb73c4958f216787c942b20a495bfa761ff432ad6e",
+      "alignmentAudioSha256": "bac30433aa9a94ab48fe26ef491f7c68f096f2fb656224b940d3153da08d59b4",
+      "state": "saved",
+      "retryOf": "batch-realign-2026-11-30T17-14-40-184Z",
+      "unresolved": [
+        {
+          "line": 1,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 2,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 4,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 5,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 6,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 8,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 10,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 13,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 14,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 15,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 16,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 17,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 18,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 19,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 21,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 22,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 23,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 26,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 28,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 30,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 31,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 33,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 34,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 35,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 36,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 45,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 46,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 47,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 48,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 52,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 1,
+      "afterWordReady": 23,
+      "words": 622,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "2afa2503-7f1d-4107-be09-fc56bc416fee"
+    }
+  ],
+  "finishedAt": "2026-12-02T13:12:12.072Z",
+  "summary": {
+    "songs": 13,
+    "lines": 519,
+    "eligibleLines": 518,
+    "skippedLines": 1,
+    "attemptedLines": 117,
+    "alignedLines": 16,
+    "unresolvedLines": 102
+  }
+}

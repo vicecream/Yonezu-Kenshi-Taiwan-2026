@@ -9,3 +9,14 @@
 td input{font-size:1rem}
 #youtube-shell{min-height:200px}
 .source-panel{align-self:start}
+#line-jp{line-height:1.9;overflow-wrap:anywhere}
+#line-jp .karaoke-word{background:none;color:var(--text);border-radius:.12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#line-jp .karaoke-word.is-sung{color:var(--blue)}
+#line-jp .karaoke-word.is-current{color:#14220b;background:linear-gradient(90deg,#c5f55b var(--fill,0%),#e4ffac var(--fill,0%));box-shadow:0 .06em 0 #c5f55b;text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:.065em}
+#line-karaoke-status{margin-top:.25rem}
+.karaoke-word.is-held,#line-jp .karaoke-word.is-held{text-decoration-line:underline;text-decoration-style:dashed;text-underline-offset:.16em}
+#words tr.is-current{background:#213653}
+#words tr.is-current td:first-child{box-shadow:inset 3px 0 var(--green)}
+#words tr.is-current td:first-child>span{text-decoration:underline;text-underline-offset:.2em}
+#words tr.is-held td:first-child>span{text-decoration-style:dashed}
+@media(forced-colors:active){#line-jp .karaoke-word.is-current{color:HighlightText;background:Highlight;outline:1px solid HighlightText}}

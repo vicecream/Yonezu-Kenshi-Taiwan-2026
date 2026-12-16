@@ -205,7 +205,7 @@
       "translationCredit": "使用者提供（譯者未註明）",
       "translationCreditRole": "source",
       "usageBasis": "使用者提供專案內的本機繁體中文 TXT，並要求逐句對照整理及匯入；未推定外站譯者或重製授權。",
-      "scope": "已核對 40／40 列；拆句、合句及重複段落依明確映射保留原稿措辭。",
+      "scope": "已核對 40／40 列；第 36 列依使用者回報改為「いつか消える日まで ah ah」，中文只取原稿「到哪天消失之前」；前三次重複保留完整原句，ah ah 為無語意吟唱。",
       "complete": true,
       "sha256": "1b68dfde9878e24a7d448dd05f43c13a9c75acf4358864af78f86f8549ddd521",
       "alignmentFile": "line-map.json",
@@ -667,14 +667,14 @@
         },
         {
           "index": 35,
-          "jp": "いつか消える日まで そのままでいて",
+          "jp": "いつか消える日まで ah ah",
           "time": 232.24,
-          "tr": "到哪天消失之前　就維持現在這樣",
+          "tr": "到哪天消失之前",
           "sourceRefs": [
             {
               "line": 29,
               "start": 0,
-              "end": 15
+              "end": 7
             }
           ]
         },

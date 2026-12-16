@@ -39,7 +39,7 @@
         28,
         29,
         28,
-        29,
+        "29:0:1",
         30,
         31,
         32,
@@ -55,12 +55,12 @@
         [
           29,
           31,
-          33,
-          35
+          33
         ]
       ],
-      "originalSha256": "fdde9260bb2c837b8f72a39bb201f3d74dab716336db205f8117c7718e903f13",
-      "sourceSha256": "1b68dfde9878e24a7d448dd05f43c13a9c75acf4358864af78f86f8549ddd521"
+      "originalSha256": "1c40b5d1ebf17d1a0ed766aeed88fe825a9bc508c11c30611b9df9cf515ad404",
+      "sourceSha256": "1b68dfde9878e24a7d448dd05f43c13a9c75acf4358864af78f86f8549ddd521",
+      "note": "第 36 列依使用者回報改為「いつか消える日まで ah ah」，中文只取原稿「到哪天消失之前」；前三次重複保留完整原句，ah ah 為無語意吟唱。"
     },
     "Kanden": {
       "file": "Kanden.txt",

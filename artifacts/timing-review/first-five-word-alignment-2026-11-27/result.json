@@ -1,0 +1,108 @@
+{
+  "format": "yonezu-first-five-word-alignment-result-v1",
+  "date": "2026-11-27",
+  "timezone": "Asia/Taipei",
+  "listeningPerformed": false,
+  "manualBoundsUnchanged": true,
+  "originalLyricsAndTranslationsUnchanged": true,
+  "lineApprovalsPreserved": 35,
+  "newWordApprovalsAdded": 0,
+  "initialRun": "batch-realign-2026-11-27T07-15-51-877Z",
+  "retryRun": "batch-realign-2026-11-27T07-39-30-474Z",
+  "backup": "D:\\Codex\\.yonezu-timing-review\\before-word-alignment\\batch-realign-2026-11-27T07-15-51-877Z",
+  "retryBackup": "D:\\Codex\\.yonezu-timing-review\\before-word-alignment\\batch-realign-2026-11-27T07-39-30-474Z",
+  "songs": [
+    {
+      "id": "YellowGhost",
+      "title": "YELLOW GHOST",
+      "lines": 34,
+      "alignedThisRun": 24,
+      "needsReAlignment": 10,
+      "currentWordReady": 25,
+      "words": 384,
+      "preservedLineApprovals": 0,
+      "revision": "7fd83aea-ff70-46c5-afc3-720f878713b9"
+    },
+    {
+      "id": "Shunrai",
+      "title": "春雷",
+      "lines": 40,
+      "alignedThisRun": 38,
+      "needsReAlignment": 2,
+      "currentWordReady": 38,
+      "words": 746,
+      "preservedLineApprovals": 0,
+      "revision": "29360b2c-76b5-44d6-ac42-86b77f6528b9"
+    },
+    {
+      "id": "Kanden",
+      "title": "感電",
+      "lines": 55,
+      "alignedThisRun": 50,
+      "needsReAlignment": 5,
+      "currentWordReady": 50,
+      "words": 577,
+      "preservedLineApprovals": 0,
+      "revision": "21e36ad2-f032-4dc3-9372-6a2c05484a6d"
+    },
+    {
+      "id": "Flamingo",
+      "title": "Flamingo",
+      "lines": 45,
+      "alignedThisRun": 35,
+      "needsReAlignment": 10,
+      "currentWordReady": 35,
+      "words": 436,
+      "preservedLineApprovals": 34,
+      "revision": "d392767e-7114-406a-ac58-a058d23882a7"
+    },
+    {
+      "id": "Lady",
+      "title": "LADY",
+      "lines": 35,
+      "alignedThisRun": 20,
+      "needsReAlignment": 15,
+      "currentWordReady": 20,
+      "words": 426,
+      "preservedLineApprovals": 1,
+      "revision": "45e3accd-fa52-48e2-a307-9ca45aae6678"
+    }
+  ],
+  "unselectedDraftChangesDuringRun": [
+    "Yumeutsutsu",
+    "Shinigami"
+  ],
+  "summary": {
+    "songs": 5,
+    "lines": 209,
+    "alignedThisRun": 167,
+    "needsReAlignment": 42,
+    "currentWordReady": 168,
+    "words": 2569,
+    "alignedWords": 2035
+  },
+  "uiVerification": {
+    "tool": "Computer Use; actual Edge window",
+    "page": "http://localhost:5176/",
+    "songId": "YellowGhost",
+    "line": 1,
+    "preview": "pending word-timing draft",
+    "lineBounds": [
+      15.98,
+      19.7
+    ],
+    "wordGroups": 11,
+    "firstWord": [
+      16.02,
+      16.22
+    ],
+    "lastWord": [
+      19.1,
+      19.36
+    ],
+    "separateTabClosedAfterInspection": true,
+    "listeningPerformed": false
+  },
+  "unselectedDraftChangesExplanation": "Concurrent edits observed in two unselected drafts; this batch only wrote the first five selected songs and did not overwrite those drafts.",
+  "verifiedAt": "2026-11-27T07:48:39.000Z"
+}

@@ -1,0 +1,78 @@
+{
+  "format": "yonezu-songs-6-9-word-alignment-result-v1",
+  "date": "2026-11-27",
+  "timezone": "Asia/Taipei",
+  "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+  "listeningPerformed": false,
+  "manualBoundsUnchanged": true,
+  "originalLyricsAndTranslationsUnchanged": true,
+  "lineApprovalsPreserved": 21,
+  "newWordApprovalsAdded": 0,
+  "backup": "D:\\Codex\\.yonezu-timing-review\\before-word-alignment\\batch-realign-2026-11-27T09-30-09-693Z",
+  "songs": [
+    {
+      "number": 6,
+      "id": "Yumeutsutsu",
+      "title": "ゆめうつつ",
+      "lines": 46,
+      "alignedThisRun": 42,
+      "needsReAlignment": 4,
+      "currentWordReady": 42,
+      "words": 525,
+      "preservedLineApprovals": 0,
+      "revision": "69d51cde-1688-4fe1-b675-be4e0cb66b89"
+    },
+    {
+      "number": 7,
+      "id": "CranberryAndPancake",
+      "title": "クランベリーとパンケーキ",
+      "lines": 49,
+      "alignedThisRun": 35,
+      "needsReAlignment": 14,
+      "currentWordReady": 36,
+      "words": 520,
+      "preservedLineApprovals": 0,
+      "revision": "10c97454-a38a-43e9-9d62-4658d5ccd5cd"
+    },
+    {
+      "number": 8,
+      "id": "Shinigami",
+      "title": "死神",
+      "lines": 53,
+      "alignedThisRun": 46,
+      "needsReAlignment": 7,
+      "currentWordReady": 47,
+      "words": 528,
+      "preservedLineApprovals": 21,
+      "revision": "66db72a4-0f01-45ed-ae86-0440b6ae1cca"
+    },
+    {
+      "number": 9,
+      "id": "SayonaraMataItsuka",
+      "title": "さよーならまたいつか！",
+      "lines": 35,
+      "alignedThisRun": 33,
+      "needsReAlignment": 2,
+      "currentWordReady": 33,
+      "words": 414,
+      "preservedLineApprovals": 0,
+      "revision": "92aae715-c3da-4bae-9799-7c892e6e4c4c"
+    }
+  ],
+  "unselectedDraftChangesDuringRun": [
+    "MelancholyKitchen",
+    "NineteenNinetyOne",
+    "Lemon"
+  ],
+  "unselectedChangesExplanation": "Any differences in unselected drafts are concurrent edits; this batch only wrote its four selected songs.",
+  "summary": {
+    "songs": 4,
+    "lines": 183,
+    "alignedThisRun": 156,
+    "needsReAlignment": 27,
+    "currentWordReady": 158,
+    "words": 1987,
+    "alignedWords": 1648
+  },
+  "verifiedAt": "2026-11-27T09:50:31.617Z"
+}

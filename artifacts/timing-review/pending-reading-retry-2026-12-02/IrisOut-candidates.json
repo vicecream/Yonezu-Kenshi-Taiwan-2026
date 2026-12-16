@@ -1,0 +1,95 @@
+{
+  "songId": "IrisOut",
+  "sourceFingerprint": "f29fc3812305537430215b4895a04e749b4f5e0100922d74576a02f8948ce138",
+  "originalRevision": "f6edfbab-2061-49d4-ac97-3442d76bf4ef",
+  "status": "unreviewed",
+  "lines": [
+    {
+      "index": 37,
+      "text": "一体どうしようこの想いを",
+      "start": 117.463,
+      "end": 119.522,
+      "words": [
+        {
+          "text": "一体",
+          "reading": "いったい",
+          "start": 117.463,
+          "end": 117.823,
+          "score": 0.6916
+        },
+        {
+          "text": "どう",
+          "reading": "どう",
+          "start": 117.823,
+          "end": 117.963,
+          "score": 0.8607
+        },
+        {
+          "text": "し",
+          "reading": "し",
+          "start": 117.963,
+          "end": 118.243,
+          "score": 0.295
+        },
+        {
+          "text": "よう",
+          "reading": "よう",
+          "start": 118.243,
+          "end": 118.783,
+          "score": 0.9694
+        },
+        {
+          "text": "この",
+          "reading": "この",
+          "start": 118.783,
+          "end": 119.063,
+          "score": 0.4856
+        },
+        {
+          "text": "想",
+          "reading": "おも",
+          "start": 119.063,
+          "end": 119.223,
+          "score": 0.4705
+        },
+        {
+          "text": "い",
+          "reading": "い",
+          "start": 119.223,
+          "end": 119.403,
+          "score": 0.9264
+        },
+        {
+          "text": "を",
+          "reading": "を",
+          "start": 119.403,
+          "end": 119.503,
+          "score": 0.0453
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "pronunciation-text-retry",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-reading",
+        "runId": "batch-realign-2026-12-02T12-53-36-722Z",
+        "generatedAt": "2026-12-02T13:06:08.980Z",
+        "rangeStart": 117.463,
+        "rangeEnd": 119.522,
+        "sourceFingerprint": "f29fc3812305537430215b4895a04e749b4f5e0100922d74576a02f8948ce138",
+        "audioSha256": "427cc8ee24940cb88f8ebd36703f231c7ea4a3e19598a4b87b16bba2e1c470c5",
+        "alignmentAudioSha256": "f16f62cd2072db9b5cc94d2d2fdd7e434ce0efd8f3defb258e2a3fa1fd661ad2",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    }
+  ]
+}

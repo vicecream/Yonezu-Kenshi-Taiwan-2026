@@ -1,0 +1,7664 @@
+{
+  "revision": "10c97454-a38a-43e9-9d62-4658d5ccd5cd",
+  "draft": {
+    "format": "yonezu-timing-review-v1",
+    "songId": "CranberryAndPancake",
+    "title": "クランベリーとパンケーキ",
+    "youtubeId": "5r365k5-lA8",
+    "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+    "mediaIdentity": "youtube",
+    "lines": [
+      {
+        "index": 0,
+        "lineId": "CranberryAndPancake:0:0.44",
+        "text": "不意に見かけたブロンズの女神の",
+        "translation": "在偶然看見的古銅色女神的",
+        "sourceStart": 0.44,
+        "sourceEnd": 3.94,
+        "baselineStart": 0.44,
+        "baselineEnd": 3.94,
+        "repeated": false,
+        "units": [
+          {
+            "text": "不意",
+            "reading": "ふい"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "か",
+            "reading": "か"
+          },
+          {
+            "text": "け",
+            "reading": "け"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "ブ",
+            "reading": "ブ"
+          },
+          {
+            "text": "ロ",
+            "reading": "ロ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "ズ",
+            "reading": "ズ"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "女神",
+            "reading": "めがみ"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          }
+        ],
+        "start": 0.44,
+        "end": 3.94,
+        "words": [
+          {
+            "text": "不意",
+            "reading": "ふい",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "見",
+            "reading": "み",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "か",
+            "reading": "か",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "け",
+            "reading": "け",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "た",
+            "reading": "た",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ブ",
+            "reading": "ブ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ロ",
+            "reading": "ロ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ズ",
+            "reading": "ズ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "の",
+            "reading": "の",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "女神",
+            "reading": "めがみ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "の",
+            "reading": "の",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 1,
+        "lineId": "CranberryAndPancake:1:3.94",
+        "text": "お臍に煙草擦り付けて笑う",
+        "translation": "肚臍擦上菸頭後笑了",
+        "sourceStart": 3.94,
+        "sourceEnd": 7.72,
+        "baselineStart": 3.94,
+        "baselineEnd": 7.72,
+        "repeated": false,
+        "units": [
+          {
+            "text": "お",
+            "reading": "お"
+          },
+          {
+            "text": "臍",
+            "reading": "へそ"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "煙草",
+            "reading": "たばこ"
+          },
+          {
+            "text": "擦",
+            "reading": "す"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          },
+          {
+            "text": "付",
+            "reading": "つ"
+          },
+          {
+            "text": "け",
+            "reading": "け"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          },
+          {
+            "text": "笑",
+            "reading": "わら"
+          },
+          {
+            "text": "う",
+            "reading": "う"
+          }
+        ],
+        "start": 3.94,
+        "end": 7.72,
+        "words": [
+          {
+            "text": "お",
+            "reading": "お",
+            "start": 3.94,
+            "end": 4.76,
+            "score": 0.0006
+          },
+          {
+            "text": "臍",
+            "reading": "へそ",
+            "start": 4.76,
+            "end": 5.12,
+            "score": 0.0012
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 5.12,
+            "end": 5.5,
+            "score": 0.4617
+          },
+          {
+            "text": "煙草",
+            "reading": "たばこ",
+            "start": 5.5,
+            "end": 6.12,
+            "score": 0.6269
+          },
+          {
+            "text": "擦",
+            "reading": "す",
+            "start": 6.12,
+            "end": 6.4,
+            "score": 0.5136
+          },
+          {
+            "text": "り",
+            "reading": "り",
+            "start": 6.4,
+            "end": 6.62,
+            "score": 0.9937
+          },
+          {
+            "text": "付",
+            "reading": "つ",
+            "start": 6.62,
+            "end": 6.92,
+            "score": 0.2207
+          },
+          {
+            "text": "けて",
+            "reading": "けて",
+            "start": 6.92,
+            "end": 7.3,
+            "score": 0.9769
+          },
+          {
+            "text": "笑",
+            "reading": "わら",
+            "start": 7.3,
+            "end": 7.64,
+            "score": 0.8744
+          },
+          {
+            "text": "う",
+            "reading": "う",
+            "start": 7.64,
+            "end": 7.7,
+            "score": 0.8769
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.610Z",
+          "rangeStart": 3.94,
+          "rangeEnd": 7.72,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 2,
+        "lineId": "CranberryAndPancake:2:7.72",
+        "text": "思い返せば馬鹿げている",
+        "translation": "回想起來真是愚蠢至極",
+        "sourceStart": 7.72,
+        "sourceEnd": 11.97,
+        "baselineStart": 7.72,
+        "baselineEnd": 11.97,
+        "repeated": false,
+        "units": [
+          {
+            "text": "思",
+            "reading": "おも"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "返",
+            "reading": "かえ"
+          },
+          {
+            "text": "せ",
+            "reading": "せ"
+          },
+          {
+            "text": "ば",
+            "reading": "ば"
+          },
+          {
+            "text": "馬鹿",
+            "reading": "ばか"
+          },
+          {
+            "text": "げ",
+            "reading": "げ"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "る",
+            "reading": "る"
+          }
+        ],
+        "start": 7.72,
+        "end": 11.97,
+        "words": [
+          {
+            "text": "思",
+            "reading": "おも",
+            "start": 7.72,
+            "end": 8.78,
+            "score": 0.0009
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": 8.78,
+            "end": 9.08,
+            "score": 0.9988
+          },
+          {
+            "text": "返",
+            "reading": "かえ",
+            "start": 9.08,
+            "end": 9.42,
+            "score": 0.9793
+          },
+          {
+            "text": "せ",
+            "reading": "せ",
+            "start": 9.42,
+            "end": 9.62,
+            "score": 0.9951
+          },
+          {
+            "text": "ば",
+            "reading": "ば",
+            "start": 9.62,
+            "end": 9.88,
+            "score": 0.9994
+          },
+          {
+            "text": "馬鹿",
+            "reading": "ばか",
+            "start": 9.88,
+            "end": 10.78,
+            "score": 0.4581
+          },
+          {
+            "text": "げ",
+            "reading": "げ",
+            "start": 10.78,
+            "end": 11.4,
+            "score": 0.9434
+          },
+          {
+            "text": "て",
+            "reading": "て",
+            "start": 11.4,
+            "end": 11.82,
+            "score": 0.964
+          },
+          {
+            "text": "いる",
+            "reading": "いる",
+            "start": 11.82,
+            "end": 11.94,
+            "score": 0.0434
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.610Z",
+          "rangeStart": 7.72,
+          "rangeEnd": 11.97,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 3,
+        "lineId": "CranberryAndPancake:3:11.97",
+        "text": "大体そんな毎日",
+        "translation": "大抵每天皆是如此",
+        "sourceStart": 11.97,
+        "sourceEnd": 15.28,
+        "baselineStart": 11.97,
+        "baselineEnd": 15.28,
+        "repeated": true,
+        "units": [
+          {
+            "text": "大体",
+            "reading": "だいたい"
+          },
+          {
+            "text": "そ",
+            "reading": "そ"
+          },
+          {
+            "text": "ん",
+            "reading": "ん"
+          },
+          {
+            "text": "な",
+            "reading": "な"
+          },
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          }
+        ],
+        "start": 11.97,
+        "end": 15.28,
+        "words": [
+          {
+            "text": "大体",
+            "reading": "だいたい",
+            "start": 11.97,
+            "end": 13.05,
+            "score": 0.2421
+          },
+          {
+            "text": "そんな",
+            "reading": "そんな",
+            "start": 13.05,
+            "end": 13.21,
+            "score": 0.9583
+          },
+          {
+            "text": "毎日",
+            "reading": "まいにち",
+            "start": 13.21,
+            "end": 14.39,
+            "score": 0.9967
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "dynamic-heads-retry",
+          "silence-adjustment-disabled",
+          "zero-duration",
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper-dynamic",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:39:17.859Z",
+          "rangeStart": 11.97,
+          "rangeEnd": 15.28,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 4,
+        "lineId": "CranberryAndPancake:4:15.28",
+        "text": "その日限りの甘い夜を抜け",
+        "translation": "度過僅只一次的甜蜜夜晚",
+        "sourceStart": 15.28,
+        "sourceEnd": 18.8,
+        "baselineStart": 15.28,
+        "baselineEnd": 18.8,
+        "repeated": false,
+        "units": [
+          {
+            "text": "そ",
+            "reading": "そ"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "日",
+            "reading": "ひ"
+          },
+          {
+            "text": "限",
+            "reading": "かぎ"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "甘",
+            "reading": "あま"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "夜",
+            "reading": "よる"
+          },
+          {
+            "text": "を",
+            "reading": "を"
+          },
+          {
+            "text": "抜",
+            "reading": "ぬ"
+          },
+          {
+            "text": "け",
+            "reading": "け"
+          }
+        ],
+        "start": 15.28,
+        "end": 18.8,
+        "words": [
+          {
+            "text": "そ",
+            "reading": "そ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "の",
+            "reading": "の",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "日",
+            "reading": "ひ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "限",
+            "reading": "かぎ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "り",
+            "reading": "り",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "の",
+            "reading": "の",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "甘",
+            "reading": "あま",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "夜",
+            "reading": "よる",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "を",
+            "reading": "を",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "抜",
+            "reading": "ぬ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "け",
+            "reading": "け",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 5,
+        "lineId": "CranberryAndPancake:5:18.8",
+        "text": "今じゃ彷徨う惨めなストーリーライター",
+        "translation": "如今成了徬徨悲慘的作家",
+        "sourceStart": 18.8,
+        "sourceEnd": 22.54,
+        "baselineStart": 18.8,
+        "baselineEnd": 22.54,
+        "repeated": false,
+        "units": [
+          {
+            "text": "今",
+            "reading": "いま"
+          },
+          {
+            "text": "じ",
+            "reading": "じ"
+          },
+          {
+            "text": "ゃ",
+            "reading": "ゃ"
+          },
+          {
+            "text": "彷徨",
+            "reading": "さまよ"
+          },
+          {
+            "text": "う",
+            "reading": "う"
+          },
+          {
+            "text": "惨",
+            "reading": "みじ"
+          },
+          {
+            "text": "め",
+            "reading": "め"
+          },
+          {
+            "text": "な",
+            "reading": "な"
+          },
+          {
+            "text": "ス",
+            "reading": "ス"
+          },
+          {
+            "text": "ト",
+            "reading": "ト"
+          },
+          {
+            "text": "ー",
+            "reading": "ー"
+          },
+          {
+            "text": "リ",
+            "reading": "リ"
+          },
+          {
+            "text": "ー",
+            "reading": "ー"
+          },
+          {
+            "text": "ラ",
+            "reading": "ラ"
+          },
+          {
+            "text": "イ",
+            "reading": "イ"
+          },
+          {
+            "text": "タ",
+            "reading": "タ"
+          },
+          {
+            "text": "ー",
+            "reading": "ー"
+          }
+        ],
+        "start": 18.8,
+        "end": 22.54,
+        "words": [
+          {
+            "text": "今",
+            "reading": "いま",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "じ",
+            "reading": "じ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ゃ",
+            "reading": "ゃ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "彷徨",
+            "reading": "さまよ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "う",
+            "reading": "う",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "惨",
+            "reading": "みじ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "め",
+            "reading": "め",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "な",
+            "reading": "な",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ス",
+            "reading": "ス",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ト",
+            "reading": "ト",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ー",
+            "reading": "ー",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "リ",
+            "reading": "リ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ー",
+            "reading": "ー",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ラ",
+            "reading": "ラ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "イ",
+            "reading": "イ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "タ",
+            "reading": "タ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ー",
+            "reading": "ー",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 6,
+        "lineId": "CranberryAndPancake:6:22.54",
+        "text": "誰かわたしと踊りましょう",
+        "translation": "誰來和我跳支舞吧",
+        "sourceStart": 22.54,
+        "sourceEnd": 26.8,
+        "baselineStart": 22.54,
+        "baselineEnd": 26.8,
+        "repeated": false,
+        "units": [
+          {
+            "text": "誰",
+            "reading": "だれ"
+          },
+          {
+            "text": "か",
+            "reading": "か"
+          },
+          {
+            "text": "わ",
+            "reading": "わ"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "し",
+            "reading": "し"
+          },
+          {
+            "text": "と",
+            "reading": "と"
+          },
+          {
+            "text": "踊",
+            "reading": "おど"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          },
+          {
+            "text": "ま",
+            "reading": "ま"
+          },
+          {
+            "text": "し",
+            "reading": "し"
+          },
+          {
+            "text": "ょ",
+            "reading": "ょ"
+          },
+          {
+            "text": "う",
+            "reading": "う"
+          }
+        ],
+        "start": 22.54,
+        "end": 26.8,
+        "words": [
+          {
+            "text": "誰",
+            "reading": "だれ",
+            "start": 22.54,
+            "end": 23.48,
+            "score": 0.4914
+          },
+          {
+            "text": "か",
+            "reading": "か",
+            "start": 23.48,
+            "end": 23.98,
+            "score": 0.9987
+          },
+          {
+            "text": "わ",
+            "reading": "わ",
+            "start": 23.98,
+            "end": 24.08,
+            "score": 0.069
+          },
+          {
+            "text": "た",
+            "reading": "た",
+            "start": 24.08,
+            "end": 24.28,
+            "score": 0.9963
+          },
+          {
+            "text": "し",
+            "reading": "し",
+            "start": 24.28,
+            "end": 24.5,
+            "score": 0.9971
+          },
+          {
+            "text": "と",
+            "reading": "と",
+            "start": 24.5,
+            "end": 25.14,
+            "score": 0.9923
+          },
+          {
+            "text": "踊",
+            "reading": "おど",
+            "start": 25.14,
+            "end": 25.92,
+            "score": 0.9681
+          },
+          {
+            "text": "り",
+            "reading": "り",
+            "start": 25.92,
+            "end": 26.26,
+            "score": 0.9994
+          },
+          {
+            "text": "ましょう",
+            "reading": "ましょう",
+            "start": 26.26,
+            "end": 26.78,
+            "score": 0.7566
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.610Z",
+          "rangeStart": 22.54,
+          "rangeEnd": 26.8,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 7,
+        "lineId": "CranberryAndPancake:7:26.8",
+        "text": "なんてその気もないのに",
+        "translation": "明明也沒這種心情",
+        "sourceStart": 26.8,
+        "sourceEnd": 29.97,
+        "baselineStart": 26.8,
+        "baselineEnd": 29.97,
+        "repeated": false,
+        "units": [
+          {
+            "text": "な",
+            "reading": "な"
+          },
+          {
+            "text": "ん",
+            "reading": "ん"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          },
+          {
+            "text": "そ",
+            "reading": "そ"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "気",
+            "reading": "き"
+          },
+          {
+            "text": "も",
+            "reading": "も"
+          },
+          {
+            "text": "な",
+            "reading": "な"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          }
+        ],
+        "start": 26.8,
+        "end": 29.97,
+        "words": [
+          {
+            "text": "な",
+            "reading": "な",
+            "start": 26.8,
+            "end": 27.58,
+            "score": 0.0003
+          },
+          {
+            "text": "ん",
+            "reading": "ん",
+            "start": 27.58,
+            "end": 27.84,
+            "score": 0.9736
+          },
+          {
+            "text": "て",
+            "reading": "て",
+            "start": 27.84,
+            "end": 27.98,
+            "score": 0.9923
+          },
+          {
+            "text": "その",
+            "reading": "その",
+            "start": 27.98,
+            "end": 28.18,
+            "score": 0.8262
+          },
+          {
+            "text": "気",
+            "reading": "き",
+            "start": 28.18,
+            "end": 28.34,
+            "score": 0.982
+          },
+          {
+            "text": "も",
+            "reading": "も",
+            "start": 28.34,
+            "end": 28.64,
+            "score": 0.9931
+          },
+          {
+            "text": "ない",
+            "reading": "ない",
+            "start": 28.64,
+            "end": 29.14,
+            "score": 0.9047
+          },
+          {
+            "text": "の",
+            "reading": "の",
+            "start": 29.14,
+            "end": 29.46,
+            "score": 0.9933
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 29.46,
+            "end": 29.8,
+            "score": 0.9963
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.610Z",
+          "rangeStart": 26.8,
+          "rangeEnd": 29.97,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 8,
+        "lineId": "CranberryAndPancake:8:29.97",
+        "text": "ヒッピヒッピシェイク",
+        "translation": "Hippi Hippi Shake",
+        "sourceStart": 29.97,
+        "sourceEnd": 31.86,
+        "baselineStart": 29.97,
+        "baselineEnd": 31.86,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ヒ",
+            "reading": "ヒ"
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ"
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ"
+          },
+          {
+            "text": "ヒ",
+            "reading": "ヒ"
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ"
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ"
+          },
+          {
+            "text": "シ",
+            "reading": "シ"
+          },
+          {
+            "text": "ェ",
+            "reading": "ェ"
+          },
+          {
+            "text": "イ",
+            "reading": "イ"
+          },
+          {
+            "text": "ク",
+            "reading": "ク"
+          }
+        ],
+        "start": 29.97,
+        "end": 31.86,
+        "words": [
+          {
+            "text": "ヒ",
+            "reading": "ヒ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ヒ",
+            "reading": "ヒ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "シ",
+            "reading": "シ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ェ",
+            "reading": "ェ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "イ",
+            "reading": "イ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ク",
+            "reading": "ク",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 9,
+        "lineId": "CranberryAndPancake:9:31.86",
+        "text": "ダンディダンディドンで",
+        "translation": "Dandy Dandy Dong",
+        "sourceStart": 31.86,
+        "sourceEnd": 33.77,
+        "baselineStart": 31.86,
+        "baselineEnd": 33.77,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ダ",
+            "reading": "ダ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "デ",
+            "reading": "デ"
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ"
+          },
+          {
+            "text": "ダ",
+            "reading": "ダ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "デ",
+            "reading": "デ"
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ"
+          },
+          {
+            "text": "ド",
+            "reading": "ド"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          }
+        ],
+        "start": 31.86,
+        "end": 33.77,
+        "words": [
+          {
+            "text": "ダ",
+            "reading": "ダ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "デ",
+            "reading": "デ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ダ",
+            "reading": "ダ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "デ",
+            "reading": "デ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ド",
+            "reading": "ド",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "で",
+            "reading": "で",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 10,
+        "lineId": "CranberryAndPancake:10:33.77",
+        "text": "クランベリーのジャムでも作ろうね",
+        "translation": "來做蔓越莓果醬吧",
+        "sourceStart": 33.77,
+        "sourceEnd": 37.17,
+        "baselineStart": 33.77,
+        "baselineEnd": 37.17,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ク",
+            "reading": "ク"
+          },
+          {
+            "text": "ラ",
+            "reading": "ラ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "ベ",
+            "reading": "ベ"
+          },
+          {
+            "text": "リ",
+            "reading": "リ"
+          },
+          {
+            "text": "ー",
+            "reading": "ー"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "ジ",
+            "reading": "ジ"
+          },
+          {
+            "text": "ャ",
+            "reading": "ャ"
+          },
+          {
+            "text": "ム",
+            "reading": "ム"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          },
+          {
+            "text": "も",
+            "reading": "も"
+          },
+          {
+            "text": "作",
+            "reading": "つく"
+          },
+          {
+            "text": "ろ",
+            "reading": "ろ"
+          },
+          {
+            "text": "う",
+            "reading": "う"
+          },
+          {
+            "text": "ね",
+            "reading": "ね"
+          }
+        ],
+        "start": 33.77,
+        "end": 37.17,
+        "words": [
+          {
+            "text": "ク",
+            "reading": "ク",
+            "start": 33.77,
+            "end": 34.17,
+            "score": 0.0028
+          },
+          {
+            "text": "ラ",
+            "reading": "ラ",
+            "start": 34.17,
+            "end": 34.53,
+            "score": 0.8472
+          },
+          {
+            "text": "ンベ",
+            "reading": "ンベ",
+            "start": 34.53,
+            "end": 34.91,
+            "score": 0.7121
+          },
+          {
+            "text": "リ",
+            "reading": "リ",
+            "start": 34.91,
+            "end": 35.21,
+            "score": 0.986
+          },
+          {
+            "text": "ー",
+            "reading": "ー",
+            "start": 35.21,
+            "end": 35.29,
+            "score": 0.9611
+          },
+          {
+            "text": "の",
+            "reading": "の",
+            "start": 35.29,
+            "end": 35.45,
+            "score": 0.959
+          },
+          {
+            "text": "ジャ",
+            "reading": "ジャ",
+            "start": 35.45,
+            "end": 35.75,
+            "score": 0.6152
+          },
+          {
+            "text": "ム",
+            "reading": "ム",
+            "start": 35.75,
+            "end": 35.93,
+            "score": 0.903
+          },
+          {
+            "text": "でも",
+            "reading": "でも",
+            "start": 35.93,
+            "end": 36.29,
+            "score": 0.8025
+          },
+          {
+            "text": "作",
+            "reading": "つく",
+            "start": 36.29,
+            "end": 36.77,
+            "score": 0.5644
+          },
+          {
+            "text": "ろう",
+            "reading": "ろう",
+            "start": 36.77,
+            "end": 37.07,
+            "score": 0.9946
+          },
+          {
+            "text": "ね",
+            "reading": "ね",
+            "start": 37.07,
+            "end": 37.15,
+            "score": 0.7559
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.610Z",
+          "rangeStart": 33.77,
+          "rangeEnd": 37.17,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 11,
+        "lineId": "CranberryAndPancake:11:37.17",
+        "text": "パンケーキと一緒に食べようね ほら丁寧に切り分けて",
+        "translation": "要和鬆餅一起吃喔　來吧仔細地切開分好",
+        "sourceStart": 37.17,
+        "sourceEnd": 44.73,
+        "baselineStart": 37.17,
+        "baselineEnd": 44.73,
+        "repeated": true,
+        "units": [
+          {
+            "text": "パ",
+            "reading": "パ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "ケ",
+            "reading": "ケ"
+          },
+          {
+            "text": "ー",
+            "reading": "ー"
+          },
+          {
+            "text": "キ",
+            "reading": "キ"
+          },
+          {
+            "text": "と",
+            "reading": "と"
+          },
+          {
+            "text": "一緒",
+            "reading": "いっしょ"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "食",
+            "reading": "た"
+          },
+          {
+            "text": "べ",
+            "reading": "べ"
+          },
+          {
+            "text": "よ",
+            "reading": "よ"
+          },
+          {
+            "text": "う",
+            "reading": "う"
+          },
+          {
+            "text": "ね",
+            "reading": "ね"
+          },
+          {
+            "text": "ほ",
+            "reading": "ほ"
+          },
+          {
+            "text": "ら",
+            "reading": "ら"
+          },
+          {
+            "text": "丁寧",
+            "reading": "ていねい"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "切",
+            "reading": "き"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          },
+          {
+            "text": "分",
+            "reading": "わ"
+          },
+          {
+            "text": "け",
+            "reading": "け"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          }
+        ],
+        "start": 37.17,
+        "end": 44.73,
+        "words": [
+          {
+            "text": "パ",
+            "reading": "パ",
+            "start": 37.17,
+            "end": 37.95,
+            "score": 0.0335
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": 37.95,
+            "end": 38.13,
+            "score": 0.2738
+          },
+          {
+            "text": "ケ",
+            "reading": "ケ",
+            "start": 38.13,
+            "end": 38.23,
+            "score": 0.668
+          },
+          {
+            "text": "ー",
+            "reading": "ー",
+            "start": 38.23,
+            "end": 38.39,
+            "score": 0.5176
+          },
+          {
+            "text": "キ",
+            "reading": "キ",
+            "start": 38.39,
+            "end": 38.55,
+            "score": 0.9976
+          },
+          {
+            "text": "と",
+            "reading": "と",
+            "start": 38.55,
+            "end": 38.79,
+            "score": 0.9934
+          },
+          {
+            "text": "一緒",
+            "reading": "いっしょ",
+            "start": 38.79,
+            "end": 39.47,
+            "score": 0.9496
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 39.47,
+            "end": 39.79,
+            "score": 0.9976
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ",
+            "start": 39.79,
+            "end": 40.07,
+            "score": 0.9709
+          },
+          {
+            "text": "よう",
+            "reading": "よう",
+            "start": 40.07,
+            "end": 40.51,
+            "score": 0.0661
+          },
+          {
+            "text": "ね",
+            "reading": "ね",
+            "start": 40.51,
+            "end": 40.95,
+            "score": 0.9357
+          },
+          {
+            "text": "ほ",
+            "reading": "ほ",
+            "start": 40.95,
+            "end": 41.33,
+            "score": 0.5733
+          },
+          {
+            "text": "ら",
+            "reading": "ら",
+            "start": 41.33,
+            "end": 41.55,
+            "score": 0.9757
+          },
+          {
+            "text": "丁寧",
+            "reading": "ていねい",
+            "start": 41.55,
+            "end": 42.11,
+            "score": 0.6154
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 42.11,
+            "end": 42.37,
+            "score": 0.9936
+          },
+          {
+            "text": "切",
+            "reading": "き",
+            "start": 42.37,
+            "end": 42.49,
+            "score": 0.9665
+          },
+          {
+            "text": "り",
+            "reading": "り",
+            "start": 42.49,
+            "end": 42.77,
+            "score": 0.1015
+          },
+          {
+            "text": "分",
+            "reading": "わ",
+            "start": 42.77,
+            "end": 42.99,
+            "score": 0.8631
+          },
+          {
+            "text": "けて",
+            "reading": "けて",
+            "start": 42.99,
+            "end": 43.73,
+            "score": 0.9923
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.610Z",
+          "rangeStart": 37.17,
+          "rangeEnd": 44.73,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 12,
+        "lineId": "CranberryAndPancake:12:44.73",
+        "text": "ヒッピヒッピシェイク",
+        "translation": "Hippi Hippi Shake",
+        "sourceStart": 44.73,
+        "sourceEnd": 46.6,
+        "baselineStart": 44.73,
+        "baselineEnd": 46.6,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ヒ",
+            "reading": "ヒ"
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ"
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ"
+          },
+          {
+            "text": "ヒ",
+            "reading": "ヒ"
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ"
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ"
+          },
+          {
+            "text": "シ",
+            "reading": "シ"
+          },
+          {
+            "text": "ェ",
+            "reading": "ェ"
+          },
+          {
+            "text": "イ",
+            "reading": "イ"
+          },
+          {
+            "text": "ク",
+            "reading": "ク"
+          }
+        ],
+        "start": 44.73,
+        "end": 46.6,
+        "words": [
+          {
+            "text": "ヒ",
+            "reading": "ヒ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ヒ",
+            "reading": "ヒ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "シ",
+            "reading": "シ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ェ",
+            "reading": "ェ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "イ",
+            "reading": "イ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ク",
+            "reading": "ク",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 13,
+        "lineId": "CranberryAndPancake:13:46.6",
+        "text": "ダンディダンディドンで",
+        "translation": "Dandy Dandy Dong",
+        "sourceStart": 46.6,
+        "sourceEnd": 48.53,
+        "baselineStart": 46.6,
+        "baselineEnd": 48.53,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ダ",
+            "reading": "ダ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "デ",
+            "reading": "デ"
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ"
+          },
+          {
+            "text": "ダ",
+            "reading": "ダ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "デ",
+            "reading": "デ"
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ"
+          },
+          {
+            "text": "ド",
+            "reading": "ド"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          }
+        ],
+        "start": 46.6,
+        "end": 48.53,
+        "words": [
+          {
+            "text": "ダ",
+            "reading": "ダ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "デ",
+            "reading": "デ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ダ",
+            "reading": "ダ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "デ",
+            "reading": "デ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ド",
+            "reading": "ド",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "で",
+            "reading": "で",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 14,
+        "lineId": "CranberryAndPancake:14:48.53",
+        "text": "全部頬張って隠してしまえ",
+        "translation": "全部塞滿嘴裡藏好",
+        "sourceStart": 48.53,
+        "sourceEnd": 52,
+        "baselineStart": 48.53,
+        "baselineEnd": 52,
+        "repeated": true,
+        "units": [
+          {
+            "text": "全部",
+            "reading": "ぜんぶ"
+          },
+          {
+            "text": "頬張",
+            "reading": "ほおば"
+          },
+          {
+            "text": "っ",
+            "reading": "っ"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          },
+          {
+            "text": "隠",
+            "reading": "かく"
+          },
+          {
+            "text": "し",
+            "reading": "し"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          },
+          {
+            "text": "し",
+            "reading": "し"
+          },
+          {
+            "text": "ま",
+            "reading": "ま"
+          },
+          {
+            "text": "え",
+            "reading": "え"
+          }
+        ],
+        "start": 48.53,
+        "end": 52,
+        "words": [
+          {
+            "text": "全部",
+            "reading": "ぜんぶ",
+            "start": 48.53,
+            "end": 49.51,
+            "score": 0.4068
+          },
+          {
+            "text": "頬張",
+            "reading": "ほおば",
+            "start": 49.51,
+            "end": 50.29,
+            "score": 0.773
+          },
+          {
+            "text": "って",
+            "reading": "って",
+            "start": 50.29,
+            "end": 50.53,
+            "score": 0.9962
+          },
+          {
+            "text": "隠",
+            "reading": "かく",
+            "start": 50.53,
+            "end": 51.15,
+            "score": 0.9651
+          },
+          {
+            "text": "して",
+            "reading": "して",
+            "start": 51.15,
+            "end": 51.45,
+            "score": 0.9921
+          },
+          {
+            "text": "しま",
+            "reading": "しま",
+            "start": 51.45,
+            "end": 51.83,
+            "score": 0.9913
+          },
+          {
+            "text": "え",
+            "reading": "え",
+            "start": 51.83,
+            "end": 51.99,
+            "score": 0.9394
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.610Z",
+          "rangeStart": 48.53,
+          "rangeEnd": 52,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 15,
+        "lineId": "CranberryAndPancake:15:52",
+        "text": "やがて熱さにも耐えかねて",
+        "translation": "最後耐不住燙口",
+        "sourceStart": 52,
+        "sourceEnd": 55.42,
+        "baselineStart": 52,
+        "baselineEnd": 55.42,
+        "repeated": true,
+        "units": [
+          {
+            "text": "や",
+            "reading": "や"
+          },
+          {
+            "text": "が",
+            "reading": "が"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          },
+          {
+            "text": "熱",
+            "reading": "あつ"
+          },
+          {
+            "text": "さ",
+            "reading": "さ"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "も",
+            "reading": "も"
+          },
+          {
+            "text": "耐",
+            "reading": "た"
+          },
+          {
+            "text": "え",
+            "reading": "え"
+          },
+          {
+            "text": "か",
+            "reading": "か"
+          },
+          {
+            "text": "ね",
+            "reading": "ね"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          }
+        ],
+        "start": 52,
+        "end": 55.42,
+        "words": [
+          {
+            "text": "や",
+            "reading": "や",
+            "start": 52,
+            "end": 52.06,
+            "score": 0.1127
+          },
+          {
+            "text": "が",
+            "reading": "が",
+            "start": 52.06,
+            "end": 53,
+            "score": 0.9715
+          },
+          {
+            "text": "て",
+            "reading": "て",
+            "start": 53,
+            "end": 53.34,
+            "score": 0.9959
+          },
+          {
+            "text": "熱",
+            "reading": "あつ",
+            "start": 53.34,
+            "end": 53.68,
+            "score": 0.0453
+          },
+          {
+            "text": "さ",
+            "reading": "さ",
+            "start": 53.68,
+            "end": 53.98,
+            "score": 0.9668
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 53.98,
+            "end": 54.2,
+            "score": 0.992
+          },
+          {
+            "text": "も",
+            "reading": "も",
+            "start": 54.2,
+            "end": 54.22,
+            "score": 0.9127
+          },
+          {
+            "text": "耐",
+            "reading": "た",
+            "start": 54.22,
+            "end": 54.72,
+            "score": 0.6923
+          },
+          {
+            "text": "え",
+            "reading": "え",
+            "start": 54.72,
+            "end": 54.86,
+            "score": 0.9847
+          },
+          {
+            "text": "か",
+            "reading": "か",
+            "start": 54.86,
+            "end": 55.14,
+            "score": 0.4558
+          },
+          {
+            "text": "ね",
+            "reading": "ね",
+            "start": 55.14,
+            "end": 55.34,
+            "score": 0.0994
+          },
+          {
+            "text": "て",
+            "reading": "て",
+            "start": 55.34,
+            "end": 55.4,
+            "score": 0.0591
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "dynamic-heads-retry",
+          "silence-adjustment-disabled",
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper-dynamic",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:39:17.859Z",
+          "rangeStart": 52,
+          "rangeEnd": 55.42,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 16,
+        "lineId": "CranberryAndPancake:16:55.42",
+        "text": "嗚呼きみは吐き出した",
+        "translation": "啊呀你吐了出來",
+        "sourceStart": 55.42,
+        "sourceEnd": 59.76,
+        "baselineStart": 55.42,
+        "baselineEnd": 59.76,
+        "repeated": true,
+        "units": [
+          {
+            "text": "嗚呼",
+            "reading": "ああ"
+          },
+          {
+            "text": "き",
+            "reading": "き"
+          },
+          {
+            "text": "み",
+            "reading": "み"
+          },
+          {
+            "text": "は",
+            "reading": "は"
+          },
+          {
+            "text": "吐",
+            "reading": "は"
+          },
+          {
+            "text": "き",
+            "reading": "き"
+          },
+          {
+            "text": "出",
+            "reading": "だ"
+          },
+          {
+            "text": "し",
+            "reading": "し"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          }
+        ],
+        "start": 55.42,
+        "end": 59.76,
+        "words": [
+          {
+            "text": "嗚呼",
+            "reading": "ああ",
+            "start": 55.42,
+            "end": 56.34,
+            "score": 0.7387
+          },
+          {
+            "text": "き",
+            "reading": "き",
+            "start": 56.34,
+            "end": 56.5,
+            "score": 0.006
+          },
+          {
+            "text": "み",
+            "reading": "み",
+            "start": 56.5,
+            "end": 56.72,
+            "score": 0.5036
+          },
+          {
+            "text": "は",
+            "reading": "は",
+            "start": 56.72,
+            "end": 56.96,
+            "score": 0.7856
+          },
+          {
+            "text": "吐",
+            "reading": "は",
+            "start": 56.96,
+            "end": 57.32,
+            "score": 0.9801
+          },
+          {
+            "text": "き",
+            "reading": "き",
+            "start": 57.32,
+            "end": 57.42,
+            "score": 0.9951
+          },
+          {
+            "text": "出",
+            "reading": "だ",
+            "start": 57.42,
+            "end": 57.64,
+            "score": 0.9272
+          },
+          {
+            "text": "した",
+            "reading": "した",
+            "start": 57.64,
+            "end": 57.68,
+            "score": 0.9352
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "dynamic-heads-retry",
+          "silence-adjustment-disabled",
+          "zero-duration",
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper-dynamic",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:39:17.859Z",
+          "rangeStart": 55.42,
+          "rangeEnd": 59.76,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 17,
+        "lineId": "CranberryAndPancake:17:67.33",
+        "text": "戯れ哀れハメ外すあまり",
+        "translation": "嬉鬧悲哀醜態盡出",
+        "sourceStart": 67.33,
+        "sourceEnd": 70.84,
+        "baselineStart": 67.33,
+        "baselineEnd": 70.84,
+        "repeated": false,
+        "units": [
+          {
+            "text": "戯",
+            "reading": "たわむ"
+          },
+          {
+            "text": "れ",
+            "reading": "れ"
+          },
+          {
+            "text": "哀",
+            "reading": "あわ"
+          },
+          {
+            "text": "れ",
+            "reading": "れ"
+          },
+          {
+            "text": "ハ",
+            "reading": "ハ"
+          },
+          {
+            "text": "メ",
+            "reading": "メ"
+          },
+          {
+            "text": "外",
+            "reading": "はず"
+          },
+          {
+            "text": "す",
+            "reading": "す"
+          },
+          {
+            "text": "あ",
+            "reading": "あ"
+          },
+          {
+            "text": "ま",
+            "reading": "ま"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          }
+        ],
+        "start": 67.33,
+        "end": 70.84,
+        "words": [
+          {
+            "text": "戯",
+            "reading": "たわむ",
+            "start": 67.33,
+            "end": 68.25,
+            "score": 0.2849
+          },
+          {
+            "text": "れ",
+            "reading": "れ",
+            "start": 68.25,
+            "end": 68.79,
+            "score": 0.9466
+          },
+          {
+            "text": "哀",
+            "reading": "あわ",
+            "start": 68.79,
+            "end": 69.17,
+            "score": 0.3605
+          },
+          {
+            "text": "れ",
+            "reading": "れ",
+            "start": 69.17,
+            "end": 69.45,
+            "score": 0.9912
+          },
+          {
+            "text": "ハ",
+            "reading": "ハ",
+            "start": 69.45,
+            "end": 69.73,
+            "score": 0.0152
+          },
+          {
+            "text": "メ",
+            "reading": "メ",
+            "start": 69.73,
+            "end": 69.89,
+            "score": 0.9235
+          },
+          {
+            "text": "外",
+            "reading": "はず",
+            "start": 69.89,
+            "end": 70.21,
+            "score": 0.3857
+          },
+          {
+            "text": "す",
+            "reading": "す",
+            "start": 70.21,
+            "end": 70.61,
+            "score": 0.9839
+          },
+          {
+            "text": "あ",
+            "reading": "あ",
+            "start": 70.61,
+            "end": 70.81,
+            "score": 0.0642
+          },
+          {
+            "text": "まり",
+            "reading": "まり",
+            "start": 70.81,
+            "end": 70.83,
+            "score": 0.0738
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.610Z",
+          "rangeStart": 67.33,
+          "rangeEnd": 70.84,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 18,
+        "lineId": "CranberryAndPancake:18:70.84",
+        "text": "足滑らせて砂を噛むばかり",
+        "translation": "滑了一跤滿嘴沙子",
+        "sourceStart": 70.84,
+        "sourceEnd": 74.64,
+        "baselineStart": 70.84,
+        "baselineEnd": 74.64,
+        "repeated": false,
+        "units": [
+          {
+            "text": "足",
+            "reading": "あし"
+          },
+          {
+            "text": "滑",
+            "reading": "すべ"
+          },
+          {
+            "text": "ら",
+            "reading": "ら"
+          },
+          {
+            "text": "せ",
+            "reading": "せ"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          },
+          {
+            "text": "砂",
+            "reading": "すな"
+          },
+          {
+            "text": "を",
+            "reading": "を"
+          },
+          {
+            "text": "噛",
+            "reading": "か"
+          },
+          {
+            "text": "む",
+            "reading": "む"
+          },
+          {
+            "text": "ば",
+            "reading": "ば"
+          },
+          {
+            "text": "か",
+            "reading": "か"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          }
+        ],
+        "start": 70.84,
+        "end": 74.64,
+        "words": [
+          {
+            "text": "足",
+            "reading": "あし",
+            "start": 70.883,
+            "end": 71.703,
+            "score": 0.4343
+          },
+          {
+            "text": "滑",
+            "reading": "すべ",
+            "start": 71.903,
+            "end": 72.063,
+            "score": 0.0062
+          },
+          {
+            "text": "ら",
+            "reading": "ら",
+            "start": 72.703,
+            "end": 72.723,
+            "score": 0.0087
+          },
+          {
+            "text": "せ",
+            "reading": "せ",
+            "start": 73.003,
+            "end": 73.023,
+            "score": 0.0343
+          },
+          {
+            "text": "て",
+            "reading": "て",
+            "start": 73.063,
+            "end": 73.083,
+            "score": 0.9928
+          },
+          {
+            "text": "砂",
+            "reading": "すな",
+            "start": 73.203,
+            "end": 73.323,
+            "score": 0.0008
+          },
+          {
+            "text": "を",
+            "reading": "を",
+            "start": 73.563,
+            "end": 73.583,
+            "score": 0.1508
+          },
+          {
+            "text": "噛",
+            "reading": "か",
+            "start": 73.763,
+            "end": 73.783,
+            "score": 0.0943
+          },
+          {
+            "text": "む",
+            "reading": "む",
+            "start": 74.003,
+            "end": 74.023,
+            "score": 0
+          },
+          {
+            "text": "ば",
+            "reading": "ば",
+            "start": 74.263,
+            "end": 74.283,
+            "score": 0.0011
+          },
+          {
+            "text": "か",
+            "reading": "か",
+            "start": 74.463,
+            "end": 74.483,
+            "score": 0.2477
+          },
+          {
+            "text": "り",
+            "reading": "り",
+            "start": 74.583,
+            "end": 74.603,
+            "score": 0
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "ctc",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:34:26.419Z",
+          "rangeStart": 70.84,
+          "rangeEnd": 74.64,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "ja": {
+              "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+              "revision": "cf031e020336460d15a417eba710bbc5bb43be9a"
+            }
+          }
+        }
+      },
+      {
+        "index": 19,
+        "lineId": "CranberryAndPancake:19:74.64",
+        "text": "憶えちゃいない痣だらけ",
+        "translation": "渾身想不起來的瘀青",
+        "sourceStart": 74.64,
+        "sourceEnd": 79.01,
+        "baselineStart": 74.64,
+        "baselineEnd": 79.01,
+        "repeated": false,
+        "units": [
+          {
+            "text": "憶",
+            "reading": "おぼ"
+          },
+          {
+            "text": "え",
+            "reading": "え"
+          },
+          {
+            "text": "ち",
+            "reading": "ち"
+          },
+          {
+            "text": "ゃ",
+            "reading": "ゃ"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "な",
+            "reading": "な"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "痣",
+            "reading": "あざ"
+          },
+          {
+            "text": "だ",
+            "reading": "だ"
+          },
+          {
+            "text": "ら",
+            "reading": "ら"
+          },
+          {
+            "text": "け",
+            "reading": "け"
+          }
+        ],
+        "start": 74.64,
+        "end": 79.01,
+        "words": [
+          {
+            "text": "憶",
+            "reading": "おぼ",
+            "start": 74.64,
+            "end": 75.8,
+            "score": 0.3275
+          },
+          {
+            "text": "え",
+            "reading": "え",
+            "start": 75.8,
+            "end": 76.06,
+            "score": 0.9823
+          },
+          {
+            "text": "ちゃ",
+            "reading": "ちゃ",
+            "start": 76.06,
+            "end": 76.28,
+            "score": 0.173
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": 76.28,
+            "end": 76.54,
+            "score": 0.9884
+          },
+          {
+            "text": "ない",
+            "reading": "ない",
+            "start": 76.54,
+            "end": 76.96,
+            "score": 0.9808
+          },
+          {
+            "text": "痣",
+            "reading": "あざ",
+            "start": 76.96,
+            "end": 77.74,
+            "score": 0.0792
+          },
+          {
+            "text": "だ",
+            "reading": "だ",
+            "start": 77.74,
+            "end": 78.08,
+            "score": 0.9269
+          },
+          {
+            "text": "ら",
+            "reading": "ら",
+            "start": 78.08,
+            "end": 78.76,
+            "score": 0.9945
+          },
+          {
+            "text": "け",
+            "reading": "け",
+            "start": 78.76,
+            "end": 78.92,
+            "score": 0.9937
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.610Z",
+          "rangeStart": 74.64,
+          "rangeEnd": 79.01,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 20,
+        "lineId": "CranberryAndPancake:20:79.01",
+        "text": "大体そんな毎日",
+        "translation": "大抵每天皆是如此",
+        "sourceStart": 79.01,
+        "sourceEnd": 82.06,
+        "baselineStart": 79.01,
+        "baselineEnd": 82.06,
+        "repeated": true,
+        "units": [
+          {
+            "text": "大体",
+            "reading": "だいたい"
+          },
+          {
+            "text": "そ",
+            "reading": "そ"
+          },
+          {
+            "text": "ん",
+            "reading": "ん"
+          },
+          {
+            "text": "な",
+            "reading": "な"
+          },
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          }
+        ],
+        "start": 79.01,
+        "end": 82.06,
+        "words": [
+          {
+            "text": "大体",
+            "reading": "だいたい",
+            "start": 79.01,
+            "end": 80.09,
+            "score": 0.4109
+          },
+          {
+            "text": "そんな",
+            "reading": "そんな",
+            "start": 80.09,
+            "end": 80.49,
+            "score": 0.8022
+          },
+          {
+            "text": "毎日",
+            "reading": "まいにち",
+            "start": 80.49,
+            "end": 81.65,
+            "score": 0.9976
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.610Z",
+          "rangeStart": 79.01,
+          "rangeEnd": 82.06,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 21,
+        "lineId": "CranberryAndPancake:21:82.06",
+        "text": "廃墟だらけのメルヘン市街じゃ",
+        "translation": "廢墟林立的空想城鎮",
+        "sourceStart": 82.06,
+        "sourceEnd": 85.98,
+        "baselineStart": 82.06,
+        "baselineEnd": 85.98,
+        "repeated": false,
+        "units": [
+          {
+            "text": "廃墟",
+            "reading": "はいきょ"
+          },
+          {
+            "text": "だ",
+            "reading": "だ"
+          },
+          {
+            "text": "ら",
+            "reading": "ら"
+          },
+          {
+            "text": "け",
+            "reading": "け"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "メ",
+            "reading": "メ"
+          },
+          {
+            "text": "ル",
+            "reading": "ル"
+          },
+          {
+            "text": "ヘ",
+            "reading": "ヘ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "市街",
+            "reading": "しがい"
+          },
+          {
+            "text": "じ",
+            "reading": "じ"
+          },
+          {
+            "text": "ゃ",
+            "reading": "ゃ"
+          }
+        ],
+        "start": 82.06,
+        "end": 85.98,
+        "words": [
+          {
+            "text": "廃墟",
+            "reading": "はいきょ",
+            "start": 82.06,
+            "end": 83.38,
+            "score": 0.793
+          },
+          {
+            "text": "だ",
+            "reading": "だ",
+            "start": 83.38,
+            "end": 83.64,
+            "score": 0.9825
+          },
+          {
+            "text": "ら",
+            "reading": "ら",
+            "start": 83.64,
+            "end": 83.86,
+            "score": 0.9968
+          },
+          {
+            "text": "け",
+            "reading": "け",
+            "start": 83.86,
+            "end": 84.08,
+            "score": 0.9996
+          },
+          {
+            "text": "の",
+            "reading": "の",
+            "start": 84.08,
+            "end": 84.38,
+            "score": 0.9463
+          },
+          {
+            "text": "メ",
+            "reading": "メ",
+            "start": 84.38,
+            "end": 84.56,
+            "score": 0.14
+          },
+          {
+            "text": "ル",
+            "reading": "ル",
+            "start": 84.56,
+            "end": 84.74,
+            "score": 0.6528
+          },
+          {
+            "text": "ヘ",
+            "reading": "ヘ",
+            "start": 84.74,
+            "end": 85.04,
+            "score": 0.5052
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": 85.04,
+            "end": 85.3,
+            "score": 0.994
+          },
+          {
+            "text": "市街",
+            "reading": "しがい",
+            "start": 85.3,
+            "end": 85.72,
+            "score": 0.0373
+          },
+          {
+            "text": "じゃ",
+            "reading": "じゃ",
+            "start": 85.72,
+            "end": 85.96,
+            "score": 0.0276
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.610Z",
+          "rangeStart": 82.06,
+          "rangeEnd": 85.98,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 22,
+        "lineId": "CranberryAndPancake:22:85.98",
+        "text": "マセガキ達が隠れてキスする",
+        "translation": "早熟的孩子們躲起來接吻",
+        "sourceStart": 85.98,
+        "sourceEnd": 89.46,
+        "baselineStart": 85.98,
+        "baselineEnd": 89.46,
+        "repeated": false,
+        "units": [
+          {
+            "text": "マ",
+            "reading": "マ"
+          },
+          {
+            "text": "セ",
+            "reading": "セ"
+          },
+          {
+            "text": "ガ",
+            "reading": "ガ"
+          },
+          {
+            "text": "キ",
+            "reading": "キ"
+          },
+          {
+            "text": "達",
+            "reading": "たち"
+          },
+          {
+            "text": "が",
+            "reading": "が"
+          },
+          {
+            "text": "隠",
+            "reading": "かく"
+          },
+          {
+            "text": "れ",
+            "reading": "れ"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          },
+          {
+            "text": "キ",
+            "reading": "キ"
+          },
+          {
+            "text": "ス",
+            "reading": "ス"
+          },
+          {
+            "text": "す",
+            "reading": "す"
+          },
+          {
+            "text": "る",
+            "reading": "る"
+          }
+        ],
+        "start": 85.98,
+        "end": 89.46,
+        "words": [
+          {
+            "text": "マ",
+            "reading": "マ",
+            "start": 85.98,
+            "end": 86.6,
+            "score": 0.1199
+          },
+          {
+            "text": "セ",
+            "reading": "セ",
+            "start": 86.6,
+            "end": 86.88,
+            "score": 0.8162
+          },
+          {
+            "text": "ガ",
+            "reading": "ガ",
+            "start": 86.88,
+            "end": 87.08,
+            "score": 0.9608
+          },
+          {
+            "text": "キ",
+            "reading": "キ",
+            "start": 87.08,
+            "end": 87.36,
+            "score": 0.9689
+          },
+          {
+            "text": "達",
+            "reading": "たち",
+            "start": 87.36,
+            "end": 87.66,
+            "score": 0.1609
+          },
+          {
+            "text": "が",
+            "reading": "が",
+            "start": 87.66,
+            "end": 87.98,
+            "score": 0.9925
+          },
+          {
+            "text": "隠",
+            "reading": "かく",
+            "start": 87.98,
+            "end": 88.56,
+            "score": 0.9146
+          },
+          {
+            "text": "れて",
+            "reading": "れて",
+            "start": 88.56,
+            "end": 88.84,
+            "score": 0.9013
+          },
+          {
+            "text": "キ",
+            "reading": "キ",
+            "start": 88.84,
+            "end": 89.2,
+            "score": 0.409
+          },
+          {
+            "text": "ス",
+            "reading": "ス",
+            "start": 89.2,
+            "end": 89.32,
+            "score": 0.9519
+          },
+          {
+            "text": "する",
+            "reading": "する",
+            "start": 89.32,
+            "end": 89.44,
+            "score": 0.9321
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 85.98,
+          "rangeEnd": 89.46,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 23,
+        "lineId": "CranberryAndPancake:23:89.46",
+        "text": "涙交じりの恋になりませんように",
+        "translation": "但願那些不會成為淚水交織的戀情",
+        "sourceStart": 89.46,
+        "sourceEnd": 96.69,
+        "baselineStart": 89.46,
+        "baselineEnd": 96.69,
+        "repeated": false,
+        "units": [
+          {
+            "text": "涙",
+            "reading": "なみだ"
+          },
+          {
+            "text": "交",
+            "reading": "ま"
+          },
+          {
+            "text": "じ",
+            "reading": "じ"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "恋",
+            "reading": "こい"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "な",
+            "reading": "な"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          },
+          {
+            "text": "ま",
+            "reading": "ま"
+          },
+          {
+            "text": "せ",
+            "reading": "せ"
+          },
+          {
+            "text": "ん",
+            "reading": "ん"
+          },
+          {
+            "text": "よ",
+            "reading": "よ"
+          },
+          {
+            "text": "う",
+            "reading": "う"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          }
+        ],
+        "start": 89.46,
+        "end": 96.69,
+        "words": [
+          {
+            "text": "涙",
+            "reading": "なみだ",
+            "start": 89.46,
+            "end": 90.8,
+            "score": 0.5809
+          },
+          {
+            "text": "交",
+            "reading": "ま",
+            "start": 90.8,
+            "end": 91.14,
+            "score": 0.0185
+          },
+          {
+            "text": "じ",
+            "reading": "じ",
+            "start": 91.14,
+            "end": 91.38,
+            "score": 0.807
+          },
+          {
+            "text": "り",
+            "reading": "り",
+            "start": 91.38,
+            "end": 91.52,
+            "score": 0.9972
+          },
+          {
+            "text": "の",
+            "reading": "の",
+            "start": 91.52,
+            "end": 91.82,
+            "score": 0.9965
+          },
+          {
+            "text": "恋",
+            "reading": "こい",
+            "start": 91.82,
+            "end": 92.64,
+            "score": 0.979
+          },
+          {
+            "text": "にな",
+            "reading": "にな",
+            "start": 92.64,
+            "end": 93.74,
+            "score": 0.8999
+          },
+          {
+            "text": "り",
+            "reading": "り",
+            "start": 93.74,
+            "end": 94.28,
+            "score": 0.9981
+          },
+          {
+            "text": "ません",
+            "reading": "ません",
+            "start": 94.28,
+            "end": 94.9,
+            "score": 0.9886
+          },
+          {
+            "text": "ように",
+            "reading": "ように",
+            "start": 94.9,
+            "end": 96.22,
+            "score": 0.9511
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 89.46,
+          "rangeEnd": 96.69,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 24,
+        "lineId": "CranberryAndPancake:24:96.69",
+        "text": "ヒッピヒッピシェイク",
+        "translation": "Hippi Hippi Shake",
+        "sourceStart": 96.69,
+        "sourceEnd": 98.77,
+        "baselineStart": 96.69,
+        "baselineEnd": 98.77,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ヒ",
+            "reading": "ヒ"
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ"
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ"
+          },
+          {
+            "text": "ヒ",
+            "reading": "ヒ"
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ"
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ"
+          },
+          {
+            "text": "シ",
+            "reading": "シ"
+          },
+          {
+            "text": "ェ",
+            "reading": "ェ"
+          },
+          {
+            "text": "イ",
+            "reading": "イ"
+          },
+          {
+            "text": "ク",
+            "reading": "ク"
+          }
+        ],
+        "start": 96.69,
+        "end": 99.233,
+        "words": [
+          {
+            "text": "ヒ",
+            "reading": "ヒ",
+            "start": 96.69,
+            "end": 97.81,
+            "score": 0.0531
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ",
+            "start": 97.81,
+            "end": 97.97,
+            "score": 0.1085
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ",
+            "start": 97.97,
+            "end": 98.13,
+            "score": 0.3259
+          },
+          {
+            "text": "ヒ",
+            "reading": "ヒ",
+            "start": 98.13,
+            "end": 98.51,
+            "score": 0.0015
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ",
+            "start": 98.51,
+            "end": 98.63,
+            "score": 0.8857
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ",
+            "start": 98.63,
+            "end": 98.69,
+            "score": 0.8925
+          },
+          {
+            "text": "シ",
+            "reading": "シ",
+            "start": 98.69,
+            "end": 98.85,
+            "score": 0.1353
+          },
+          {
+            "text": "ェ",
+            "reading": "ェ",
+            "start": 98.85,
+            "end": 98.99,
+            "score": 0.0016
+          },
+          {
+            "text": "イ",
+            "reading": "イ",
+            "start": 98.99,
+            "end": 99.03,
+            "score": 0.0482
+          },
+          {
+            "text": "ク",
+            "reading": "ク",
+            "start": 99.03,
+            "end": 99.13,
+            "score": 0.5513
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 96.69,
+          "rangeEnd": 99.233,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 25,
+        "lineId": "CranberryAndPancake:25:98.77",
+        "text": "ダンディダンディドンで",
+        "translation": "Dandy Dandy Dong",
+        "sourceStart": 98.77,
+        "sourceEnd": 100.65,
+        "baselineStart": 98.77,
+        "baselineEnd": 100.65,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ダ",
+            "reading": "ダ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "デ",
+            "reading": "デ"
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ"
+          },
+          {
+            "text": "ダ",
+            "reading": "ダ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "デ",
+            "reading": "デ"
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ"
+          },
+          {
+            "text": "ド",
+            "reading": "ド"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          }
+        ],
+        "start": 99.233,
+        "end": 100.752,
+        "words": [
+          {
+            "text": "ダ",
+            "reading": "ダ",
+            "start": 99.233,
+            "end": 99.252,
+            "score": 0.001
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": 99.472,
+            "end": 99.532,
+            "score": 0.7714
+          },
+          {
+            "text": "デ",
+            "reading": "デ",
+            "start": 99.573,
+            "end": 99.593,
+            "score": 0.0073
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ",
+            "start": 99.632,
+            "end": 99.653,
+            "score": 0.0121
+          },
+          {
+            "text": "ダ",
+            "reading": "ダ",
+            "start": 99.832,
+            "end": 99.853,
+            "score": 0.0127
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": 100.192,
+            "end": 100.233,
+            "score": 0.6053
+          },
+          {
+            "text": "デ",
+            "reading": "デ",
+            "start": 100.272,
+            "end": 100.293,
+            "score": 0.0004
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ",
+            "start": 100.332,
+            "end": 100.353,
+            "score": 0.0029
+          },
+          {
+            "text": "ド",
+            "reading": "ド",
+            "start": 100.513,
+            "end": 100.552,
+            "score": 0.0777
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": 100.672,
+            "end": 100.692,
+            "score": 0.8278
+          },
+          {
+            "text": "で",
+            "reading": "で",
+            "start": 100.733,
+            "end": 100.752,
+            "score": 0.0032
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment; listening pending"
+      },
+      {
+        "index": 26,
+        "lineId": "CranberryAndPancake:26:100.65",
+        "text": "ランドリーまで歩いてこうね",
+        "translation": "用走的去洗衣店吧",
+        "sourceStart": 100.65,
+        "sourceEnd": 104.08,
+        "baselineStart": 100.65,
+        "baselineEnd": 104.08,
+        "repeated": false,
+        "units": [
+          {
+            "text": "ラ",
+            "reading": "ラ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "ド",
+            "reading": "ド"
+          },
+          {
+            "text": "リ",
+            "reading": "リ"
+          },
+          {
+            "text": "ー",
+            "reading": "ー"
+          },
+          {
+            "text": "ま",
+            "reading": "ま"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          },
+          {
+            "text": "歩",
+            "reading": "ある"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          },
+          {
+            "text": "こ",
+            "reading": "こ"
+          },
+          {
+            "text": "う",
+            "reading": "う"
+          },
+          {
+            "text": "ね",
+            "reading": "ね"
+          }
+        ],
+        "start": 100.65,
+        "end": 104.08,
+        "words": [
+          {
+            "text": "ラ",
+            "reading": "ラ",
+            "start": 100.65,
+            "end": 101.29,
+            "score": 0.2425
+          },
+          {
+            "text": "ンド",
+            "reading": "ンド",
+            "start": 101.29,
+            "end": 101.73,
+            "score": 0.9941
+          },
+          {
+            "text": "リ",
+            "reading": "リ",
+            "start": 101.73,
+            "end": 102.01,
+            "score": 0.2197
+          },
+          {
+            "text": "ー",
+            "reading": "ー",
+            "start": 102.01,
+            "end": 102.13,
+            "score": 0.8704
+          },
+          {
+            "text": "まで",
+            "reading": "まで",
+            "start": 102.13,
+            "end": 102.69,
+            "score": 0.9891
+          },
+          {
+            "text": "歩",
+            "reading": "ある",
+            "start": 102.69,
+            "end": 103.29,
+            "score": 0.9588
+          },
+          {
+            "text": "いて",
+            "reading": "いて",
+            "start": 103.29,
+            "end": 103.65,
+            "score": 0.9978
+          },
+          {
+            "text": "こう",
+            "reading": "こう",
+            "start": 103.65,
+            "end": 103.97,
+            "score": 0.6867
+          },
+          {
+            "text": "ね",
+            "reading": "ね",
+            "start": 103.97,
+            "end": 104.07,
+            "score": 0.4322
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 100.65,
+          "rangeEnd": 104.08,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 27,
+        "lineId": "CranberryAndPancake:27:104.08",
+        "text": "汚れたシーツを洗おうね",
+        "translation": "把弄髒的床單拿去洗喔",
+        "sourceStart": 104.08,
+        "sourceEnd": 107.54,
+        "baselineStart": 104.08,
+        "baselineEnd": 107.54,
+        "repeated": false,
+        "units": [
+          {
+            "text": "汚",
+            "reading": "よご"
+          },
+          {
+            "text": "れ",
+            "reading": "れ"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "シ",
+            "reading": "シ"
+          },
+          {
+            "text": "ー",
+            "reading": "ー"
+          },
+          {
+            "text": "ツ",
+            "reading": "ツ"
+          },
+          {
+            "text": "を",
+            "reading": "を"
+          },
+          {
+            "text": "洗",
+            "reading": "あら"
+          },
+          {
+            "text": "お",
+            "reading": "お"
+          },
+          {
+            "text": "う",
+            "reading": "う"
+          },
+          {
+            "text": "ね",
+            "reading": "ね"
+          }
+        ],
+        "start": 104.08,
+        "end": 107.54,
+        "words": [
+          {
+            "text": "汚",
+            "reading": "よご",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "れ",
+            "reading": "れ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "た",
+            "reading": "た",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "シ",
+            "reading": "シ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ー",
+            "reading": "ー",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ツ",
+            "reading": "ツ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "を",
+            "reading": "を",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "洗",
+            "reading": "あら",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "お",
+            "reading": "お",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "う",
+            "reading": "う",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ね",
+            "reading": "ね",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 28,
+        "lineId": "CranberryAndPancake:28:107.54",
+        "text": "ほら丁寧に取り分けて",
+        "translation": "來吧仔細地拿來分好",
+        "sourceStart": 107.54,
+        "sourceEnd": 111.62,
+        "baselineStart": 107.54,
+        "baselineEnd": 111.62,
+        "repeated": false,
+        "units": [
+          {
+            "text": "ほ",
+            "reading": "ほ"
+          },
+          {
+            "text": "ら",
+            "reading": "ら"
+          },
+          {
+            "text": "丁寧",
+            "reading": "ていねい"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "取",
+            "reading": "と"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          },
+          {
+            "text": "分",
+            "reading": "わ"
+          },
+          {
+            "text": "け",
+            "reading": "け"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          }
+        ],
+        "start": 107.54,
+        "end": 111.62,
+        "words": [
+          {
+            "text": "ほ",
+            "reading": "ほ",
+            "start": 107.54,
+            "end": 108.32,
+            "score": 0.4987
+          },
+          {
+            "text": "ら",
+            "reading": "ら",
+            "start": 108.32,
+            "end": 108.6,
+            "score": 0.982
+          },
+          {
+            "text": "丁寧",
+            "reading": "ていねい",
+            "start": 108.6,
+            "end": 109.08,
+            "score": 0.6599
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 109.08,
+            "end": 109.4,
+            "score": 0.9974
+          },
+          {
+            "text": "取",
+            "reading": "と",
+            "start": 109.4,
+            "end": 109.58,
+            "score": 0.3553
+          },
+          {
+            "text": "り",
+            "reading": "り",
+            "start": 109.58,
+            "end": 109.74,
+            "score": 0.9994
+          },
+          {
+            "text": "分",
+            "reading": "わ",
+            "start": 109.74,
+            "end": 109.96,
+            "score": 0.9176
+          },
+          {
+            "text": "けて",
+            "reading": "けて",
+            "start": 109.96,
+            "end": 110.72,
+            "score": 0.9833
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 107.54,
+          "rangeEnd": 111.62,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 29,
+        "lineId": "CranberryAndPancake:29:111.62",
+        "text": "ヒッピヒッピシェイク",
+        "translation": "Hippi Hippi Shake",
+        "sourceStart": 111.62,
+        "sourceEnd": 113.52,
+        "baselineStart": 111.62,
+        "baselineEnd": 113.52,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ヒ",
+            "reading": "ヒ"
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ"
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ"
+          },
+          {
+            "text": "ヒ",
+            "reading": "ヒ"
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ"
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ"
+          },
+          {
+            "text": "シ",
+            "reading": "シ"
+          },
+          {
+            "text": "ェ",
+            "reading": "ェ"
+          },
+          {
+            "text": "イ",
+            "reading": "イ"
+          },
+          {
+            "text": "ク",
+            "reading": "ク"
+          }
+        ],
+        "start": 111.62,
+        "end": 113.52,
+        "words": [
+          {
+            "text": "ヒ",
+            "reading": "ヒ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ヒ",
+            "reading": "ヒ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "シ",
+            "reading": "シ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ェ",
+            "reading": "ェ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "イ",
+            "reading": "イ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ク",
+            "reading": "ク",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 30,
+        "lineId": "CranberryAndPancake:30:113.52",
+        "text": "ダンディダンディドンで",
+        "translation": "Dandy Dandy Dong",
+        "sourceStart": 113.52,
+        "sourceEnd": 115.48,
+        "baselineStart": 113.52,
+        "baselineEnd": 115.48,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ダ",
+            "reading": "ダ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "デ",
+            "reading": "デ"
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ"
+          },
+          {
+            "text": "ダ",
+            "reading": "ダ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "デ",
+            "reading": "デ"
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ"
+          },
+          {
+            "text": "ド",
+            "reading": "ド"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          }
+        ],
+        "start": 113.52,
+        "end": 115.48,
+        "words": [
+          {
+            "text": "ダ",
+            "reading": "ダ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "デ",
+            "reading": "デ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ダ",
+            "reading": "ダ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "デ",
+            "reading": "デ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ド",
+            "reading": "ド",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "で",
+            "reading": "で",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 31,
+        "lineId": "CranberryAndPancake:31:115.48",
+        "text": "もう一度浮かれた祈りの方へ",
+        "translation": "再次往祈求沉醉的方向而去",
+        "sourceStart": 115.48,
+        "sourceEnd": 119.07,
+        "baselineStart": 115.48,
+        "baselineEnd": 119.07,
+        "repeated": false,
+        "units": [
+          {
+            "text": "も",
+            "reading": "も"
+          },
+          {
+            "text": "う",
+            "reading": "う"
+          },
+          {
+            "text": "一度",
+            "reading": "いちど"
+          },
+          {
+            "text": "浮",
+            "reading": "う"
+          },
+          {
+            "text": "か",
+            "reading": "か"
+          },
+          {
+            "text": "れ",
+            "reading": "れ"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "祈",
+            "reading": "いの"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "方",
+            "reading": "ほう"
+          },
+          {
+            "text": "へ",
+            "reading": "へ"
+          }
+        ],
+        "start": 115.48,
+        "end": 119.07,
+        "words": [
+          {
+            "text": "もう",
+            "reading": "もう",
+            "start": 115.48,
+            "end": 115.94,
+            "score": 0.1889
+          },
+          {
+            "text": "一度",
+            "reading": "いちど",
+            "start": 115.94,
+            "end": 116.6,
+            "score": 0.987
+          },
+          {
+            "text": "浮",
+            "reading": "う",
+            "start": 116.6,
+            "end": 117.2,
+            "score": 0.6254
+          },
+          {
+            "text": "か",
+            "reading": "か",
+            "start": 117.2,
+            "end": 117.22,
+            "score": 0.9984
+          },
+          {
+            "text": "れた",
+            "reading": "れた",
+            "start": 117.22,
+            "end": 117.56,
+            "score": 0.0169
+          },
+          {
+            "text": "祈",
+            "reading": "いの",
+            "start": 117.56,
+            "end": 118.04,
+            "score": 0.8727
+          },
+          {
+            "text": "り",
+            "reading": "り",
+            "start": 118.04,
+            "end": 118.4,
+            "score": 0.4691
+          },
+          {
+            "text": "の",
+            "reading": "の",
+            "start": 118.4,
+            "end": 118.6,
+            "score": 0.771
+          },
+          {
+            "text": "方",
+            "reading": "ほう",
+            "start": 118.6,
+            "end": 118.62,
+            "score": 0.0033
+          },
+          {
+            "text": "へ",
+            "reading": "へ",
+            "start": 118.62,
+            "end": 118.94,
+            "score": 0.6976
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "dynamic-heads-retry",
+          "silence-adjustment-disabled",
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper-dynamic",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:39:17.859Z",
+          "rangeStart": 115.48,
+          "rangeEnd": 119.07,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 32,
+        "lineId": "CranberryAndPancake:32:119.07",
+        "text": "こんな馬鹿な歌ですいません",
+        "translation": "做了這樣愚蠢的歌真是抱歉",
+        "sourceStart": 119.07,
+        "sourceEnd": 122.44,
+        "baselineStart": 119.07,
+        "baselineEnd": 122.44,
+        "repeated": true,
+        "units": [
+          {
+            "text": "こ",
+            "reading": "こ"
+          },
+          {
+            "text": "ん",
+            "reading": "ん"
+          },
+          {
+            "text": "な",
+            "reading": "な"
+          },
+          {
+            "text": "馬鹿",
+            "reading": "ばか"
+          },
+          {
+            "text": "な",
+            "reading": "な"
+          },
+          {
+            "text": "歌",
+            "reading": "うた"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          },
+          {
+            "text": "す",
+            "reading": "す"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "ま",
+            "reading": "ま"
+          },
+          {
+            "text": "せ",
+            "reading": "せ"
+          },
+          {
+            "text": "ん",
+            "reading": "ん"
+          }
+        ],
+        "start": 119.07,
+        "end": 122.44,
+        "words": [
+          {
+            "text": "こ",
+            "reading": "こ",
+            "start": 119.07,
+            "end": 119.81,
+            "score": 0.0011
+          },
+          {
+            "text": "んな",
+            "reading": "んな",
+            "start": 119.81,
+            "end": 120.09,
+            "score": 0.9938
+          },
+          {
+            "text": "馬鹿",
+            "reading": "ばか",
+            "start": 120.09,
+            "end": 120.67,
+            "score": 0.6264
+          },
+          {
+            "text": "な",
+            "reading": "な",
+            "start": 120.67,
+            "end": 120.91,
+            "score": 0.9965
+          },
+          {
+            "text": "歌",
+            "reading": "うた",
+            "start": 120.91,
+            "end": 121.19,
+            "score": 0.8477
+          },
+          {
+            "text": "です",
+            "reading": "です",
+            "start": 121.19,
+            "end": 121.63,
+            "score": 0.0334
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": 121.63,
+            "end": 122.05,
+            "score": 0.9347
+          },
+          {
+            "text": "ません",
+            "reading": "ません",
+            "start": 122.05,
+            "end": 122.41,
+            "score": 0.9784
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 119.07,
+          "rangeEnd": 122.44,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 33,
+        "lineId": "CranberryAndPancake:33:122.44",
+        "text": "嗚呼毎度ありがたし",
+        "translation": "啊呀感謝您總是賞臉",
+        "sourceStart": 122.44,
+        "sourceEnd": 127.44,
+        "baselineStart": 122.44,
+        "baselineEnd": 127.44,
+        "repeated": true,
+        "units": [
+          {
+            "text": "嗚呼",
+            "reading": "ああ"
+          },
+          {
+            "text": "毎度",
+            "reading": "まいど"
+          },
+          {
+            "text": "あ",
+            "reading": "あ"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          },
+          {
+            "text": "が",
+            "reading": "が"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "し",
+            "reading": "し"
+          }
+        ],
+        "start": 122.44,
+        "end": 127.44,
+        "words": [
+          {
+            "text": "嗚呼",
+            "reading": "ああ",
+            "start": 122.44,
+            "end": 123.18,
+            "score": 0.729
+          },
+          {
+            "text": "毎度",
+            "reading": "まいど",
+            "start": 123.18,
+            "end": 124,
+            "score": 0.6926
+          },
+          {
+            "text": "あり",
+            "reading": "あり",
+            "start": 124,
+            "end": 124.36,
+            "score": 0.731
+          },
+          {
+            "text": "が",
+            "reading": "が",
+            "start": 124.36,
+            "end": 124.6,
+            "score": 0.4989
+          },
+          {
+            "text": "た",
+            "reading": "た",
+            "start": 124.6,
+            "end": 124.86,
+            "score": 0.7569
+          },
+          {
+            "text": "し",
+            "reading": "し",
+            "start": 124.86,
+            "end": 125,
+            "score": 0.3259
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "dynamic-heads-retry",
+          "silence-adjustment-disabled",
+          "zero-duration"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper-dynamic",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:39:17.859Z",
+          "rangeStart": 122.44,
+          "rangeEnd": 127.44,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 34,
+        "lineId": "CranberryAndPancake:34:134.46",
+        "text": "微睡んでいたい きみみたいに この宇宙が 終わるまで",
+        "translation": "想打個盹　像你一樣　直到宇宙　結束之前",
+        "sourceStart": 134.46,
+        "sourceEnd": 141.66,
+        "baselineStart": 134.46,
+        "baselineEnd": 141.66,
+        "repeated": true,
+        "units": [
+          {
+            "text": "微睡",
+            "reading": "まどろ"
+          },
+          {
+            "text": "ん",
+            "reading": "ん"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "き",
+            "reading": "き"
+          },
+          {
+            "text": "み",
+            "reading": "み"
+          },
+          {
+            "text": "み",
+            "reading": "み"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "こ",
+            "reading": "こ"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "宇宙",
+            "reading": "うちゅう"
+          },
+          {
+            "text": "が",
+            "reading": "が"
+          },
+          {
+            "text": "終",
+            "reading": "お"
+          },
+          {
+            "text": "わ",
+            "reading": "わ"
+          },
+          {
+            "text": "る",
+            "reading": "る"
+          },
+          {
+            "text": "ま",
+            "reading": "ま"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          }
+        ],
+        "start": 134.46,
+        "end": 142.183,
+        "words": [
+          {
+            "text": "微睡",
+            "reading": "まどろ",
+            "start": 134.46,
+            "end": 135.6,
+            "score": 0.3494
+          },
+          {
+            "text": "んで",
+            "reading": "んで",
+            "start": 135.6,
+            "end": 136.1,
+            "score": 0.2084
+          },
+          {
+            "text": "いた",
+            "reading": "いた",
+            "start": 136.1,
+            "end": 136.56,
+            "score": 0.9642
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": 136.56,
+            "end": 136.82,
+            "score": 0.0221
+          },
+          {
+            "text": "き",
+            "reading": "き",
+            "start": 136.82,
+            "end": 137.1,
+            "score": 0.5006
+          },
+          {
+            "text": "み",
+            "reading": "み",
+            "start": 137.1,
+            "end": 137.34,
+            "score": 0.9737
+          },
+          {
+            "text": "みたい",
+            "reading": "みたい",
+            "start": 137.34,
+            "end": 137.9,
+            "score": 0.9847
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 137.9,
+            "end": 138.48,
+            "score": 0.9987
+          },
+          {
+            "text": "この",
+            "reading": "この",
+            "start": 138.48,
+            "end": 139.08,
+            "score": 0.7905
+          },
+          {
+            "text": "宇宙",
+            "reading": "うちゅう",
+            "start": 139.08,
+            "end": 139.94,
+            "score": 0.9985
+          },
+          {
+            "text": "が",
+            "reading": "が",
+            "start": 139.94,
+            "end": 140.52,
+            "score": 0.9941
+          },
+          {
+            "text": "終",
+            "reading": "お",
+            "start": 140.52,
+            "end": 140.88,
+            "score": 0.5886
+          },
+          {
+            "text": "わ",
+            "reading": "わ",
+            "start": 140.88,
+            "end": 141.08,
+            "score": 0.981
+          },
+          {
+            "text": "る",
+            "reading": "る",
+            "start": 141.08,
+            "end": 141.34,
+            "score": 0.9991
+          },
+          {
+            "text": "まで",
+            "reading": "まで",
+            "start": 141.34,
+            "end": 141.8,
+            "score": 0.9955
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 134.46,
+          "rangeEnd": 142.183,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 35,
+        "lineId": "CranberryAndPancake:35:141.66",
+        "text": "微睡んでいたい きみみたいに この宇宙が 終わるまで",
+        "translation": "想打個盹　像你一樣　直到宇宙　結束之前",
+        "sourceStart": 141.66,
+        "sourceEnd": 149.15,
+        "baselineStart": 141.66,
+        "baselineEnd": 149.15,
+        "repeated": true,
+        "units": [
+          {
+            "text": "微睡",
+            "reading": "まどろ"
+          },
+          {
+            "text": "ん",
+            "reading": "ん"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "き",
+            "reading": "き"
+          },
+          {
+            "text": "み",
+            "reading": "み"
+          },
+          {
+            "text": "み",
+            "reading": "み"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "こ",
+            "reading": "こ"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "宇宙",
+            "reading": "うちゅう"
+          },
+          {
+            "text": "が",
+            "reading": "が"
+          },
+          {
+            "text": "終",
+            "reading": "お"
+          },
+          {
+            "text": "わ",
+            "reading": "わ"
+          },
+          {
+            "text": "る",
+            "reading": "る"
+          },
+          {
+            "text": "ま",
+            "reading": "ま"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          }
+        ],
+        "start": 142.183,
+        "end": 150.042,
+        "words": [
+          {
+            "text": "微睡",
+            "reading": "まどろ",
+            "start": 142.183,
+            "end": 143.083,
+            "score": 0.221
+          },
+          {
+            "text": "んで",
+            "reading": "んで",
+            "start": 143.083,
+            "end": 143.563,
+            "score": 0.9618
+          },
+          {
+            "text": "いた",
+            "reading": "いた",
+            "start": 143.563,
+            "end": 143.943,
+            "score": 0.7862
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": 143.943,
+            "end": 144.203,
+            "score": 0.224
+          },
+          {
+            "text": "き",
+            "reading": "き",
+            "start": 144.203,
+            "end": 144.443,
+            "score": 0.5038
+          },
+          {
+            "text": "み",
+            "reading": "み",
+            "start": 144.443,
+            "end": 144.743,
+            "score": 0.9892
+          },
+          {
+            "text": "みたい",
+            "reading": "みたい",
+            "start": 144.743,
+            "end": 145.403,
+            "score": 0.985
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 145.403,
+            "end": 146.063,
+            "score": 0.9907
+          },
+          {
+            "text": "この",
+            "reading": "この",
+            "start": 146.063,
+            "end": 146.543,
+            "score": 0.7542
+          },
+          {
+            "text": "宇宙",
+            "reading": "うちゅう",
+            "start": 146.543,
+            "end": 147.343,
+            "score": 0.9988
+          },
+          {
+            "text": "が",
+            "reading": "が",
+            "start": 147.343,
+            "end": 147.983,
+            "score": 0.9927
+          },
+          {
+            "text": "終",
+            "reading": "お",
+            "start": 147.983,
+            "end": 148.363,
+            "score": 0.5823
+          },
+          {
+            "text": "わ",
+            "reading": "わ",
+            "start": 148.363,
+            "end": 148.563,
+            "score": 0.9849
+          },
+          {
+            "text": "る",
+            "reading": "る",
+            "start": 148.563,
+            "end": 148.803,
+            "score": 0.9986
+          },
+          {
+            "text": "まで",
+            "reading": "まで",
+            "start": 148.803,
+            "end": 149.323,
+            "score": 0.9654
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 142.183,
+          "rangeEnd": 150.042,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 36,
+        "lineId": "CranberryAndPancake:36:149.15",
+        "text": "微睡んでいたい きみみたいに この宇宙が 終わるまで",
+        "translation": "想打個盹　像你一樣　直到宇宙　結束之前",
+        "sourceStart": 149.15,
+        "sourceEnd": 156.5,
+        "baselineStart": 149.15,
+        "baselineEnd": 156.5,
+        "repeated": true,
+        "units": [
+          {
+            "text": "微睡",
+            "reading": "まどろ"
+          },
+          {
+            "text": "ん",
+            "reading": "ん"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "き",
+            "reading": "き"
+          },
+          {
+            "text": "み",
+            "reading": "み"
+          },
+          {
+            "text": "み",
+            "reading": "み"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "こ",
+            "reading": "こ"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "宇宙",
+            "reading": "うちゅう"
+          },
+          {
+            "text": "が",
+            "reading": "が"
+          },
+          {
+            "text": "終",
+            "reading": "お"
+          },
+          {
+            "text": "わ",
+            "reading": "わ"
+          },
+          {
+            "text": "る",
+            "reading": "る"
+          },
+          {
+            "text": "ま",
+            "reading": "ま"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          }
+        ],
+        "start": 149.15,
+        "end": 156.5,
+        "words": [
+          {
+            "text": "微睡",
+            "reading": "まどろ",
+            "start": 151.273,
+            "end": 151.673,
+            "score": 0.0001
+          },
+          {
+            "text": "ん",
+            "reading": "ん",
+            "start": 152.053,
+            "end": 152.073,
+            "score": 0.0147
+          },
+          {
+            "text": "で",
+            "reading": "で",
+            "start": 152.133,
+            "end": 152.153,
+            "score": 0.7144
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": 152.333,
+            "end": 152.353,
+            "score": 0.084
+          },
+          {
+            "text": "た",
+            "reading": "た",
+            "start": 152.513,
+            "end": 152.533,
+            "score": 0.8724
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": 152.693,
+            "end": 152.713,
+            "score": 0
+          },
+          {
+            "text": "き",
+            "reading": "き",
+            "start": 152.933,
+            "end": 152.953,
+            "score": 0.0001
+          },
+          {
+            "text": "み",
+            "reading": "み",
+            "start": 152.973,
+            "end": 152.993,
+            "score": 0.0134
+          },
+          {
+            "text": "み",
+            "reading": "み",
+            "start": 153.013,
+            "end": 153.033,
+            "score": 0.0001
+          },
+          {
+            "text": "た",
+            "reading": "た",
+            "start": 153.113,
+            "end": 153.133,
+            "score": 0.9629
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": 153.393,
+            "end": 153.413,
+            "score": 0.0386
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 153.413,
+            "end": 153.433,
+            "score": 0.0318
+          },
+          {
+            "text": "こ",
+            "reading": "こ",
+            "start": 153.633,
+            "end": 153.673,
+            "score": 0.7309
+          },
+          {
+            "text": "の",
+            "reading": "の",
+            "start": 153.733,
+            "end": 153.753,
+            "score": 0.0017
+          },
+          {
+            "text": "宇宙",
+            "reading": "うちゅう",
+            "start": 154.013,
+            "end": 154.353,
+            "score": 0
+          },
+          {
+            "text": "が",
+            "reading": "が",
+            "start": 154.713,
+            "end": 154.733,
+            "score": 0.016
+          },
+          {
+            "text": "終",
+            "reading": "お",
+            "start": 155.173,
+            "end": 155.193,
+            "score": 0
+          },
+          {
+            "text": "わ",
+            "reading": "わ",
+            "start": 155.573,
+            "end": 155.593,
+            "score": 0.0027
+          },
+          {
+            "text": "る",
+            "reading": "る",
+            "start": 156.033,
+            "end": 156.053,
+            "score": 0.0805
+          },
+          {
+            "text": "ま",
+            "reading": "ま",
+            "start": 156.213,
+            "end": 156.233,
+            "score": 0.0222
+          },
+          {
+            "text": "で",
+            "reading": "で",
+            "start": 156.413,
+            "end": 156.433,
+            "score": 0.0014
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "ctc",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:34:26.420Z",
+          "rangeStart": 149.15,
+          "rangeEnd": 156.5,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "ja": {
+              "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+              "revision": "cf031e020336460d15a417eba710bbc5bb43be9a"
+            }
+          }
+        }
+      },
+      {
+        "index": 37,
+        "lineId": "CranberryAndPancake:37:156.5",
+        "text": "微睡んでいたい きみと一緒に この世界が 終わるまで",
+        "translation": "想打個盹　與你一起　直到世界　結束之前",
+        "sourceStart": 156.5,
+        "sourceEnd": 164.26,
+        "baselineStart": 156.5,
+        "baselineEnd": 164.26,
+        "repeated": false,
+        "units": [
+          {
+            "text": "微睡",
+            "reading": "まどろ"
+          },
+          {
+            "text": "ん",
+            "reading": "ん"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "き",
+            "reading": "き"
+          },
+          {
+            "text": "み",
+            "reading": "み"
+          },
+          {
+            "text": "と",
+            "reading": "と"
+          },
+          {
+            "text": "一緒",
+            "reading": "いっしょ"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "こ",
+            "reading": "こ"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "世界",
+            "reading": "せかい"
+          },
+          {
+            "text": "が",
+            "reading": "が"
+          },
+          {
+            "text": "終",
+            "reading": "お"
+          },
+          {
+            "text": "わ",
+            "reading": "わ"
+          },
+          {
+            "text": "る",
+            "reading": "る"
+          },
+          {
+            "text": "ま",
+            "reading": "ま"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          }
+        ],
+        "start": 156.5,
+        "end": 164.26,
+        "words": [
+          {
+            "text": "微睡",
+            "reading": "まどろ",
+            "start": 156.5,
+            "end": 157.82,
+            "score": 0.3114
+          },
+          {
+            "text": "んで",
+            "reading": "んで",
+            "start": 157.82,
+            "end": 158.46,
+            "score": 0.3537
+          },
+          {
+            "text": "いた",
+            "reading": "いた",
+            "start": 158.46,
+            "end": 158.82,
+            "score": 0.437
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": 158.82,
+            "end": 159.14,
+            "score": 0.2025
+          },
+          {
+            "text": "き",
+            "reading": "き",
+            "start": 159.14,
+            "end": 159.4,
+            "score": 0.5035
+          },
+          {
+            "text": "み",
+            "reading": "み",
+            "start": 159.4,
+            "end": 159.7,
+            "score": 0.9776
+          },
+          {
+            "text": "と",
+            "reading": "と",
+            "start": 159.7,
+            "end": 159.92,
+            "score": 0.9867
+          },
+          {
+            "text": "一緒",
+            "reading": "いっしょ",
+            "start": 159.92,
+            "end": 160.26,
+            "score": 0.9705
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 160.26,
+            "end": 160.78,
+            "score": 0.9996
+          },
+          {
+            "text": "この",
+            "reading": "この",
+            "start": 160.78,
+            "end": 161.3,
+            "score": 0.7169
+          },
+          {
+            "text": "世界",
+            "reading": "せかい",
+            "start": 161.3,
+            "end": 162.12,
+            "score": 0.9752
+          },
+          {
+            "text": "が",
+            "reading": "が",
+            "start": 162.12,
+            "end": 162.82,
+            "score": 0.9914
+          },
+          {
+            "text": "終",
+            "reading": "お",
+            "start": 162.82,
+            "end": 163.24,
+            "score": 0.5968
+          },
+          {
+            "text": "わ",
+            "reading": "わ",
+            "start": 163.24,
+            "end": 163.38,
+            "score": 0.9801
+          },
+          {
+            "text": "る",
+            "reading": "る",
+            "start": 163.38,
+            "end": 163.66,
+            "score": 0.9981
+          },
+          {
+            "text": "まで",
+            "reading": "まで",
+            "start": 163.66,
+            "end": 164.16,
+            "score": 0.9944
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 156.5,
+          "rangeEnd": 164.26,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 38,
+        "lineId": "CranberryAndPancake:38:164.26",
+        "text": "ヒッピヒッピシェイク",
+        "translation": "Hippi Hippi Shake",
+        "sourceStart": 164.26,
+        "sourceEnd": 165.81,
+        "baselineStart": 164.26,
+        "baselineEnd": 165.81,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ヒ",
+            "reading": "ヒ"
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ"
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ"
+          },
+          {
+            "text": "ヒ",
+            "reading": "ヒ"
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ"
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ"
+          },
+          {
+            "text": "シ",
+            "reading": "シ"
+          },
+          {
+            "text": "ェ",
+            "reading": "ェ"
+          },
+          {
+            "text": "イ",
+            "reading": "イ"
+          },
+          {
+            "text": "ク",
+            "reading": "ク"
+          }
+        ],
+        "start": 164.26,
+        "end": 165.81,
+        "words": [
+          {
+            "text": "ヒ",
+            "reading": "ヒ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ヒ",
+            "reading": "ヒ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "シ",
+            "reading": "シ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ェ",
+            "reading": "ェ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "イ",
+            "reading": "イ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ク",
+            "reading": "ク",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 39,
+        "lineId": "CranberryAndPancake:39:165.81",
+        "text": "ダンディダンディドンで",
+        "translation": "Dandy Dandy Dong",
+        "sourceStart": 165.81,
+        "sourceEnd": 167.57,
+        "baselineStart": 165.81,
+        "baselineEnd": 167.57,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ダ",
+            "reading": "ダ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "デ",
+            "reading": "デ"
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ"
+          },
+          {
+            "text": "ダ",
+            "reading": "ダ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "デ",
+            "reading": "デ"
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ"
+          },
+          {
+            "text": "ド",
+            "reading": "ド"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          }
+        ],
+        "start": 165.81,
+        "end": 167.57,
+        "words": [
+          {
+            "text": "ダ",
+            "reading": "ダ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "デ",
+            "reading": "デ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ダ",
+            "reading": "ダ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "デ",
+            "reading": "デ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ド",
+            "reading": "ド",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "で",
+            "reading": "で",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 40,
+        "lineId": "CranberryAndPancake:40:167.57",
+        "text": "クランベリーのジャムでも作ろうね",
+        "translation": "來做蔓越莓果醬吧",
+        "sourceStart": 167.57,
+        "sourceEnd": 170.93,
+        "baselineStart": 167.57,
+        "baselineEnd": 170.93,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ク",
+            "reading": "ク"
+          },
+          {
+            "text": "ラ",
+            "reading": "ラ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "ベ",
+            "reading": "ベ"
+          },
+          {
+            "text": "リ",
+            "reading": "リ"
+          },
+          {
+            "text": "ー",
+            "reading": "ー"
+          },
+          {
+            "text": "の",
+            "reading": "の"
+          },
+          {
+            "text": "ジ",
+            "reading": "ジ"
+          },
+          {
+            "text": "ャ",
+            "reading": "ャ"
+          },
+          {
+            "text": "ム",
+            "reading": "ム"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          },
+          {
+            "text": "も",
+            "reading": "も"
+          },
+          {
+            "text": "作",
+            "reading": "つく"
+          },
+          {
+            "text": "ろ",
+            "reading": "ろ"
+          },
+          {
+            "text": "う",
+            "reading": "う"
+          },
+          {
+            "text": "ね",
+            "reading": "ね"
+          }
+        ],
+        "start": 167.57,
+        "end": 170.93,
+        "words": [
+          {
+            "text": "ク",
+            "reading": "ク",
+            "start": 167.57,
+            "end": 167.89,
+            "score": 0.0043
+          },
+          {
+            "text": "ラ",
+            "reading": "ラ",
+            "start": 167.89,
+            "end": 168.35,
+            "score": 0.8093
+          },
+          {
+            "text": "ンベ",
+            "reading": "ンベ",
+            "start": 168.35,
+            "end": 168.53,
+            "score": 0.6636
+          },
+          {
+            "text": "リ",
+            "reading": "リ",
+            "start": 168.53,
+            "end": 168.69,
+            "score": 0.982
+          },
+          {
+            "text": "ー",
+            "reading": "ー",
+            "start": 168.69,
+            "end": 169.07,
+            "score": 0.9524
+          },
+          {
+            "text": "の",
+            "reading": "の",
+            "start": 169.07,
+            "end": 169.27,
+            "score": 0.9216
+          },
+          {
+            "text": "ジャ",
+            "reading": "ジャ",
+            "start": 169.27,
+            "end": 169.39,
+            "score": 0.541
+          },
+          {
+            "text": "ム",
+            "reading": "ム",
+            "start": 169.39,
+            "end": 169.73,
+            "score": 0.8996
+          },
+          {
+            "text": "でも",
+            "reading": "でも",
+            "start": 169.73,
+            "end": 170.01,
+            "score": 0.2072
+          },
+          {
+            "text": "作",
+            "reading": "つく",
+            "start": 170.01,
+            "end": 170.47,
+            "score": 0.6724
+          },
+          {
+            "text": "ろう",
+            "reading": "ろう",
+            "start": 170.47,
+            "end": 170.69,
+            "score": 0.9914
+          },
+          {
+            "text": "ね",
+            "reading": "ね",
+            "start": 170.69,
+            "end": 170.91,
+            "score": 0.1172
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "dynamic-heads-retry",
+          "silence-adjustment-disabled",
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper-dynamic",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:39:17.859Z",
+          "rangeStart": 167.57,
+          "rangeEnd": 170.93,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 41,
+        "lineId": "CranberryAndPancake:41:170.93",
+        "text": "パンケーキと一緒に食べようね ほら丁寧に切り分けて",
+        "translation": "要和鬆餅一起吃喔　來吧仔細地切開分好",
+        "sourceStart": 170.93,
+        "sourceEnd": 178.58,
+        "baselineStart": 170.93,
+        "baselineEnd": 178.58,
+        "repeated": true,
+        "units": [
+          {
+            "text": "パ",
+            "reading": "パ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "ケ",
+            "reading": "ケ"
+          },
+          {
+            "text": "ー",
+            "reading": "ー"
+          },
+          {
+            "text": "キ",
+            "reading": "キ"
+          },
+          {
+            "text": "と",
+            "reading": "と"
+          },
+          {
+            "text": "一緒",
+            "reading": "いっしょ"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "食",
+            "reading": "た"
+          },
+          {
+            "text": "べ",
+            "reading": "べ"
+          },
+          {
+            "text": "よ",
+            "reading": "よ"
+          },
+          {
+            "text": "う",
+            "reading": "う"
+          },
+          {
+            "text": "ね",
+            "reading": "ね"
+          },
+          {
+            "text": "ほ",
+            "reading": "ほ"
+          },
+          {
+            "text": "ら",
+            "reading": "ら"
+          },
+          {
+            "text": "丁寧",
+            "reading": "ていねい"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "切",
+            "reading": "き"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          },
+          {
+            "text": "分",
+            "reading": "わ"
+          },
+          {
+            "text": "け",
+            "reading": "け"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          }
+        ],
+        "start": 170.93,
+        "end": 178.58,
+        "words": [
+          {
+            "text": "パ",
+            "reading": "パ",
+            "start": 170.93,
+            "end": 171.95,
+            "score": 0.4928
+          },
+          {
+            "text": "ン",
+            "reading": "ン",
+            "start": 171.95,
+            "end": 172.05,
+            "score": 0.9558
+          },
+          {
+            "text": "ケ",
+            "reading": "ケ",
+            "start": 172.05,
+            "end": 172.29,
+            "score": 0.9923
+          },
+          {
+            "text": "ー",
+            "reading": "ー",
+            "start": 172.29,
+            "end": 172.31,
+            "score": 0.973
+          },
+          {
+            "text": "キ",
+            "reading": "キ",
+            "start": 172.31,
+            "end": 172.47,
+            "score": 0.9988
+          },
+          {
+            "text": "と",
+            "reading": "と",
+            "start": 172.47,
+            "end": 172.73,
+            "score": 0.8626
+          },
+          {
+            "text": "一緒",
+            "reading": "いっしょ",
+            "start": 172.73,
+            "end": 173.43,
+            "score": 0.963
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 173.43,
+            "end": 173.69,
+            "score": 0.9996
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ",
+            "start": 173.69,
+            "end": 174.01,
+            "score": 0.9757
+          },
+          {
+            "text": "よう",
+            "reading": "よう",
+            "start": 174.01,
+            "end": 174.51,
+            "score": 0.9819
+          },
+          {
+            "text": "ね",
+            "reading": "ね",
+            "start": 174.51,
+            "end": 174.93,
+            "score": 0.9682
+          },
+          {
+            "text": "ほ",
+            "reading": "ほ",
+            "start": 174.93,
+            "end": 175.29,
+            "score": 0.7994
+          },
+          {
+            "text": "ら",
+            "reading": "ら",
+            "start": 175.29,
+            "end": 175.49,
+            "score": 0.9988
+          },
+          {
+            "text": "丁寧",
+            "reading": "ていねい",
+            "start": 175.49,
+            "end": 176.05,
+            "score": 0.5328
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 176.05,
+            "end": 176.31,
+            "score": 0.9882
+          },
+          {
+            "text": "切",
+            "reading": "き",
+            "start": 176.31,
+            "end": 176.43,
+            "score": 0.5988
+          },
+          {
+            "text": "り",
+            "reading": "り",
+            "start": 176.43,
+            "end": 176.73,
+            "score": 0.0042
+          },
+          {
+            "text": "分",
+            "reading": "わ",
+            "start": 176.73,
+            "end": 176.91,
+            "score": 0.8228
+          },
+          {
+            "text": "けて",
+            "reading": "けて",
+            "start": 176.91,
+            "end": 177.67,
+            "score": 0.9916
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 170.93,
+          "rangeEnd": 178.58,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 42,
+        "lineId": "CranberryAndPancake:42:178.58",
+        "text": "ヒッピヒッピシェイク",
+        "translation": "Hippi Hippi Shake",
+        "sourceStart": 178.58,
+        "sourceEnd": 180.51,
+        "baselineStart": 178.58,
+        "baselineEnd": 180.51,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ヒ",
+            "reading": "ヒ"
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ"
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ"
+          },
+          {
+            "text": "ヒ",
+            "reading": "ヒ"
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ"
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ"
+          },
+          {
+            "text": "シ",
+            "reading": "シ"
+          },
+          {
+            "text": "ェ",
+            "reading": "ェ"
+          },
+          {
+            "text": "イ",
+            "reading": "イ"
+          },
+          {
+            "text": "ク",
+            "reading": "ク"
+          }
+        ],
+        "start": 178.58,
+        "end": 180.51,
+        "words": [
+          {
+            "text": "ヒ",
+            "reading": "ヒ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ヒ",
+            "reading": "ヒ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ッ",
+            "reading": "ッ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ピ",
+            "reading": "ピ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "シ",
+            "reading": "シ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ェ",
+            "reading": "ェ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "イ",
+            "reading": "イ",
+            "start": null,
+            "end": null
+          },
+          {
+            "text": "ク",
+            "reading": "ク",
+            "start": null,
+            "end": null
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        }
+      },
+      {
+        "index": 43,
+        "lineId": "CranberryAndPancake:43:180.51",
+        "text": "ダンディダンディドンで",
+        "translation": "Dandy Dandy Dong",
+        "sourceStart": 180.51,
+        "sourceEnd": 182.34,
+        "baselineStart": 180.51,
+        "baselineEnd": 182.34,
+        "repeated": true,
+        "units": [
+          {
+            "text": "ダ",
+            "reading": "ダ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "デ",
+            "reading": "デ"
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ"
+          },
+          {
+            "text": "ダ",
+            "reading": "ダ"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "デ",
+            "reading": "デ"
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ"
+          },
+          {
+            "text": "ド",
+            "reading": "ド"
+          },
+          {
+            "text": "ン",
+            "reading": "ン"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          }
+        ],
+        "start": 179.873,
+        "end": 182.613,
+        "words": [
+          {
+            "text": "ダ",
+            "reading": "ダ",
+            "start": 179.873,
+            "end": 180.853,
+            "score": 0.0006
+          },
+          {
+            "text": "ンデ",
+            "reading": "ンデ",
+            "start": 180.853,
+            "end": 181.613,
+            "score": 0.8694
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ",
+            "start": 181.613,
+            "end": 181.693,
+            "score": 0.1453
+          },
+          {
+            "text": "ダ",
+            "reading": "ダ",
+            "start": 181.693,
+            "end": 181.853,
+            "score": 0.2905
+          },
+          {
+            "text": "ンデ",
+            "reading": "ンデ",
+            "start": 181.853,
+            "end": 182.293,
+            "score": 0.995
+          },
+          {
+            "text": "ィ",
+            "reading": "ィ",
+            "start": 182.293,
+            "end": 182.333,
+            "score": 0.9206
+          },
+          {
+            "text": "ドン",
+            "reading": "ドン",
+            "start": 182.333,
+            "end": 182.513,
+            "score": 0.0638
+          },
+          {
+            "text": "で",
+            "reading": "で",
+            "start": 182.513,
+            "end": 182.593,
+            "score": 0.0611
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "dynamic-heads-retry",
+          "silence-adjustment-disabled",
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper-dynamic",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:39:17.859Z",
+          "rangeStart": 179.873,
+          "rangeEnd": 182.613,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 44,
+        "lineId": "CranberryAndPancake:44:182.34",
+        "text": "全部頬張って隠してしまえ",
+        "translation": "全部塞滿嘴裡藏好",
+        "sourceStart": 182.34,
+        "sourceEnd": 186.02,
+        "baselineStart": 182.34,
+        "baselineEnd": 186.02,
+        "repeated": true,
+        "units": [
+          {
+            "text": "全部",
+            "reading": "ぜんぶ"
+          },
+          {
+            "text": "頬張",
+            "reading": "ほおば"
+          },
+          {
+            "text": "っ",
+            "reading": "っ"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          },
+          {
+            "text": "隠",
+            "reading": "かく"
+          },
+          {
+            "text": "し",
+            "reading": "し"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          },
+          {
+            "text": "し",
+            "reading": "し"
+          },
+          {
+            "text": "ま",
+            "reading": "ま"
+          },
+          {
+            "text": "え",
+            "reading": "え"
+          }
+        ],
+        "start": 182.34,
+        "end": 186.02,
+        "words": [
+          {
+            "text": "全部",
+            "reading": "ぜんぶ",
+            "start": 182.34,
+            "end": 183.22,
+            "score": 0.118
+          },
+          {
+            "text": "頬張",
+            "reading": "ほおば",
+            "start": 183.22,
+            "end": 184.24,
+            "score": 0.7562
+          },
+          {
+            "text": "って",
+            "reading": "って",
+            "start": 184.24,
+            "end": 184.48,
+            "score": 0.9929
+          },
+          {
+            "text": "隠",
+            "reading": "かく",
+            "start": 184.48,
+            "end": 185.12,
+            "score": 0.9518
+          },
+          {
+            "text": "して",
+            "reading": "して",
+            "start": 185.12,
+            "end": 185.46,
+            "score": 0.9878
+          },
+          {
+            "text": "しま",
+            "reading": "しま",
+            "start": 185.46,
+            "end": 185.8,
+            "score": 0.997
+          },
+          {
+            "text": "え",
+            "reading": "え",
+            "start": 185.8,
+            "end": 186,
+            "score": 0.5454
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 182.34,
+          "rangeEnd": 186.02,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 45,
+        "lineId": "CranberryAndPancake:45:186.02",
+        "text": "やがて熱さにも耐えかねて",
+        "translation": "最後耐不住燙口",
+        "sourceStart": 186.02,
+        "sourceEnd": 189.31,
+        "baselineStart": 186.02,
+        "baselineEnd": 189.31,
+        "repeated": true,
+        "units": [
+          {
+            "text": "や",
+            "reading": "や"
+          },
+          {
+            "text": "が",
+            "reading": "が"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          },
+          {
+            "text": "熱",
+            "reading": "あつ"
+          },
+          {
+            "text": "さ",
+            "reading": "さ"
+          },
+          {
+            "text": "に",
+            "reading": "に"
+          },
+          {
+            "text": "も",
+            "reading": "も"
+          },
+          {
+            "text": "耐",
+            "reading": "た"
+          },
+          {
+            "text": "え",
+            "reading": "え"
+          },
+          {
+            "text": "か",
+            "reading": "か"
+          },
+          {
+            "text": "ね",
+            "reading": "ね"
+          },
+          {
+            "text": "て",
+            "reading": "て"
+          }
+        ],
+        "start": 186.02,
+        "end": 189.31,
+        "words": [
+          {
+            "text": "や",
+            "reading": "や",
+            "start": 186.02,
+            "end": 186.62,
+            "score": 0.5048
+          },
+          {
+            "text": "が",
+            "reading": "が",
+            "start": 186.62,
+            "end": 186.92,
+            "score": 0.9866
+          },
+          {
+            "text": "て",
+            "reading": "て",
+            "start": 186.92,
+            "end": 187.28,
+            "score": 0.9977
+          },
+          {
+            "text": "熱",
+            "reading": "あつ",
+            "start": 187.28,
+            "end": 187.8,
+            "score": 0.0045
+          },
+          {
+            "text": "さ",
+            "reading": "さ",
+            "start": 187.8,
+            "end": 187.92,
+            "score": 0.9829
+          },
+          {
+            "text": "に",
+            "reading": "に",
+            "start": 187.92,
+            "end": 188.16,
+            "score": 0.9822
+          },
+          {
+            "text": "も",
+            "reading": "も",
+            "start": 188.16,
+            "end": 188.24,
+            "score": 0.0553
+          },
+          {
+            "text": "耐",
+            "reading": "た",
+            "start": 188.24,
+            "end": 188.6,
+            "score": 0.6441
+          },
+          {
+            "text": "え",
+            "reading": "え",
+            "start": 188.6,
+            "end": 188.82,
+            "score": 0.9955
+          },
+          {
+            "text": "か",
+            "reading": "か",
+            "start": 188.82,
+            "end": 189.06,
+            "score": 0.1143
+          },
+          {
+            "text": "ね",
+            "reading": "ね",
+            "start": 189.06,
+            "end": 189.24,
+            "score": 0.0109
+          },
+          {
+            "text": "て",
+            "reading": "て",
+            "start": 189.24,
+            "end": 189.28,
+            "score": 0.0598
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "dynamic-heads-retry",
+          "silence-adjustment-disabled",
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper-dynamic",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:39:17.860Z",
+          "rangeStart": 186.02,
+          "rangeEnd": 189.31,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 46,
+        "lineId": "CranberryAndPancake:46:189.31",
+        "text": "嗚呼きみは吐き出した",
+        "translation": "啊呀你吐了出來",
+        "sourceStart": 189.31,
+        "sourceEnd": 193.36,
+        "baselineStart": 189.31,
+        "baselineEnd": 193.36,
+        "repeated": true,
+        "units": [
+          {
+            "text": "嗚呼",
+            "reading": "ああ"
+          },
+          {
+            "text": "き",
+            "reading": "き"
+          },
+          {
+            "text": "み",
+            "reading": "み"
+          },
+          {
+            "text": "は",
+            "reading": "は"
+          },
+          {
+            "text": "吐",
+            "reading": "は"
+          },
+          {
+            "text": "き",
+            "reading": "き"
+          },
+          {
+            "text": "出",
+            "reading": "だ"
+          },
+          {
+            "text": "し",
+            "reading": "し"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          }
+        ],
+        "start": 189.31,
+        "end": 193.36,
+        "words": [
+          {
+            "text": "嗚呼",
+            "reading": "ああ",
+            "start": 189.31,
+            "end": 190.51,
+            "score": 0.6381
+          },
+          {
+            "text": "き",
+            "reading": "き",
+            "start": 190.51,
+            "end": 190.55,
+            "score": 0.0134
+          },
+          {
+            "text": "み",
+            "reading": "み",
+            "start": 190.55,
+            "end": 190.81,
+            "score": 0.0139
+          },
+          {
+            "text": "は",
+            "reading": "は",
+            "start": 190.81,
+            "end": 191.01,
+            "score": 0.5878
+          },
+          {
+            "text": "吐",
+            "reading": "は",
+            "start": 191.01,
+            "end": 191.39,
+            "score": 0.4885
+          },
+          {
+            "text": "き",
+            "reading": "き",
+            "start": 191.39,
+            "end": 191.53,
+            "score": 0.9955
+          },
+          {
+            "text": "出",
+            "reading": "だ",
+            "start": 191.53,
+            "end": 191.77,
+            "score": 0.9403
+          },
+          {
+            "text": "した",
+            "reading": "した",
+            "start": 191.77,
+            "end": 192.35,
+            "score": 0.9026
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 189.31,
+          "rangeEnd": 193.36,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 47,
+        "lineId": "CranberryAndPancake:47:193.36",
+        "text": "こんな馬鹿な歌ですいません",
+        "translation": "做了這樣愚蠢的歌真是抱歉",
+        "sourceStart": 193.36,
+        "sourceEnd": 196.96,
+        "baselineStart": 193.36,
+        "baselineEnd": 196.96,
+        "repeated": true,
+        "units": [
+          {
+            "text": "こ",
+            "reading": "こ"
+          },
+          {
+            "text": "ん",
+            "reading": "ん"
+          },
+          {
+            "text": "な",
+            "reading": "な"
+          },
+          {
+            "text": "馬鹿",
+            "reading": "ばか"
+          },
+          {
+            "text": "な",
+            "reading": "な"
+          },
+          {
+            "text": "歌",
+            "reading": "うた"
+          },
+          {
+            "text": "で",
+            "reading": "で"
+          },
+          {
+            "text": "す",
+            "reading": "す"
+          },
+          {
+            "text": "い",
+            "reading": "い"
+          },
+          {
+            "text": "ま",
+            "reading": "ま"
+          },
+          {
+            "text": "せ",
+            "reading": "せ"
+          },
+          {
+            "text": "ん",
+            "reading": "ん"
+          }
+        ],
+        "start": 193.36,
+        "end": 196.96,
+        "words": [
+          {
+            "text": "こ",
+            "reading": "こ",
+            "start": 193.36,
+            "end": 194.28,
+            "score": 0.0014
+          },
+          {
+            "text": "んな",
+            "reading": "んな",
+            "start": 194.28,
+            "end": 194.52,
+            "score": 0.9931
+          },
+          {
+            "text": "馬鹿",
+            "reading": "ばか",
+            "start": 194.52,
+            "end": 195.08,
+            "score": 0.536
+          },
+          {
+            "text": "な",
+            "reading": "な",
+            "start": 195.08,
+            "end": 195.36,
+            "score": 0.9941
+          },
+          {
+            "text": "歌",
+            "reading": "うた",
+            "start": 195.36,
+            "end": 195.62,
+            "score": 0.8231
+          },
+          {
+            "text": "です",
+            "reading": "です",
+            "start": 195.62,
+            "end": 196.16,
+            "score": 0.0256
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": 196.16,
+            "end": 196.52,
+            "score": 0.9194
+          },
+          {
+            "text": "ません",
+            "reading": "ません",
+            "start": 196.52,
+            "end": 196.8,
+            "score": 0.9863
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:37:39.611Z",
+          "rangeStart": 193.36,
+          "rangeEnd": 196.96,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      },
+      {
+        "index": 48,
+        "lineId": "CranberryAndPancake:48:196.96",
+        "text": "嗚呼毎度ありがたし",
+        "translation": "啊呀感謝您總是賞臉",
+        "sourceStart": 196.96,
+        "sourceEnd": 200.45,
+        "baselineStart": 196.96,
+        "baselineEnd": 200.45,
+        "repeated": true,
+        "units": [
+          {
+            "text": "嗚呼",
+            "reading": "ああ"
+          },
+          {
+            "text": "毎度",
+            "reading": "まいど"
+          },
+          {
+            "text": "あ",
+            "reading": "あ"
+          },
+          {
+            "text": "り",
+            "reading": "り"
+          },
+          {
+            "text": "が",
+            "reading": "が"
+          },
+          {
+            "text": "た",
+            "reading": "た"
+          },
+          {
+            "text": "し",
+            "reading": "し"
+          }
+        ],
+        "start": 196.96,
+        "end": 200.45,
+        "words": [
+          {
+            "text": "嗚呼",
+            "reading": "ああ",
+            "start": 196.96,
+            "end": 197.7,
+            "score": 0.7195
+          },
+          {
+            "text": "毎度",
+            "reading": "まいど",
+            "start": 197.7,
+            "end": 198.46,
+            "score": 0.732
+          },
+          {
+            "text": "あり",
+            "reading": "あり",
+            "start": 198.46,
+            "end": 198.78,
+            "score": 0.515
+          },
+          {
+            "text": "が",
+            "reading": "が",
+            "start": 198.78,
+            "end": 198.96,
+            "score": 0.9975
+          },
+          {
+            "text": "た",
+            "reading": "た",
+            "start": 198.96,
+            "end": 199.06,
+            "score": 0.2263
+          },
+          {
+            "text": "し",
+            "reading": "し",
+            "start": 199.06,
+            "end": 199.36,
+            "score": 0.4418
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "note": ""
+        },
+        "candidateFlags": [
+          "dynamic-heads-retry",
+          "silence-adjustment-disabled"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper-dynamic",
+          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
+          "generatedAt": "2026-11-27T09:39:17.860Z",
+          "rangeStart": 196.96,
+          "rangeEnd": 200.45,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

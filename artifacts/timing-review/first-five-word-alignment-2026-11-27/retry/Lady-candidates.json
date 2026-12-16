@@ -1,0 +1,114 @@
+{
+  "songId": "Lady",
+  "sourceFingerprint": "f46984b147f7a9983b537690703119740762e333dd6d4d0a0129f951e3a6182d",
+  "originalRevision": "34981c75-2f54-4732-bf1f-ff2abbfec00d",
+  "status": "unreviewed",
+  "lines": [
+    {
+      "index": 2,
+      "text": "何も謎めいてない 今日は昨日の続き",
+      "start": 36.241,
+      "end": 41.524,
+      "words": [
+        {
+          "text": "何",
+          "reading": "なに",
+          "start": 36.241,
+          "end": 37.381,
+          "score": 0.5768
+        },
+        {
+          "text": "も",
+          "reading": "も",
+          "start": 37.381,
+          "end": 37.661,
+          "score": 0.9864
+        },
+        {
+          "text": "謎",
+          "reading": "なぞ",
+          "start": 37.661,
+          "end": 37.981,
+          "score": 0.7308
+        },
+        {
+          "text": "め",
+          "reading": "め",
+          "start": 37.981,
+          "end": 38.341,
+          "score": 0.926
+        },
+        {
+          "text": "いて",
+          "reading": "いて",
+          "start": 38.341,
+          "end": 38.541,
+          "score": 0.999
+        },
+        {
+          "text": "ない",
+          "reading": "ない",
+          "start": 38.541,
+          "end": 38.981,
+          "score": 0.871
+        },
+        {
+          "text": "今日は",
+          "reading": "きょうは",
+          "start": 38.981,
+          "end": 40.301,
+          "score": 0.6426
+        },
+        {
+          "text": "昨日",
+          "reading": "きのう",
+          "start": 40.301,
+          "end": 40.761,
+          "score": 0.9753
+        },
+        {
+          "text": "の",
+          "reading": "の",
+          "start": 40.761,
+          "end": 40.901,
+          "score": 0.9954
+        },
+        {
+          "text": "続",
+          "reading": "つづ",
+          "start": 40.901,
+          "end": 41.121,
+          "score": 0.2366
+        },
+        {
+          "text": "き",
+          "reading": "き",
+          "start": 41.121,
+          "end": 41.501,
+          "score": 0.6844
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-dynamic",
+        "runId": "batch-realign-2026-11-27T07-39-30-474Z",
+        "generatedAt": "2026-11-27T07:45:25.346Z",
+        "rangeStart": 36.241,
+        "rangeEnd": 41.524,
+        "sourceFingerprint": "f46984b147f7a9983b537690703119740762e333dd6d4d0a0129f951e3a6182d",
+        "audioSha256": "28306a3fa5c93eea23cda1ac86df8cd0a8c412dda325f9311985b61f076a8a9a",
+        "alignmentAudioSha256": "849a2976ebfb6782192aefda484be793866f9aeb1dd21ae8ed7dded418dfb88b",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    }
+  ]
+}

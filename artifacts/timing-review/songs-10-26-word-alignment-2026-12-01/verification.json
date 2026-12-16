@@ -1,0 +1,44 @@
+{
+  "verifiedAt": "2026-12-02T12:48:23.231Z",
+  "summary": {
+    "songs": 17,
+    "lines": 629,
+    "analyzedLines": 627,
+    "skippedMissingBounds": 2,
+    "alignedThisRun": 510,
+    "needsReAlignment": 119,
+    "currentWordReady": 516,
+    "words": 7143,
+    "alignedWords": 5681
+  },
+  "sourceChecks": "source-checks.json",
+  "allSavedDraftsReadBack": true,
+  "manualBoundsAndNotesUnchanged": true,
+  "preservedLineApprovals": 94,
+  "unselectedFirstNineUnchanged": true,
+  "exactManualRangesSentToModels": 627,
+  "missingEndsSkipped": 2,
+  "csvRows": {
+    "songs": 17,
+    "lines": 629,
+    "words": 7143,
+    "pending": 119
+  },
+  "browser": {
+    "songs": 17,
+    "mode": "Real saved candidates; isolated review storage; synthetic YouTube API and playback clock; no live listening",
+    "fluorescentHighlight": true,
+    "mobileNoOverflow": true,
+    "isolatedStorageUnchanged": true,
+    "missingEndPending": true,
+    "errors": 0
+  },
+  "visualInspection": [
+    "MelancholyKitchen-highlight.png",
+    "Loser-highlight.png",
+    "mobile-editor.png"
+  ],
+  "finalGuideCheck": "passed",
+  "finalDiffCheck": "passed",
+  "newListeningApprovalsAdded": 0
+}

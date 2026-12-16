@@ -1,0 +1,7 @@
+{
+  "checks": [
+    "Local review shows corrected line and translation, preserves line bounds, and leaves both ah times pending.",
+    "Production Shunrai route displays the corrected lyric, translation, and romaji, including after an offline reload."
+  ],
+  "liveAudioListeningVerified": false
+}

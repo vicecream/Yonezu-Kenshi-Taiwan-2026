@@ -1,5 +1,5 @@
 import { STATUS, clock, round, isTime, createDraft, invalidate, shiftLines, lineIssues,
-  validateDraft, migrateDraft, tableRows, csv, lrc, timingSignature, wordSegments, applyAlignedWords } from "/model.js";
+  validateDraft, migrateDraft, tableRows, csv, lrc, timingSignature, wordSegments, wordPlayback, connectWordBoundaries, applyAlignedWords } from "/model.js";
 
 const $ = selector => document.querySelector(selector);
 const escape = text => String(text ?? "").replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
@@ -115,7 +115,7 @@ function renderEditor() {
   const line = row();
   renderList();
   $("#line-title").textContent = `第 ${selected + 1} 句`;
-  $("#line-jp").textContent = line.text;
+  renderEditorLyric();
   $("#line-tr").textContent = line.translation || "中文待補";
   $("#source-time").textContent = `${clock(line.sourceStart)} ～ ${clock(line.sourceEnd)}`;
   $("#baseline-time").textContent = `${clock(line.baselineStart)} ～ ${clock(line.baselineEnd)}`;
@@ -125,7 +125,7 @@ function renderEditor() {
   $("#cancel-word-alignment").hidden = !alignmentTask;
   $("#level").value = line.review.level || "line"; $("#listened").checked = false;
   $("#previous").disabled = selected === 0; $("#next").disabled = selected === draft.lines.length - 1;
-  $("#words").innerHTML = line.words.map((word, index) => `<tr><td><span lang="ja">${escape(word.text)}</span><small lang="ja">${escape(word.reading)}</small></td><td><input type="number" min="0" step="0.01" data-word="${index}" data-bound="start" aria-label="第 ${index + 1} 字詞開始" value="${word.start ?? ""}"></td><td><input type="number" min="0" step="0.01" data-word="${index}" data-bound="end" aria-label="第 ${index + 1} 字詞結束" value="${word.end ?? ""}"></td><td><button data-play-word="${index}" aria-label="試聽第 ${index + 1} 字詞">試聽</button></td></tr>`).join("");
+  $("#words").innerHTML = line.words.map((word, index) => `<tr data-word-row="${index}"><td><span lang="ja">${escape(word.text)}</span><small lang="ja">${escape(word.reading)}</small></td><td><input type="number" min="0" step="0.01" data-word="${index}" data-bound="start" aria-label="第 ${index + 1} 字詞開始" value="${word.start ?? ""}"></td><td><input type="number" min="0" step="0.01" data-word="${index}" data-bound="end" aria-label="第 ${index + 1} 字詞結束" value="${word.end ?? ""}"></td><td><button data-play-word="${index}" aria-label="試聽第 ${index + 1} 字詞">試聽</button></td></tr>`).join("");
   $("#words").querySelectorAll("input").forEach(input => input.oninput = action(() => {
     const value = readTime(input); line.words[Number(input.dataset.word)][input.dataset.bound] = value; changed();
   }));
@@ -154,7 +154,7 @@ function changed({ preserveLineReview = false } = {}) {
     const neighbor = draft.lines[index];
     if (neighbor?.review.status === "passed" && lineIssues(neighbor, draft.lines[index - 1], draft.lines[index + 1], neighbor.review.level).length) invalidate(neighbor);
   }
-  renderList(); renderIssues(); renderPreview(selected); save();
+  renderEditorLyric(); renderList(); renderIssues(); renderPreview(selected); save();
 }
 function cancelAlignment() {
   if (!alignmentTask) return;
@@ -180,22 +180,64 @@ function adjustBound(bound, delta) {
   changed();
   feedback(`本句${label}時間：${value.toFixed(3)} 秒（${delta < 0 ? "−" : "＋"}0.1 秒）。`);
 }
+function renderTimedLyric(element, line) {
+  const segments = wordSegments(line);
+  const complete = Boolean(segments) && !lineIssues(line, null, null, "word").length;
+  element.innerHTML = complete ? segments.map(segment => segment.wordIndex === null ? escape(segment.text)
+    : `<span class="karaoke-word" data-word-index="${segment.wordIndex}">${escape(segment.text)}</span>`).join("") : escape(line.text);
+  return complete;
+}
+function renderEditorLyric() {
+  const complete = renderTimedLyric($("#line-jp"), row());
+  $("#line-karaoke-status").textContent = complete ? $("#bridge-word-gaps").checked
+    ? "依音訊字詞起點切換螢光；空檔以虛線保留上一字詞，表示銜接預覽。"
+    : "依原始字詞起訖標示螢光，空檔不反白。"
+    : "逐字時間尚未完整，暫時無法標示唱到的字詞。";
+  updateKaraokeProgress(currentTime());
+}
+function paintWordProgress(element, line, time) {
+  if (!line) return;
+  const states = wordPlayback(line, time, { bridgeGaps: $("#bridge-word-gaps").checked });
+  element.querySelectorAll(".karaoke-word").forEach(span => {
+    const state = states[Number(span.dataset.wordIndex)];
+    span.style.setProperty("--fill", `${100 * state.fill}%`);
+    span.classList.toggle("is-current", state.current);
+    span.classList.toggle("is-held", state.held);
+    span.classList.toggle("is-sung", state.sung);
+    if (state.current) span.setAttribute("aria-current", "true"); else span.removeAttribute("aria-current");
+  });
+  if (element.id === "line-jp") $("#words").querySelectorAll("[data-word-row]").forEach(tr => {
+    const state = element.querySelector(".karaoke-word") ? states[Number(tr.dataset.wordRow)] : null;
+    tr.classList.toggle("is-current", Boolean(state?.current));
+    tr.classList.toggle("is-held", Boolean(state?.held));
+    if (state?.current) tr.setAttribute("aria-current", "true"); else tr.removeAttribute("aria-current");
+  });
+}
+function updateKaraokeProgress(time) {
+  if (!draft) return;
+  paintWordProgress($("#preview-jp"), draft.lines[previewIndex], time);
+  // The editor stays on the selected line even when the player follows another line.
+  paintWordProgress($("#line-jp"), row(), time);
+}
 function renderPreview(index) {
   previewIndex = index;
   const line = draft.lines[index];
   if (!line) { $("#preview-jp").textContent = "(~間奏♪~)"; $("#preview-tr").textContent = ""; $("#preview-state").textContent = ""; return; }
-  const segments = wordSegments(line);
-  const complete = Boolean(segments) && !lineIssues(line, null, null, "word").length;
-  $("#preview-jp").innerHTML = complete ? segments.map(segment => segment.wordIndex === null ? escape(segment.text)
-    : `<span class="karaoke-word" data-word-index="${segment.wordIndex}">${escape(segment.text)}</span>`).join("") : escape(line.text);
+  const complete = renderTimedLyric($("#preview-jp"), line);
   $("#preview-tr").textContent = line.translation || "中文待補";
   const status = line.review.status === "passed" ? `${line.review.level === "word" ? "逐字／詞" : "逐句"}已聽校` : STATUS[line.review.status];
   $("#preview-state").textContent = `第 ${index + 1} 句 · ${status} · ${complete ? "字詞時間草稿預覽" : "逐句預覽，字詞時間待補"}`;
+  updateKaraokeProgress(currentTime());
 }
 function currentTime() { return mediaMode === "local" ? audio.currentTime : playerReady ? player.getCurrentTime() : null; }
 function isPlaying() { return mediaMode === "local" ? !audio.paused : playerReady && player.getPlayerState() === 1; }
 function pause() { if (mediaMode === "local") audio.pause(); else if (playerReady) player.pauseVideo(); }
-function seek(time) { if (mediaMode === "local" && audio.readyState) audio.currentTime = time; else if (playerReady) player.seekTo(time, true); else throw new Error("請先連線播放器或載入本機音訊。"); }
+function seek(time) {
+  if (mediaMode === "local" && audio.readyState) audio.currentTime = time;
+  else if (playerReady) player.seekTo(time, true);
+  else throw new Error("請先連線播放器或載入本機音訊。");
+  updateKaraokeProgress(time);
+}
 async function play() {
   if (mediaMode === "local" && audio.src) await audio.play();
   else if (playerReady) player.playVideo();
@@ -203,6 +245,7 @@ async function play() {
 }
 async function playRange(start, end, kind = "line") {
   if (!isTime(start)) throw new Error("這一句的開始時間待補。");
+  renderPreview(selected);
   seek(Math.max(0, start - .3));
   stopAt = isTime(end) && end > start ? { start, end, kind } : null;
   await play();
@@ -269,6 +312,13 @@ for (const bound of ["start", "end"]) $(`#line-${bound}`).onkeydown = action(eve
 });
 $("#note").oninput = () => { row().review.note = $("#note").value; save(); };
 $("#level").onchange = () => { $("#listened").checked = false; renderIssues(); };
+$("#bridge-word-gaps").onchange = () => { renderEditorLyric(); updateKaraokeProgress(currentTime()); };
+$("#connect-word-bounds").onclick = action(() => {
+  const count = connectWordBoundaries(row());
+  if (!count) { feedback("本句字詞已銜接，沒有變更時間。"); return; }
+  changed(); renderEditor();
+  feedback(`已銜接 ${count} 處字詞邊界，保留本句起訖與末字結束；包含句內停頓，請重新試聽確認。`);
+});
 for (const [selector, delta] of [["#shift-back", -.1], ["#shift-forward", .1]]) $(selector).onclick = action(() => {
   draft.lines[selected] = shiftLines([row()], delta)[0]; changed(); renderEditor();
 });
@@ -402,26 +452,23 @@ $("#import-json").onchange = action(async () => {
   } finally { $("#import-json").value = ""; }
 });
 window.addEventListener("beforeunload", event => { if (saveFailure || pendingSaves) { event.preventDefault(); event.returnValue = ""; } });
-setInterval(() => {
+requestAnimationFrame(function tick() {
+  requestAnimationFrame(tick);
   if (!draft) return;
   let time;
   try { time = currentTime(); } catch { return; }
   if (!isTime(time)) return;
   $("#clock").textContent = clock(time);
   if (stopAt && isPlaying() && time >= stopAt.end) {
-    if ($("#loop").checked) seek(Math.max(0, stopAt.start - .3)); else { pause(); stopAt = null; }
+    if ($("#loop").checked) { time = Math.max(0, stopAt.start - .3); seek(time); } else { pause(); stopAt = null; }
   }
   if ($("#follow").checked && isPlaying() && !stopAt) {
     let index = -1;
     draft.lines.forEach((line, i) => { if (isTime(line.start) && time >= line.start && (!isTime(line.end) || time < line.end)) index = i; });
     if (index !== previewIndex) renderPreview(index);
   }
-  const line = draft.lines[previewIndex];
-  if (line) $("#preview-jp").querySelectorAll(".karaoke-word").forEach(element => {
-    const word = line.words[Number(element.dataset.wordIndex)];
-    element.style.setProperty("--fill", `${100 * Math.max(0, Math.min(1, (time - word.start) / (word.end - word.start)))}%`);
-  });
-}, 80);
+  updateKaraokeProgress(time);
+});
 action(async () => {
   catalog = await request("/api/catalog");
   if (catalog.reviewMode !== "per-line") {

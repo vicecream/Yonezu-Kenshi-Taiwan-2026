@@ -1,0 +1,130 @@
+{
+  "songId": "MelancholyKitchen",
+  "sourceFingerprint": "3a839917325a90f2914edb9614ce07f96d723fcd50779fb6942d698ca828b0b8",
+  "originalRevision": "36155af0-bab4-43c9-a2d0-809b770aecbc",
+  "status": "unreviewed",
+  "lines": [
+    {
+      "index": 11,
+      "text": "話そう声を出して 明るい未来について",
+      "start": 51.87,
+      "end": 55.48,
+      "words": [
+        {
+          "text": "話",
+          "reading": "はな",
+          "start": 51.87,
+          "end": 52.47,
+          "score": 0.4382
+        },
+        {
+          "text": "そう",
+          "reading": "そう",
+          "start": 52.47,
+          "end": 52.77,
+          "score": 0.4999
+        },
+        {
+          "text": "声",
+          "reading": "こえ",
+          "start": 52.77,
+          "end": 53.29,
+          "score": 0.0027
+        },
+        {
+          "text": "を",
+          "reading": "を",
+          "start": 53.29,
+          "end": 53.39,
+          "score": 0.9647
+        },
+        {
+          "text": "出",
+          "reading": "だ",
+          "start": 53.39,
+          "end": 53.49,
+          "score": 0.3244
+        },
+        {
+          "text": "して",
+          "reading": "して",
+          "start": 53.49,
+          "end": 53.81,
+          "score": 0.9956
+        },
+        {
+          "text": "明",
+          "reading": "あか",
+          "start": 53.81,
+          "end": 54.31,
+          "score": 0.4836
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 54.31,
+          "end": 54.57,
+          "score": 0.9039
+        },
+        {
+          "text": "い",
+          "reading": "い",
+          "start": 54.57,
+          "end": 54.79,
+          "score": 0.9489
+        },
+        {
+          "text": "未来",
+          "reading": "みらい",
+          "start": 54.79,
+          "end": 54.99,
+          "score": 0.4415
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 54.99,
+          "end": 55.19,
+          "score": 0.9912
+        },
+        {
+          "text": "つ",
+          "reading": "つ",
+          "start": 55.19,
+          "end": 55.35,
+          "score": 0.9711
+        },
+        {
+          "text": "いて",
+          "reading": "いて",
+          "start": 55.35,
+          "end": 55.45,
+          "score": 0.8434
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "pronunciation-text-retry",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-reading",
+        "runId": "batch-realign-2026-12-02T12-53-36-722Z",
+        "generatedAt": "2026-12-02T12:54:15.377Z",
+        "rangeStart": 51.87,
+        "rangeEnd": 55.48,
+        "sourceFingerprint": "3a839917325a90f2914edb9614ce07f96d723fcd50779fb6942d698ca828b0b8",
+        "audioSha256": "b081972c96e8af67c5dc640fd25032eeb479b6753e92fa6cf76fc6dd98aed672",
+        "alignmentAudioSha256": "d7c00c267f30ddff146825d42abccb916d1351db14d19164402b80433c604547",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    }
+  ]
+}

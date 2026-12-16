@@ -2,8 +2,8 @@
   "format": "yonezu-audio-timing-candidate-v1",
   "songId": "Shunrai",
   "youtubeId": "zkNzxsaCunU",
-  "sourceFingerprint": "bac1a73113a07f76744bdb1615984c6de5df58845fcb92ff5b8ad624e39b8ea3",
-  "sourceSha256": "7e6f6e036ea17a10b21c11a97b903071c3430b2e2f038772782a85b7124e639f",
+  "sourceFingerprint": "2b43c3d2b10e3160ac0582f41b5e81f118cc96c946d1d09676e81fcd7b2e74c9",
+  "sourceSha256": "a89c5570b39b80923edb83cd53ec4b4183e55315c8174bb061a73237c798fe2b",
   "audioSha256": "f44dacd274ae9c92e0eb91b361b8cc0b802bab51c7ef302eb2b3b3f81117f4c9",
   "alignmentAudioSha256": "c543a016b0e715ac4ed4c9a4f9b974f3dc65708336e6fb6eac9912dccfe4153e",
   "duration": 297.3083125,
@@ -5643,131 +5643,15 @@
     },
     {
       "index": 35,
-      "text": "いつか消える日まで そのままでいて",
-      "start": 231.143,
-      "end": 236.843,
-      "words": [
-        {
-          "text": "い",
-          "reading": "い",
-          "start": 231.143,
-          "end": 231.162,
-          "score": 0
-        },
-        {
-          "text": "つ",
-          "reading": "つ",
-          "start": 232.083,
-          "end": 232.102,
-          "score": 0.0004
-        },
-        {
-          "text": "か",
-          "reading": "か",
-          "start": 232.222,
-          "end": 232.243,
-          "score": 0.0402
-        },
-        {
-          "text": "消",
-          "reading": "き",
-          "start": 232.722,
-          "end": 232.743,
-          "score": 0
-        },
-        {
-          "text": "え",
-          "reading": "え",
-          "start": 232.923,
-          "end": 232.942,
-          "score": 0.0032
-        },
-        {
-          "text": "る",
-          "reading": "る",
-          "start": 233.062,
-          "end": 233.083,
-          "score": 0.0004
-        },
-        {
-          "text": "日",
-          "reading": "ひ",
-          "start": 233.343,
-          "end": 233.363,
-          "score": 0.0003
-        },
-        {
-          "text": "ま",
-          "reading": "ま",
-          "start": 233.423,
-          "end": 233.442,
-          "score": 0
-        },
-        {
-          "text": "で",
-          "reading": "で",
-          "start": 233.463,
-          "end": 233.482,
-          "score": 0.2811
-        },
-        {
-          "text": "そ",
-          "reading": "そ",
-          "start": 233.803,
-          "end": 233.822,
-          "score": 0.0009
-        },
-        {
-          "text": "の",
-          "reading": "の",
-          "start": 233.942,
-          "end": 233.963,
-          "score": 0.0997
-        },
-        {
-          "text": "ま",
-          "reading": "ま",
-          "start": 233.982,
-          "end": 234.002,
-          "score": 0.0001
-        },
-        {
-          "text": "ま",
-          "reading": "ま",
-          "start": 234.062,
-          "end": 234.083,
-          "score": 0.2802
-        },
-        {
-          "text": "で",
-          "reading": "で",
-          "start": 234.183,
-          "end": 234.202,
-          "score": 0.0003
-        },
-        {
-          "text": "い",
-          "reading": "い",
-          "start": 234.282,
-          "end": 234.303,
-          "score": 0.0013
-        },
-        {
-          "text": "て",
-          "reading": "て",
-          "start": 236.822,
-          "end": 236.843,
-          "score": 0.0016
-        }
-      ],
+      "text": "いつか消える日まで ah ah",
+      "start": null,
+      "end": null,
+      "words": [],
       "flags": [
-        "large-start-change-listen",
-        "low-average-model-score",
-        "low-model-score",
-        "repeated-occurrence-listen"
+        "lyrics-corrected-realign-required"
       ],
       "usable": false,
-      "meanScore": 0.0444,
+      "meanScore": null,
       "status": "unreviewed"
     },
     {
@@ -6454,5 +6338,15 @@
       "status": "unreviewed"
     }
   ],
-  "screening": "window-edge-80ms; start-delta-750ms; end-delta-1000ms; v1"
+  "screening": "window-edge-80ms; start-delta-750ms; end-delta-1000ms; v1",
+  "localCorrections": [
+    {
+      "line": 36,
+      "basis": "User-reported lyric correction; invalidate this line only. No new audio alignment or listening approval.",
+      "previousSourceFingerprint": "bac1a73113a07f76744bdb1615984c6de5df58845fcb92ff5b8ad624e39b8ea3",
+      "previousSourceSha256": "7e6f6e036ea17a10b21c11a97b903071c3430b2e2f038772782a85b7124e639f",
+      "originalText": "いつか消える日まで そのままでいて",
+      "correctedText": "いつか消える日まで ah ah"
+    }
+  ]
 }

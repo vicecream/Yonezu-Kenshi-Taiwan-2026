@@ -1,0 +1,189 @@
+{
+  "songId": "Plazma",
+  "sourceFingerprint": "3689f989997e5cf56a6eb256807db0f1459bfccd1efa56378a446bd3e3046750",
+  "originalRevision": "a4d66149-8005-454d-a242-a6b355689958",
+  "status": "unreviewed",
+  "lines": [
+    {
+      "index": 12,
+      "text": "光っていく",
+      "start": 82.892,
+      "end": 83.78,
+      "words": [
+        {
+          "text": "光",
+          "reading": "ひか",
+          "start": 82.892,
+          "end": 83.272,
+          "score": 0.4255
+        },
+        {
+          "text": "って",
+          "reading": "って",
+          "start": 83.272,
+          "end": 83.532,
+          "score": 0.8827
+        },
+        {
+          "text": "いく",
+          "reading": "いく",
+          "start": 83.532,
+          "end": 83.752,
+          "score": 0.0002
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "pronunciation-text-retry",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-reading",
+        "runId": "batch-realign-2026-12-02T12-53-36-722Z",
+        "generatedAt": "2026-12-02T13:07:20.170Z",
+        "rangeStart": 82.892,
+        "rangeEnd": 83.78,
+        "sourceFingerprint": "3689f989997e5cf56a6eb256807db0f1459bfccd1efa56378a446bd3e3046750",
+        "audioSha256": "0cd64495aeca5ae908503336f8ebb08c8a2e1736cd332f14b9a0fa806103f731",
+        "alignmentAudioSha256": "cdcf3e3fbed8494487fcf105e7b2a615a3aadc87c4e78791bb9230e098e8a51c",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 26,
+      "text": "今君の声が遠く聞こえている 光っていく",
+      "start": 167.42,
+      "end": 172.621,
+      "words": [
+        {
+          "text": "今",
+          "reading": "いま",
+          "start": 167.42,
+          "end": 168.1,
+          "score": 0.4923
+        },
+        {
+          "text": "君",
+          "reading": "きみ",
+          "start": 168.1,
+          "end": 168.64,
+          "score": 0.5056
+        },
+        {
+          "text": "の",
+          "reading": "の",
+          "start": 168.64,
+          "end": 168.82,
+          "score": 0.9935
+        },
+        {
+          "text": "声",
+          "reading": "こえ",
+          "start": 168.82,
+          "end": 169.16,
+          "score": 0.5025
+        },
+        {
+          "text": "が",
+          "reading": "が",
+          "start": 169.16,
+          "end": 169.5,
+          "score": 0.9907
+        },
+        {
+          "text": "遠",
+          "reading": "とお",
+          "start": 169.5,
+          "end": 169.96,
+          "score": 0.6536
+        },
+        {
+          "text": "く",
+          "reading": "く",
+          "start": 169.96,
+          "end": 170.2,
+          "score": 0.9961
+        },
+        {
+          "text": "聞",
+          "reading": "き",
+          "start": 170.2,
+          "end": 170.36,
+          "score": 0.6262
+        },
+        {
+          "text": "こ",
+          "reading": "こ",
+          "start": 170.36,
+          "end": 170.58,
+          "score": 0.3055
+        },
+        {
+          "text": "えて",
+          "reading": "えて",
+          "start": 170.58,
+          "end": 170.88,
+          "score": 0.9898
+        },
+        {
+          "text": "いる",
+          "reading": "いる",
+          "start": 170.88,
+          "end": 171.54,
+          "score": 0.0445
+        },
+        {
+          "text": "光",
+          "reading": "ひか",
+          "start": 171.54,
+          "end": 172.12,
+          "score": 0.7109
+        },
+        {
+          "text": "って",
+          "reading": "って",
+          "start": 172.12,
+          "end": 172.28,
+          "score": 0.6552
+        },
+        {
+          "text": "いく",
+          "reading": "いく",
+          "start": 172.28,
+          "end": 172.46,
+          "score": 0.0071
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "pronunciation-text-retry",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-reading",
+        "runId": "batch-realign-2026-12-02T12-53-36-722Z",
+        "generatedAt": "2026-12-02T13:07:20.171Z",
+        "rangeStart": 167.42,
+        "rangeEnd": 172.621,
+        "sourceFingerprint": "3689f989997e5cf56a6eb256807db0f1459bfccd1efa56378a446bd3e3046750",
+        "audioSha256": "0cd64495aeca5ae908503336f8ebb08c8a2e1736cd332f14b9a0fa806103f731",
+        "alignmentAudioSha256": "cdcf3e3fbed8494487fcf105e7b2a615a3aadc87c4e78791bb9230e098e8a51c",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    }
+  ]
+}

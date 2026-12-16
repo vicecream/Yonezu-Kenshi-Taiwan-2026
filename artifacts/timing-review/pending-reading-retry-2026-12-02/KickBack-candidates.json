@@ -1,0 +1,147 @@
+{
+  "songId": "KickBack",
+  "sourceFingerprint": "b5ecf09a03ac27142814d3080e61aae94d52aaa56753ce182507a7410c7ac591",
+  "originalRevision": "3bb25890-93b9-43d7-8cf9-011a463d5039",
+  "status": "unreviewed",
+  "lines": [
+    {
+      "index": 21,
+      "text": "4443で外れる炭酸水",
+      "start": 84.906,
+      "end": 87.656,
+      "words": [
+        {
+          "text": "4443",
+          "reading": "よんよんよんさん",
+          "start": 84.906,
+          "end": 86.246,
+          "score": 0.4922
+        },
+        {
+          "text": "で外",
+          "reading": "ではず",
+          "start": 86.246,
+          "end": 86.826,
+          "score": 0.1971
+        },
+        {
+          "text": "れる",
+          "reading": "れる",
+          "start": 86.826,
+          "end": 87.086,
+          "score": 0.5655
+        },
+        {
+          "text": "炭酸",
+          "reading": "たんさん",
+          "start": 87.086,
+          "end": 87.446,
+          "score": 0.5702
+        },
+        {
+          "text": "水",
+          "reading": "すい",
+          "start": 87.446,
+          "end": 87.646,
+          "score": 0.0091
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "pronunciation-text-retry",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-reading",
+        "runId": "batch-realign-2026-12-02T12-53-36-722Z",
+        "generatedAt": "2026-12-02T13:04:47.333Z",
+        "rangeStart": 84.906,
+        "rangeEnd": 87.656,
+        "sourceFingerprint": "b5ecf09a03ac27142814d3080e61aae94d52aaa56753ce182507a7410c7ac591",
+        "audioSha256": "e6e3d8a123f25addb31c69548247a951d03094f8d9dedae1a027710f49cea705",
+        "alignmentAudioSha256": "4713959a18d90c842d963863927ac611bd8d6d95fa1126500165f93f1d5075ac",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    },
+    {
+      "index": 41,
+      "text": "なんかすごい良い感じ",
+      "start": 179.208,
+      "end": 181.398,
+      "words": [
+        {
+          "text": "なんか",
+          "reading": "なんか",
+          "start": 179.208,
+          "end": 179.848,
+          "score": 0.9495
+        },
+        {
+          "text": "すご",
+          "reading": "すご",
+          "start": 179.848,
+          "end": 179.928,
+          "score": 0.0481
+        },
+        {
+          "text": "い良",
+          "reading": "いい",
+          "start": 179.928,
+          "end": 180.668,
+          "score": 0.9191
+        },
+        {
+          "text": "い",
+          "reading": "い",
+          "start": 180.668,
+          "end": 180.888,
+          "score": 0.9955
+        },
+        {
+          "text": "感",
+          "reading": "かん",
+          "start": 180.888,
+          "end": 181.128,
+          "score": 0.4986
+        },
+        {
+          "text": "じ",
+          "reading": "じ",
+          "start": 181.128,
+          "end": 181.208,
+          "score": 0.3359
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "pronunciation-text-retry",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-reading",
+        "runId": "batch-realign-2026-12-02T12-53-36-722Z",
+        "generatedAt": "2026-12-02T13:04:47.334Z",
+        "rangeStart": 179.208,
+        "rangeEnd": 181.398,
+        "sourceFingerprint": "b5ecf09a03ac27142814d3080e61aae94d52aaa56753ce182507a7410c7ac591",
+        "audioSha256": "e6e3d8a123f25addb31c69548247a951d03094f8d9dedae1a027710f49cea705",
+        "alignmentAudioSha256": "4713959a18d90c842d963863927ac611bd8d6d95fa1126500165f93f1d5075ac",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    }
+  ]
+}

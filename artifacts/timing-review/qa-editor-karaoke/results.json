@@ -1,0 +1,31 @@
+{
+  "mediaMode": "Synthetic YouTube API/clock and browser-decoded silent WAV; isolated storage; no live YouTube or listening attestation",
+  "checks": [
+    "Editor preserves original text and renders complete word groups",
+    "Currently sung word receives fluorescent progress and a non-color cue",
+    "Continuous mode holds the previous word and its table row across a gap",
+    "Raw preview shows measured gaps without changing stored times",
+    "At the next onset the hold clears and the next word takes over",
+    "Pause retains the exact highlighted position",
+    "Rewinding resets later word fills",
+    "Line audition preroll starts without premature highlighting",
+    "Loop rewinds both editor and player progress",
+    "Editor uses its selected line when player preview follows another line",
+    "Editing a word timing updates highlight without replacing input focus",
+    "Out-of-bounds word timings show plain text and a pending hint",
+    "Missing word timing never falls back to evenly divided highlighting",
+    "Reduced motion keeps a steady indicator without animation",
+    "Highlighted lyric wraps without mobile document overflow",
+    "Switching to untimed lyrics clears the old highlight",
+    "Local audio seeking paints the same editor word",
+    "Local audio gaps keep the connected preview and matching table row",
+    "Browser-decoded local audio advances the highlight during audition",
+    "Playback display creates no listening approvals",
+    "Isolated fixture has a word approval before connection",
+    "Connection persists exact next-onset ends and revokes the old approval",
+    "Word CSV exports the connected timing",
+    "Reload keeps connected draft boundaries",
+    "No browser script errors"
+  ],
+  "errors": []
+}

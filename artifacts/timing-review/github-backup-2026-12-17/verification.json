@@ -1,0 +1,43 @@
+{
+  "verifiedAt": "2026-12-16T16:03:42.282Z",
+  "targetRepository": "vicecream/Yonezu-Kenshi-Taiwan-2026",
+  "targetBranch": "main",
+  "scope": "Current local karaoke/review backups, related alignment and review tools, Shunrai source correction, and historical analysis reports",
+  "snapshot": "../../../lyrics/timing-review/current/manifest.json",
+  "checks": {
+    "guide": "passed",
+    "lyrics": "passed",
+    "karaoke": "passed",
+    "imports": "passed",
+    "timing": "passed",
+    "backupIntegrity": "passed",
+    "manualRangeAlignment": "passed",
+    "wordContinuity": "passed",
+    "phoneticMapping": "passed",
+    "build": "passed",
+    "diffCheck": "passed"
+  },
+  "browser": {
+    "backupSongs": 26,
+    "architectureChecks": 58,
+    "playerChecks": 88,
+    "editorChecks": 25,
+    "mode": "Real saved candidates; isolated review storage; synthetic YouTube API and playback clock; no live listening",
+    "liveYouTubeListeningVerified": false
+  },
+  "deployment": "GitHub source/data synchronization; Cloudflare Pages deployment is separate",
+  "snapshotExportedAt": "2026-12-16T16:07:21.717Z",
+  "snapshotSummary": {
+    "songs": 26,
+    "lines": 1021,
+    "words": 11652,
+    "wordTimingCompleteLines": 863,
+    "wordTimingPendingLines": 158,
+    "passedLine": 160,
+    "passedWord": 0
+  },
+  "browserSnapshotExportedAt": "2026-12-16T16:04:22.685Z",
+  "snapshotManifestSha256": "e84295e4dce4d620c3c64c89d45a901b956712fe6e61be600fafa2f19312bb0a",
+  "latestSnapshotIntegrity": "All current records and plain drafts validated against current sources; byte-exact storage and Git index comparison",
+  "finalSnapshotCheckedAt": "2026-12-16T16:07:21.907Z"
+}

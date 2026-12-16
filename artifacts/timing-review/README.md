@@ -1,5 +1,7 @@
 # 歌詞時間軸初步校對資料
 
+目前人工修改與卡拉 OK 字詞的完整快照，請使用[目前校對備份](../../lyrics/timing-review/README.md)。本目錄保留初始候選、歷史批次分析與驗證紀錄。
+
 - [逐句 CSV](line-timing.csv)：26 首、1,021 句，含原始時間、網站時間、初始修正欄位、日文、中文、狀態與缺漏提示。
 - [逐字 CSV](word-timing.csv)：校對頁新草稿會填入的字詞秒數；缺值留空。
 - [全部字詞候選 CSV](candidate-word-timing.csv)：包含未自動採用的低信心候選、分數與異常提示，供逐詞比較。
@@ -7,6 +9,8 @@
 - [來源句尾檢查](source-audit.json)：補回 25 首、1,003 句原始 JSON 的結束秒數；原文與開始秒數不變。
 - [音訊對齊紀錄](audio-alignment.json) · [候選結構驗證](candidate-validation.json)：逐首處理狀態、筆數及待聽校範圍。
 - [操作說明](../../docs/timing-review.md)：啟動校對網頁、修改起訖、匯出與接續。
+- [第 10–26 首逐字／詞追加分析](songs-10-26-word-alignment-2026-12-01/README.md)：17 首、629 句的批次結果、逐字 CSV、待補清單及校對頁驗證；人工句子起訖與既有整句通過紀錄保留，字詞候選仍待實聽。
+- [待補字詞讀音重試與最新合併結果](pending-reading-retry-2026-12-02/README.md)：接續上一輪待補清單，用既有假名讀音重新分析原音；包含更新後 17 首的完整草稿、逐字 CSV 與待補清單。
 - [短空檔接續結果](gap-extension/report.json) · [目前保留的接續](gap-extension/active-extensions.csv) · [撤回舊延長](gap-extension/restored.csv) · [調整後全曲逐句 CSV](gap-extension/line-timing.csv)：以人工草稿優先整理 26 首，僅接續 2 秒內（含 2 秒）的空檔；原始來源與上方初始候選檔不變。5 秒舊紀錄留在 `gap-extension/history-5s/`。重跑方式與完整備份位置見[接續說明](../../docs/timing-review.md#接續短句間空檔)。
 - [接續預覽驗證](gap-extension/qa/results.json)：使用 26 首已保存草稿的隔離副本，確認 2 秒內空檔延續、下一句交接、超過門檻的空檔保留、尾字漸進及桌機／手機版面；播放器時鐘為合成測試，不代表真實 YouTube 或人工聽校通過。
 - [影片音訊來源檢查](video-audit/report.json) · [逐句影片／模型時間比較](video-audit/line-timing-audit.csv)：逐首核對 26 份指定影片原音、雜湊、完整片頭及時間長度；模型秒數另列比較，未執行新的實聽，不產生通過紀錄。

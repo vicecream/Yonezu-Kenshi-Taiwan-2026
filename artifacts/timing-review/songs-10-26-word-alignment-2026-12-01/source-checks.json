@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-11-30T17:23:59.019Z",
+  "commands": {
+    "npm run check:lyrics": "passed",
+    "npm run check:karaoke": "passed; synthetic mapping check, not live singing",
+    "npm run check:imports": "passed; isolated import fixtures",
+    "npm run check:timing": "passed; isolated storage and timing checks",
+    "npm run check:guide": "passed",
+    "npm run build": "passed",
+    "git diff --check": "passed"
+  },
+  "rangeSelection": {
+    "completeRanges": true,
+    "missingEndSkippedWithoutMutation": true,
+    "reversedBoundsRejected": true,
+    "outOfOrderRejected": true,
+    "outsideAudioSkipped": true,
+    "overlapAllowed": true,
+    "incompleteOldWordsCanBeRealigned": true,
+    "invalidAudioDurationRejected": true
+  },
+  "listeningPerformed": false
+}

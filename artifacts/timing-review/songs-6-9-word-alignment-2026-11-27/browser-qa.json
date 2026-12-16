@@ -1,0 +1,35 @@
+{
+  "mode": "Current saved word data in isolated storage with synthetic playback clock; no live YouTube or listening verification",
+  "checks": [
+    {
+      "songId": "Yumeutsutsu",
+      "line": 1,
+      "wordGroups": 12,
+      "originalTextPreserved": true,
+      "fluorescentCurrentWord": true
+    },
+    {
+      "songId": "CranberryAndPancake",
+      "line": 2,
+      "wordGroups": 10,
+      "originalTextPreserved": true,
+      "fluorescentCurrentWord": true
+    },
+    {
+      "songId": "Shinigami",
+      "line": 1,
+      "wordGroups": 13,
+      "originalTextPreserved": true,
+      "fluorescentCurrentWord": true
+    },
+    {
+      "songId": "SayonaraMataItsuka",
+      "line": 1,
+      "wordGroups": 11,
+      "originalTextPreserved": true,
+      "fluorescentCurrentWord": true
+    }
+  ],
+  "errors": [],
+  "noDraftMutations": true
+}

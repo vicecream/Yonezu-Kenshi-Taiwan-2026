@@ -1,0 +1,283 @@
+{
+  "format": "yonezu-reviewed-bounds-word-alignment-v1",
+  "runId": "batch-realign-2026-11-27T07-39-30-474Z",
+  "startedAt": "2026-11-27T07:39:30.475Z",
+  "method": "Known-text audio alignment inside the saved manual start/end of each line; no interpolation or line-bound changes",
+  "listeningPerformed": false,
+  "write": true,
+  "base": "http://localhost:5176/",
+  "work": "D:\\Codex\\.yonezu-karaoke-tools\\batch-realign-2026-11-27T07-39-30-474Z",
+  "output": "D:\\Codex\\Yonezu-Kenshi-Taiwan-2026\\artifacts\\timing-review\\first-five-word-alignment-2026-11-27\\retry",
+  "backup": "D:\\Codex\\.yonezu-timing-review\\before-word-alignment\\batch-realign-2026-11-27T07-39-30-474Z",
+  "state": "complete-with-pending-lines",
+  "songs": [
+    {
+      "id": "YellowGhost",
+      "title": "YELLOW GHOST",
+      "lines": 34,
+      "originalRevision": "7fd83aea-ff70-46c5-afc3-720f878713b9",
+      "beforeWordReady": 25,
+      "sourceAudioSha256": "f1e24c723beccb78e932ae6cb0bfa7cde0ce4a1ea2454104855ae265b5abf99a",
+      "alignmentAudioSha256": "284184e79c38e2b8abeadd118a25417ad185b3484ecc1ff23c4cc4d8afecb710",
+      "state": "no-valid-candidates",
+      "retryOf": "batch-realign-2026-11-27T07-15-51-877Z",
+      "unresolved": [
+        {
+          "line": 31,
+          "reason": "Low average model score: 0.0021"
+        },
+        {
+          "line": 32,
+          "reason": "Low average model score: 0.0043"
+        },
+        {
+          "line": 33,
+          "reason": "Low average model score: 0.0037"
+        },
+        {
+          "line": 34,
+          "reason": "Low average model score: 0.0031"
+        },
+        {
+          "line": 12,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 21,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 27,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 28,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 29,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 30,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 0,
+      "afterWordReady": 25,
+      "words": 384,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true
+    },
+    {
+      "id": "Shunrai",
+      "title": "春雷",
+      "lines": 40,
+      "originalRevision": "88257d01-9a16-4aaa-8db7-bcc377201c3f",
+      "beforeWordReady": 33,
+      "sourceAudioSha256": "f44dacd274ae9c92e0eb91b361b8cc0b802bab51c7ef302eb2b3b3f81117f4c9",
+      "alignmentAudioSha256": "c543a016b0e715ac4ed4c9a4f9b974f3dc65708336e6fb6eac9912dccfe4153e",
+      "state": "saved",
+      "retryOf": "batch-realign-2026-11-27T07-15-51-877Z",
+      "unresolved": [
+        {
+          "line": 7,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 36,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 5,
+      "afterWordReady": 38,
+      "words": 746,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "29360b2c-76b5-44d6-ac42-86b77f6528b9"
+    },
+    {
+      "id": "Kanden",
+      "title": "感電",
+      "lines": 55,
+      "originalRevision": "850904b7-adcf-401d-b50c-4103dd36edfe",
+      "beforeWordReady": 49,
+      "sourceAudioSha256": "3dc678e8c360fc5a985bdbce4b8602f3fb1a795e967ea46876e59b657692d25c",
+      "alignmentAudioSha256": "e60d14990fbacd4964dfd6bdb6df2245076a001561062762f3c0642fdb9cb590",
+      "state": "saved",
+      "retryOf": "batch-realign-2026-11-27T07-15-51-877Z",
+      "unresolved": [
+        {
+          "line": 29,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 37,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 41,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 45,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 52,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 1,
+      "afterWordReady": 50,
+      "words": 577,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "21e36ad2-f032-4dc3-9372-6a2c05484a6d"
+    },
+    {
+      "id": "Flamingo",
+      "title": "Flamingo",
+      "lines": 45,
+      "originalRevision": "d392767e-7114-406a-ac58-a058d23882a7",
+      "beforeWordReady": 35,
+      "sourceAudioSha256": "1b8304fc66d74236449ef9c3c8ba8ab0512750103ed238de854f4a3d9a921cd3",
+      "alignmentAudioSha256": "14e2206754386d36aaac73454ddb417c8a571fe63d749d7f21047b90ea8049a7",
+      "state": "no-valid-candidates",
+      "retryOf": "batch-realign-2026-11-27T07-15-51-877Z",
+      "unresolved": [
+        {
+          "line": 9,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 10,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 23,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 24,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 26,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 27,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 28,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 38,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 39,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 41,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 0,
+      "afterWordReady": 35,
+      "words": 436,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true
+    },
+    {
+      "id": "Lady",
+      "title": "LADY",
+      "lines": 35,
+      "originalRevision": "34981c75-2f54-4732-bf1f-ff2abbfec00d",
+      "beforeWordReady": 19,
+      "sourceAudioSha256": "28306a3fa5c93eea23cda1ac86df8cd0a8c412dda325f9311985b61f076a8a9a",
+      "alignmentAudioSha256": "849a2976ebfb6782192aefda484be793866f9aeb1dd21ae8ed7dded418dfb88b",
+      "state": "saved",
+      "retryOf": "batch-realign-2026-11-27T07-15-51-877Z",
+      "unresolved": [
+        {
+          "line": 5,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 7,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 8,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 9,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 10,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 13,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 14,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 15,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 20,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 22,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 25,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 26,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 31,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 32,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        },
+        {
+          "line": 35,
+          "reason": "模型未產生完整且位於本句區段內的字詞時間。"
+        }
+      ],
+      "alignedLines": 1,
+      "afterWordReady": 20,
+      "words": 426,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "45e3accd-fa52-48e2-a307-9ca45aae6678"
+    }
+  ],
+  "finishedAt": "2026-11-27T07:45:25.409Z",
+  "summary": {
+    "songs": 5,
+    "lines": 209,
+    "alignedLines": 7,
+    "unresolvedLines": 42
+  }
+}

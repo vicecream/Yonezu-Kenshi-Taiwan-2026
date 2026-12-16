@@ -20,6 +20,8 @@ jobs:
       - run: npm run check:lyrics
       - run: npm run check:karaoke
       - run: npm run check:imports
+      - run: npm run check:timing
+      - run: npm run check:timing-backup
       - run: npm run build
       - run: npm run check:deployment
       - run: git diff --check

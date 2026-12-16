@@ -1,5 +1,7 @@
 # 米津歌曲原文與 LRC
 
+[目前卡拉 OK 與人工校對完整備份](timing-review/README.md)包含 26 首目前保存的句子起訖、字詞時間、備註與通過紀錄，可從 GitHub 取得後匯入本機校對頁接續；自動候選仍維持待聽校。
+
 需要逐句核對影片起訖或整理卡拉 OK 字詞時間時，可用[本機時間軸校對網頁](../docs/timing-review.md)，選句後即可聽校。[初步對照 CSV／JSON](../artifacts/timing-review/README.md) 由現有 26 首、1,021 句與音訊候選產生，已補回 1,003 句原始 JSON 句尾；人工修正另外保存，模型秒數仍待逐句實聽。
 
 [專案說明](../README.md) · [28 首來源與 ID](../docs/lyric-sources.md) · [匯入步驟](../docs/karaoke-import.md)
@@ -19,5 +21,7 @@ import-manifest.json 的 songs 已登記 26 首本機供稿；candidateEntries �
 | 〈1991〉 | `NineteenNinetyOne.lrc`，取自同名 JSON 的 `syncedLyrics` | `lyricsfile` 最後一句缺少 `end_ms`，原解析會漏讀；改用已提供的 18 行 LRC，末句不補結束時間 |
 | 〈IRIS OUT〉 | `IrisOut.json` 的 `lyricsfile` | 採用 44 行日文；另一個 `syncedLyrics` 欄位混有韓文與損壞字元 |
 | 〈アイネクライネ〉 | `EineKleine.json` 的 `lyricsfile` | 沿用供稿的 52 行日文；另一個 `syncedLyrics` 欄位採不同分行與字詞，不混合拼接 |
+
+〈春雷〉第 36 句（來源 3:52.240）於 2026-11-27 依使用者回報改為「いつか消える日まで ah ah」；前三次重複保留原句。`Shunrai.json.localCorrections` 記錄原文、更正與原始來源雜湊，來源秒數不變；中文只取供稿的「到哪天消失之前」，讀音同步更新。此句舊音訊候選已停用，ah ah 的逐字時間待聽校，不視為新增的實聽通過紀錄。
 
 原文、中文、讀音與影片同步可分開完成；資料產生至 src/song-lyrics.js，不直接編輯 dist。繁中供稿格式見 [translations](translations/README.md)。歷史內容見 [封存目錄](../archive/fujii-kaze-2026/README.md)。

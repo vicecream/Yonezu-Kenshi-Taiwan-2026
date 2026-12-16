@@ -1,0 +1,978 @@
+{
+  "format": "yonezu-reviewed-bounds-word-alignment-v1",
+  "runId": "batch-realign-2026-11-27T07-15-51-877Z",
+  "startedAt": "2026-11-27T07:15:51.878Z",
+  "method": "Known-text audio alignment inside the saved manual start/end of each line; no interpolation or line-bound changes",
+  "listeningPerformed": false,
+  "write": true,
+  "base": "http://localhost:5176/",
+  "work": "D:\\Codex\\.yonezu-karaoke-tools\\batch-realign-2026-11-27T07-15-51-877Z",
+  "output": "D:\\Codex\\Yonezu-Kenshi-Taiwan-2026\\artifacts\\timing-review\\first-five-word-alignment-2026-11-27",
+  "backup": "D:\\Codex\\.yonezu-timing-review\\before-word-alignment\\batch-realign-2026-11-27T07-15-51-877Z",
+  "state": "complete-with-pending-lines",
+  "songs": [
+    {
+      "id": "YellowGhost",
+      "title": "YELLOW GHOST",
+      "lines": 34,
+      "originalRevision": "51a9da0a-37eb-45eb-ad65-e407ca645bd8",
+      "beforeWordReady": 6,
+      "sourceAudioSha256": "f1e24c723beccb78e932ae6cb0bfa7cde0ce4a1ea2454104855ae265b5abf99a",
+      "alignmentAudioSha256": "284184e79c38e2b8abeadd118a25417ad185b3484ecc1ff23c4cc4d8afecb710",
+      "state": "saved",
+      "ctcFailures": [
+        {
+          "line": 1,
+          "reason": "Low average model score: 0.1380"
+        },
+        {
+          "line": 5,
+          "reason": "Low average model score: 0.0896"
+        },
+        {
+          "line": 7,
+          "reason": "Low average model score: 0.0193"
+        },
+        {
+          "line": 8,
+          "reason": "Low average model score: 0.0013"
+        },
+        {
+          "line": 10,
+          "reason": "Low average model score: 0.0403"
+        },
+        {
+          "line": 11,
+          "reason": "Low average model score: 0.0032"
+        },
+        {
+          "line": 12,
+          "reason": "Low average model score: 0.0100"
+        },
+        {
+          "line": 14,
+          "reason": "Low average model score: 0.1277"
+        },
+        {
+          "line": 16,
+          "reason": "Low average model score: 0.1327"
+        },
+        {
+          "line": 18,
+          "reason": "Low average model score: 0.0226"
+        },
+        {
+          "line": 19,
+          "reason": "Low average model score: 0.1290"
+        },
+        {
+          "line": 20,
+          "reason": "Low average model score: 0.0836"
+        },
+        {
+          "line": 21,
+          "reason": "Low average model score: 0.1217"
+        },
+        {
+          "line": 22,
+          "reason": "Low average model score: 0.0326"
+        },
+        {
+          "line": 24,
+          "reason": "Low average model score: 0.0802"
+        },
+        {
+          "line": 25,
+          "reason": "Low average model score: 0.0595"
+        },
+        {
+          "line": 26,
+          "reason": "Low average model score: 0.0603"
+        },
+        {
+          "line": 27,
+          "reason": "Low average model score: 0.0288"
+        },
+        {
+          "line": 28,
+          "reason": "Low average model score: 0.0883"
+        },
+        {
+          "line": 29,
+          "reason": "Low average model score: 0.0234"
+        },
+        {
+          "line": 30,
+          "reason": "Low average model score: 0.0029"
+        },
+        {
+          "line": 31,
+          "reason": "Low average model score: 0.0723"
+        },
+        {
+          "line": 32,
+          "reason": "Low average model score: 0.0967"
+        },
+        {
+          "line": 33,
+          "reason": "Low average model score: 0.0457"
+        },
+        {
+          "line": 34,
+          "reason": "Low average model score: 0.0049"
+        }
+      ],
+      "unresolved": [
+        {
+          "line": 12,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 21,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 27,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 28,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 29,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 30,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 31,
+          "reason": "Low average model score: 0.0021"
+        },
+        {
+          "line": 32,
+          "reason": "Low average model score: 0.0043"
+        },
+        {
+          "line": 33,
+          "reason": "Low average model score: 0.0037"
+        },
+        {
+          "line": 34,
+          "reason": "Low average model score: 0.0031"
+        }
+      ],
+      "alignedLines": 24,
+      "afterWordReady": 25,
+      "words": 384,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "7fd83aea-ff70-46c5-afc3-720f878713b9"
+    },
+    {
+      "id": "Shunrai",
+      "title": "春雷",
+      "lines": 40,
+      "originalRevision": "e0410d6b-b04d-41a3-a26a-b3de70378688",
+      "beforeWordReady": 6,
+      "sourceAudioSha256": "f44dacd274ae9c92e0eb91b361b8cc0b802bab51c7ef302eb2b3b3f81117f4c9",
+      "alignmentAudioSha256": "c543a016b0e715ac4ed4c9a4f9b974f3dc65708336e6fb6eac9912dccfe4153e",
+      "state": "saved",
+      "ctcFailures": [
+        {
+          "line": 7,
+          "reason": "Low average model score: 0.0910"
+        },
+        {
+          "line": 9,
+          "reason": "Low average model score: 0.0801"
+        },
+        {
+          "line": 10,
+          "reason": "Low average model score: 0.1261"
+        },
+        {
+          "line": 11,
+          "reason": "Low average model score: 0.0937"
+        },
+        {
+          "line": 12,
+          "reason": "Low average model score: 0.0562"
+        },
+        {
+          "line": 13,
+          "reason": "Low average model score: 0.0797"
+        },
+        {
+          "line": 14,
+          "reason": "Low average model score: 0.0328"
+        },
+        {
+          "line": 15,
+          "reason": "Low average model score: 0.0565"
+        },
+        {
+          "line": 17,
+          "reason": "Low average model score: 0.1069"
+        },
+        {
+          "line": 21,
+          "reason": "Low average model score: 0.0565"
+        },
+        {
+          "line": 24,
+          "reason": "Low average model score: 0.1248"
+        },
+        {
+          "line": 25,
+          "reason": "Low average model score: 0.0894"
+        },
+        {
+          "line": 26,
+          "reason": "Low average model score: 0.0451"
+        },
+        {
+          "line": 28,
+          "reason": "Low average model score: 0.0644"
+        },
+        {
+          "line": 29,
+          "reason": "Low average model score: 0.0931"
+        },
+        {
+          "line": 30,
+          "reason": "Low average model score: 0.0700"
+        },
+        {
+          "line": 31,
+          "reason": "Low average model score: 0.0099"
+        },
+        {
+          "line": 32,
+          "reason": "Low average model score: 0.0593"
+        },
+        {
+          "line": 33,
+          "reason": "Low average model score: 0.1346"
+        },
+        {
+          "line": 34,
+          "reason": "Low average model score: 0.0808"
+        },
+        {
+          "line": 36,
+          "reason": "Low average model score: 0.0206"
+        },
+        {
+          "line": 37,
+          "reason": "Low average model score: 0.0422"
+        },
+        {
+          "line": 38,
+          "reason": "Low average model score: 0.1040"
+        },
+        {
+          "line": 39,
+          "reason": "Low average model score: 0.0278"
+        },
+        {
+          "line": 40,
+          "reason": "Low average model score: 0.0936"
+        }
+      ],
+      "unresolved": [
+        {
+          "line": 7,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 13,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 29,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 31,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 33,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 36,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 38,
+          "reason": "模型未完整對應本句原文。"
+        }
+      ],
+      "alignedLines": 33,
+      "afterWordReady": 33,
+      "words": 767,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "88257d01-9a16-4aaa-8db7-bcc377201c3f"
+    },
+    {
+      "id": "Kanden",
+      "title": "感電",
+      "lines": 55,
+      "originalRevision": "a30157b3-a14e-4a41-a59d-06dac2607a13",
+      "beforeWordReady": 5,
+      "sourceAudioSha256": "3dc678e8c360fc5a985bdbce4b8602f3fb1a795e967ea46876e59b657692d25c",
+      "alignmentAudioSha256": "e60d14990fbacd4964dfd6bdb6df2245076a001561062762f3c0642fdb9cb590",
+      "state": "saved",
+      "ctcFailures": [
+        {
+          "line": 1,
+          "reason": "Low average model score: 0.0558"
+        },
+        {
+          "line": 2,
+          "reason": "Low average model score: 0.1052"
+        },
+        {
+          "line": 3,
+          "reason": "Low average model score: 0.0718"
+        },
+        {
+          "line": 4,
+          "reason": "Low average model score: 0.0349"
+        },
+        {
+          "line": 6,
+          "reason": "Low average model score: 0.0911"
+        },
+        {
+          "line": 7,
+          "reason": "Low average model score: 0.0078"
+        },
+        {
+          "line": 8,
+          "reason": "Low average model score: 0.0000"
+        },
+        {
+          "line": 9,
+          "reason": "Low average model score: 0.0027"
+        },
+        {
+          "line": 10,
+          "reason": "Low average model score: 0.0027"
+        },
+        {
+          "line": 11,
+          "reason": "Low average model score: 0.0319"
+        },
+        {
+          "line": 13,
+          "reason": "Low average model score: 0.0458"
+        },
+        {
+          "line": 14,
+          "reason": "Low average model score: 0.0061"
+        },
+        {
+          "line": 15,
+          "reason": "Low average model score: 0.0470"
+        },
+        {
+          "line": 16,
+          "reason": "Low average model score: 0.0716"
+        },
+        {
+          "line": 17,
+          "reason": "Low average model score: 0.0293"
+        },
+        {
+          "line": 20,
+          "reason": "Low average model score: 0.0876"
+        },
+        {
+          "line": 22,
+          "reason": "Low average model score: 0.1312"
+        },
+        {
+          "line": 23,
+          "reason": "Low average model score: 0.0402"
+        },
+        {
+          "line": 24,
+          "reason": "Low average model score: 0.0063"
+        },
+        {
+          "line": 25,
+          "reason": "Low average model score: 0.1200"
+        },
+        {
+          "line": 26,
+          "reason": "Low average model score: 0.0056"
+        },
+        {
+          "line": 27,
+          "reason": "Low average model score: 0.0231"
+        },
+        {
+          "line": 28,
+          "reason": "Low average model score: 0.0578"
+        },
+        {
+          "line": 29,
+          "reason": "Low average model score: 0.1223"
+        },
+        {
+          "line": 30,
+          "reason": "Low average model score: 0.0953"
+        },
+        {
+          "line": 31,
+          "reason": "Low average model score: 0.1235"
+        },
+        {
+          "line": 32,
+          "reason": "Low average model score: 0.0880"
+        },
+        {
+          "line": 33,
+          "reason": "Low average model score: 0.0525"
+        },
+        {
+          "line": 34,
+          "reason": "Low average model score: 0.0007"
+        },
+        {
+          "line": 35,
+          "reason": "Low average model score: 0.1485"
+        },
+        {
+          "line": 36,
+          "reason": "Low average model score: 0.0849"
+        },
+        {
+          "line": 37,
+          "reason": "Low average model score: 0.0948"
+        },
+        {
+          "line": 39,
+          "reason": "Low average model score: 0.0064"
+        },
+        {
+          "line": 40,
+          "reason": "Low average model score: 0.0957"
+        },
+        {
+          "line": 41,
+          "reason": "Low average model score: 0.0715"
+        },
+        {
+          "line": 43,
+          "reason": "Low average model score: 0.1307"
+        },
+        {
+          "line": 44,
+          "reason": "Low average model score: 0.0033"
+        },
+        {
+          "line": 45,
+          "reason": "Low average model score: 0.0911"
+        },
+        {
+          "line": 46,
+          "reason": "Low average model score: 0.0617"
+        },
+        {
+          "line": 47,
+          "reason": "Low average model score: 0.1183"
+        },
+        {
+          "line": 48,
+          "reason": "Low average model score: 0.0353"
+        },
+        {
+          "line": 51,
+          "reason": "Low average model score: 0.0828"
+        },
+        {
+          "line": 52,
+          "reason": "Low average model score: 0.0107"
+        },
+        {
+          "line": 53,
+          "reason": "Low average model score: 0.0590"
+        },
+        {
+          "line": 55,
+          "reason": "Low average model score: 0.0980"
+        }
+      ],
+      "unresolved": [
+        {
+          "line": 22,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 29,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 37,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 41,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 45,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 52,
+          "reason": "模型未完整對應本句原文。"
+        }
+      ],
+      "alignedLines": 49,
+      "afterWordReady": 49,
+      "words": 583,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "850904b7-adcf-401d-b50c-4103dd36edfe"
+    },
+    {
+      "id": "Flamingo",
+      "title": "Flamingo",
+      "lines": 45,
+      "originalRevision": "4a35c4ec-cf01-4500-90ab-54b4ba0b491c",
+      "beforeWordReady": 0,
+      "sourceAudioSha256": "1b8304fc66d74236449ef9c3c8ba8ab0512750103ed238de854f4a3d9a921cd3",
+      "alignmentAudioSha256": "14e2206754386d36aaac73454ddb417c8a571fe63d749d7f21047b90ea8049a7",
+      "state": "saved",
+      "ctcFailures": [
+        {
+          "line": 2,
+          "reason": "Low average model score: 0.0047"
+        },
+        {
+          "line": 4,
+          "reason": "Low average model score: 0.0633"
+        },
+        {
+          "line": 5,
+          "reason": "Low average model score: 0.1253"
+        },
+        {
+          "line": 6,
+          "reason": "Low average model score: 0.1343"
+        },
+        {
+          "line": 8,
+          "reason": "Low average model score: 0.0199"
+        },
+        {
+          "line": 9,
+          "reason": "Low average model score: 0.1225"
+        },
+        {
+          "line": 10,
+          "reason": "Low average model score: 0.1132"
+        },
+        {
+          "line": 11,
+          "reason": "Low average model score: 0.0003"
+        },
+        {
+          "line": 12,
+          "reason": "Low average model score: 0.1215"
+        },
+        {
+          "line": 13,
+          "reason": "Low average model score: 0.1020"
+        },
+        {
+          "line": 14,
+          "reason": "Low average model score: 0.1250"
+        },
+        {
+          "line": 15,
+          "reason": "Low average model score: 0.0013"
+        },
+        {
+          "line": 16,
+          "reason": "Low average model score: 0.1190"
+        },
+        {
+          "line": 17,
+          "reason": "Low average model score: 0.0175"
+        },
+        {
+          "line": 18,
+          "reason": "Low average model score: 0.0387"
+        },
+        {
+          "line": 19,
+          "reason": "Low average model score: 0.1357"
+        },
+        {
+          "line": 20,
+          "reason": "Low average model score: 0.0040"
+        },
+        {
+          "line": 22,
+          "reason": "Low average model score: 0.1219"
+        },
+        {
+          "line": 23,
+          "reason": "Low average model score: 0.0844"
+        },
+        {
+          "line": 24,
+          "reason": "Low average model score: 0.0364"
+        },
+        {
+          "line": 25,
+          "reason": "Low average model score: 0.0360"
+        },
+        {
+          "line": 26,
+          "reason": "Low average model score: 0.1069"
+        },
+        {
+          "line": 27,
+          "reason": "Low average model score: 0.0109"
+        },
+        {
+          "line": 28,
+          "reason": "Low average model score: 0.0537"
+        },
+        {
+          "line": 29,
+          "reason": "Low average model score: 0.1235"
+        },
+        {
+          "line": 30,
+          "reason": "Low average model score: 0.0322"
+        },
+        {
+          "line": 32,
+          "reason": "Low average model score: 0.1292"
+        },
+        {
+          "line": 33,
+          "reason": "Low average model score: 0.1445"
+        },
+        {
+          "line": 34,
+          "reason": "Low average model score: 0.1285"
+        },
+        {
+          "line": 35,
+          "reason": "Low average model score: 0.1452"
+        },
+        {
+          "line": 36,
+          "reason": "Low average model score: 0.1218"
+        },
+        {
+          "line": 38,
+          "reason": "Low average model score: 0.0208"
+        },
+        {
+          "line": 39,
+          "reason": "Low average model score: 0.0199"
+        },
+        {
+          "line": 40,
+          "reason": "Low average model score: 0.0075"
+        },
+        {
+          "line": 41,
+          "reason": "Low average model score: 0.0109"
+        },
+        {
+          "line": 43,
+          "reason": "Low average model score: 0.0865"
+        },
+        {
+          "line": 44,
+          "reason": "Low average model score: 0.0029"
+        },
+        {
+          "line": 45,
+          "reason": "Low average model score: 0.0327"
+        }
+      ],
+      "unresolved": [
+        {
+          "line": 9,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 10,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 23,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 24,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 26,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 27,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 28,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 38,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 39,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 41,
+          "reason": "模型未完整對應本句原文。"
+        }
+      ],
+      "alignedLines": 35,
+      "afterWordReady": 35,
+      "words": 436,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "d392767e-7114-406a-ac58-a058d23882a7"
+    },
+    {
+      "id": "Lady",
+      "title": "LADY",
+      "lines": 35,
+      "originalRevision": "845f759b-5f49-4a9e-a521-3279c94c0fc0",
+      "beforeWordReady": 0,
+      "sourceAudioSha256": "28306a3fa5c93eea23cda1ac86df8cd0a8c412dda325f9311985b61f076a8a9a",
+      "alignmentAudioSha256": "849a2976ebfb6782192aefda484be793866f9aeb1dd21ae8ed7dded418dfb88b",
+      "state": "saved",
+      "ctcFailures": [
+        {
+          "line": 1,
+          "reason": "Low average model score: 0.0450"
+        },
+        {
+          "line": 2,
+          "reason": "Low average model score: 0.0605"
+        },
+        {
+          "line": 3,
+          "reason": "Low average model score: 0.1161"
+        },
+        {
+          "line": 4,
+          "reason": "Low average model score: 0.0765"
+        },
+        {
+          "line": 5,
+          "reason": "Low average model score: 0.0996"
+        },
+        {
+          "line": 6,
+          "reason": "Low average model score: 0.1149"
+        },
+        {
+          "line": 7,
+          "reason": "Low average model score: 0.0940"
+        },
+        {
+          "line": 8,
+          "reason": "Low average model score: 0.1460"
+        },
+        {
+          "line": 9,
+          "reason": "Low average model score: 0.0026"
+        },
+        {
+          "line": 10,
+          "reason": "Low average model score: 0.0675"
+        },
+        {
+          "line": 11,
+          "reason": "Low average model score: 0.0755"
+        },
+        {
+          "line": 12,
+          "reason": "Low average model score: 0.1414"
+        },
+        {
+          "line": 13,
+          "reason": "Low average model score: 0.1070"
+        },
+        {
+          "line": 14,
+          "reason": "Low average model score: 0.0879"
+        },
+        {
+          "line": 15,
+          "reason": "Low average model score: 0.1401"
+        },
+        {
+          "line": 16,
+          "reason": "Low average model score: 0.0721"
+        },
+        {
+          "line": 17,
+          "reason": "Low average model score: 0.1251"
+        },
+        {
+          "line": 18,
+          "reason": "Low average model score: 0.0762"
+        },
+        {
+          "line": 20,
+          "reason": "Low average model score: 0.0310"
+        },
+        {
+          "line": 22,
+          "reason": "Low average model score: 0.0466"
+        },
+        {
+          "line": 23,
+          "reason": "Low average model score: 0.0274"
+        },
+        {
+          "line": 24,
+          "reason": "Low average model score: 0.0582"
+        },
+        {
+          "line": 25,
+          "reason": "Low average model score: 0.0858"
+        },
+        {
+          "line": 26,
+          "reason": "Low average model score: 0.0285"
+        },
+        {
+          "line": 28,
+          "reason": "Low average model score: 0.0123"
+        },
+        {
+          "line": 29,
+          "reason": "Low average model score: 0.1401"
+        },
+        {
+          "line": 30,
+          "reason": "Low average model score: 0.0289"
+        },
+        {
+          "line": 31,
+          "reason": "Low average model score: 0.0124"
+        },
+        {
+          "line": 32,
+          "reason": "Low average model score: 0.0692"
+        },
+        {
+          "line": 33,
+          "reason": "Low average model score: 0.1017"
+        },
+        {
+          "line": 34,
+          "reason": "Low average model score: 0.0965"
+        },
+        {
+          "line": 35,
+          "reason": "Low average model score: 0.1362"
+        }
+      ],
+      "unresolved": [
+        {
+          "line": 3,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 5,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 7,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 8,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 9,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 10,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 13,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 14,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 15,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 20,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 22,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 25,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 26,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 31,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 32,
+          "reason": "模型未完整對應本句原文。"
+        },
+        {
+          "line": 35,
+          "reason": "模型未完整對應本句原文。"
+        }
+      ],
+      "alignedLines": 19,
+      "afterWordReady": 19,
+      "words": 429,
+      "boundsUnchanged": true,
+      "lineApprovalsPreserved": true,
+      "savedRevision": "34981c75-2f54-4732-bf1f-ff2abbfec00d"
+    }
+  ],
+  "finishedAt": "2026-11-27T07:39:21.644Z",
+  "summary": {
+    "songs": 5,
+    "lines": 209,
+    "alignedLines": 160,
+    "unresolvedLines": 49
+  }
+}

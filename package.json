@@ -14,6 +14,8 @@
     "check:deployment": "node scripts/check-deployment.mjs",
     "timing:review": "node tools/timing-review/server.mjs",
     "timing:export": "node scripts/export-timing-review.mjs",
+    "timing:backup": "node scripts/backup-timing-review.mjs",
+    "check:timing-backup": "node scripts/backup-timing-review.mjs --check",
     "check:timing": "node scripts/check-timing-review.mjs",
     "check:timing-candidates": "node scripts/check-timing-candidates.mjs"
   },

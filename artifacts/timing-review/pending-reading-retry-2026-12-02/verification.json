@@ -1,0 +1,52 @@
+{
+  "verifiedAt": "2026-12-02T13:13:35.954Z",
+  "summary": {
+    "songs": 17,
+    "lines": 629,
+    "pendingBefore": 119,
+    "analyzedThisRun": 117,
+    "additionalAligned": 16,
+    "additionalWords": 167,
+    "totalAutomaticAligned": 526,
+    "needsReAlignment": 103,
+    "skippedMissingBounds": 2,
+    "currentWordReady": 530,
+    "words": 7109
+  },
+  "checks": {
+    "pronunciationMapping": "passed; shared boundaries, no token splitting, incomplete coverage, repeated text, no clamping or interpolation",
+    "manualAlignmentRegression": "passed",
+    "lyrics": "passed",
+    "karaoke": "passed; synthetic mapping checks",
+    "imports": "passed; isolated fixtures",
+    "timing": "passed",
+    "guide": "passed",
+    "build": "passed",
+    "diffCheck": "passed"
+  },
+  "exactManualRangesAnalyzed": 117,
+  "savedDraftsReadBack": true,
+  "previous510CandidatesUnchanged": true,
+  "originalBoundsTextTranslationsNotesUnchanged": true,
+  "lineApprovalsPreserved": 94,
+  "newListeningApprovalsAdded": 0,
+  "unselectedDraftChanges": [],
+  "browser": {
+    "songs": 17,
+    "newCandidatesSampledForChangedSongs": 9,
+    "mode": "Real saved candidates; isolated review storage; synthetic YouTube API and playback clock; no live listening",
+    "passed": true,
+    "errors": []
+  },
+  "csvRows": {
+    "songs": 17,
+    "lines": 629,
+    "words": 7109,
+    "pending": 103
+  },
+  "visualInspection": [
+    "MelancholyKitchen-highlight.png",
+    "Loser-highlight.png",
+    "mobile-editor.png"
+  ]
+}

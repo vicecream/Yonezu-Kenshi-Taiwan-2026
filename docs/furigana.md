@@ -2,7 +2,7 @@
 
 [歌詞來源](lyric-sources.md) · [匯入流程](karaoke-import.md)
 
-26 首已匯入原文的歌曲，共 1,021 行（792 個不同句子），均提供振り仮名及羅馬拼音；`readingsStatus` 為 `ready`。播放器「讀音」按鈕依序切換「振り仮名 → 羅馬拼音 → 假名＋拼音」，並以 `yonezu-reading` 保存偏好，換歌、重新開啟及已快取的離線頁面都沿用選擇。兩首隱藏曲無原文，仍維持 `pending`。
+26 首已匯入原文的歌曲，共 1,021 行（793 個不同句子），均提供振り仮名及羅馬拼音；`readingsStatus` 為 `ready`。播放器「讀音」按鈕依序切換「振り仮名 → 羅馬拼音 → 假名＋拼音」，並以 `yonezu-reading` 保存偏好，換歌、重新開啟及已快取的離線頁面都沿用選擇。兩首隱藏曲無原文，仍維持 `pending`。
 
 這是依使用者供稿原文產生的參考讀音：以 [Kuromoji](https://github.com/takuyaa/kuromoji.js) 分詞及 [Kuroshiro](https://github.com/hexenq/kuroshiro) 產生 ruby，另維護詞彙修正，例如「二人／ふたり」「彷徨う／さまよう」「昏い／くらい」。不是官方逐字讀音或逐首聽辨紀錄；供稿的異體、錯字及片段原樣保留，不為了讀音自行改詞。歌曲特殊唱法可再以全文覆寫修正。
 

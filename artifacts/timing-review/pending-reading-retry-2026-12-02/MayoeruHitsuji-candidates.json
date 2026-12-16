@@ -1,0 +1,116 @@
+{
+  "songId": "MayoeruHitsuji",
+  "sourceFingerprint": "873d2421e27483b3489c7accdb2b9ce0d3bf72f725bb67c915f2041c484dc2f0",
+  "originalRevision": "3a32afcb-417f-45de-b34d-4897e6ed8245",
+  "status": "unreviewed",
+  "lines": [
+    {
+      "index": 17,
+      "text": "堪うる限りに 歌を歌おう",
+      "start": 138.94,
+      "end": 143.93,
+      "words": [
+        {
+          "text": "堪",
+          "reading": "た",
+          "start": 138.94,
+          "end": 139.48,
+          "score": 0.3491
+        },
+        {
+          "text": "う",
+          "reading": "う",
+          "start": 139.48,
+          "end": 139.8,
+          "score": 0.0158
+        },
+        {
+          "text": "る",
+          "reading": "る",
+          "start": 139.8,
+          "end": 139.94,
+          "score": 0.0041
+        },
+        {
+          "text": "限",
+          "reading": "かぎ",
+          "start": 139.94,
+          "end": 140.44,
+          "score": 0.5676
+        },
+        {
+          "text": "り",
+          "reading": "り",
+          "start": 140.44,
+          "end": 140.72,
+          "score": 0.9975
+        },
+        {
+          "text": "に",
+          "reading": "に",
+          "start": 140.72,
+          "end": 140.98,
+          "score": 0.9838
+        },
+        {
+          "text": "歌",
+          "reading": "うた",
+          "start": 140.98,
+          "end": 141.92,
+          "score": 0.4999
+        },
+        {
+          "text": "を",
+          "reading": "を",
+          "start": 141.92,
+          "end": 142.14,
+          "score": 0.0282
+        },
+        {
+          "text": "歌",
+          "reading": "うた",
+          "start": 142.14,
+          "end": 142.84,
+          "score": 0.6964
+        },
+        {
+          "text": "お",
+          "reading": "お",
+          "start": 142.84,
+          "end": 143.18,
+          "score": 0.4092
+        },
+        {
+          "text": "う",
+          "reading": "う",
+          "start": 143.18,
+          "end": 143.3,
+          "score": 0.9901
+        }
+      ],
+      "flags": [
+        "dynamic-heads-retry",
+        "silence-adjustment-disabled",
+        "pronunciation-text-retry",
+        "low-model-score"
+      ],
+      "status": "unreviewed",
+      "alignment": {
+        "backend": "whisper-reading",
+        "runId": "batch-realign-2026-12-02T12-53-36-722Z",
+        "generatedAt": "2026-12-02T13:06:51.439Z",
+        "rangeStart": 138.94,
+        "rangeEnd": 143.93,
+        "sourceFingerprint": "873d2421e27483b3489c7accdb2b9ce0d3bf72f725bb67c915f2041c484dc2f0",
+        "audioSha256": "e791498dae8a1baf07af03b97c093bd1758fb944170f0838b47470d460e3d225",
+        "alignmentAudioSha256": "71ef7208aa10d7d16a3938ef57dd562d20797725ddb61c7b01c9321ce9f8f8cc",
+        "models": {
+          "whisper": {
+            "id": "openai/whisper-medium",
+            "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+          }
+        }
+      }
+    }
+  ]
+}
