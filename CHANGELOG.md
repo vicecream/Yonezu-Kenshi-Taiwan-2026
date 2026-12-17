@@ -2,6 +2,13 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
+## v3.2.1
+
+2026-12-18 卡拉 OK 讀音填色與文字顯示修正，採 PATCH 升版。
+
+- [PR #10](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/10)：漢字與上方振り仮名依既有字詞起訖秒數由左往右逐漸填色，羅馬拼音共用對應區間；暫停、倒退與換句同步更新，假名不再整組直接跳色。
+- [PR #10](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/10)：修正〈M八七〉等歌曲填色時文字透明消失或變成色塊的樣式衝突，改以底線提示目前字詞；保留深淺色、合唱配色、高對比模式、關閉卡拉 OK 與待補字詞的正常顯示，補上 26 首與手機／桌面、三種讀音模式的計時模擬回歸檢查。
+
 ## [**v3.2.0**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/939d60b29476cd03c0a3878fb87cd9e4835f9403)
 
 2026-12-17 正式播放器接入本機校對的逐字卡拉 OK 資料，採 MINOR 升版。
