@@ -566,12 +566,18 @@ button{touch-action:manipulation;}
 .song-page .karaoke-pending-note{display:none;font-size:.75rem;color:var(--ui-muted);margin-top:.4rem;}
 .song-page .lyric-line.active .karaoke-pending-note{display:block;}
 .song-page:not(.karaoke-off) .lyric-line.active[data-karaoke-source="review-word"] .karaoke-current{
-  color:var(--clap);background:rgba(79,168,224,.2);border-radius:.15em;
-  text-shadow:0 0 7px rgba(79,168,224,.55);
+  /* background 簡寫會覆蓋 base 層的漸層與文字裁切，使透明字變成色塊。 */
+  color:var(--clap);
+  text-decoration-line:underline;
+  text-underline-offset:.16em;
 }
 .song-page .lyric-line.is-chant:not(.chant-partial) .lyric-jp .karaoke-unit,
 .song-page .lyric-line.is-chant:not(.chant-partial) .lyric-romaji .karaoke-unit,
-.song-page .lyric-line.is-chant.chant-partial .seg-chant .karaoke-unit{color:rgba(245,148,44,.72);}
+.song-page .lyric-line.is-chant.chant-partial .seg-chant .karaoke-unit{
+  --karaoke-fill-color:var(--chant);
+  --karaoke-rest-color:rgba(245,148,44,.72);
+  color:rgba(245,148,44,.72);
+}
 .song-page .lyric-line.active.is-chant:not(.chant-partial) .lyric-jp .karaoke-unit.karaoke-lit,
 .song-page .lyric-line.active.is-chant:not(.chant-partial) .lyric-romaji .karaoke-unit.karaoke-lit,
 .song-page .lyric-line.active.is-chant.chant-partial .seg-chant .karaoke-unit.karaoke-lit{color:var(--chant);}
@@ -586,14 +592,24 @@ button{touch-action:manipulation;}
   filter:drop-shadow(rgba(245,148,44,.45) 0 0 6px);
 }
 .song-page .lyric-line.is-chant:not(.chant-partial) .lyric-jp rt,
-.song-page .lyric-line.is-chant.chant-partial .lyric-jp .seg-chant rt{color:rgba(245,210,145,.9);}
+.song-page .lyric-line.is-chant.chant-partial .lyric-jp .seg-chant rt{
+  --karaoke-fill-color:var(--chant);
+  --karaoke-rest-color:rgba(245,210,145,.9);
+  color:rgba(245,210,145,.9);
+}
 .song-page .lyric-line.has-chant-segment .lyric-jp .chant-segment,
 .song-page .lyric-line.has-chant-segment .lyric-romaji .chant-segment,
 .song-page .lyric-line.has-chant-segment .lyric-jp .chant-segment .karaoke-unit,
 .song-page .lyric-line.has-chant-segment .lyric-romaji .chant-segment .karaoke-unit{
+  --karaoke-fill-color:var(--chant);
+  --karaoke-rest-color:rgba(245,148,44,.72);
   color:var(--chant);
 }
-.song-page .lyric-line.has-chant-segment .lyric-jp .chant-segment rt{color:rgba(245,210,145,.9);}
+.song-page .lyric-line.has-chant-segment .lyric-jp .chant-segment rt{
+  --karaoke-fill-color:var(--chant);
+  --karaoke-rest-color:rgba(245,210,145,.9);
+  color:rgba(245,210,145,.9);
+}
 .song-page .lyric-line.has-chant-segment .lyric-jp .chant-segment.break-before,
 .song-page .lyric-line.has-chant-segment .lyric-romaji .chant-segment.break-before{display:block;}
 .song-page .lyric-line.active.has-chant-segment .lyric-jp .chant-segment .karaoke-unit.karaoke-lit,
@@ -603,6 +619,13 @@ button{touch-action:manipulation;}
 .song-page .lyric-line.active.has-chant-segment .lyric-jp .chant-segment .karaoke-unit.karaoke-current,
 .song-page .lyric-line.active.has-chant-segment .lyric-romaji .chant-segment .karaoke-unit.karaoke-current{
   text-shadow:0 0 7px rgba(245,148,44,.55);
+}
+.song-page:not(.karaoke-off) .lyric-line.has-chant-segment .lyric-jp .chant-segment .karaoke-unit:not(.karaoke-lit),
+.song-page:not(.karaoke-off) .lyric-line.has-chant-segment .lyric-romaji .chant-segment .karaoke-unit:not(.karaoke-lit){
+  color:var(--karaoke-rest-color);
+}
+.song-page:not(.karaoke-off) .lyric-line.active .lyric-jp .karaoke-unit.karaoke-lit rt{
+  color:var(--karaoke-fill-color);
 }
 .song-page .watch-on-yt,
 .song-page .lyrics-note,

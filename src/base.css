@@ -1779,8 +1779,10 @@
   /* 歌詞內的逐字 Karaoke 進度：未唱到的字維持暗色，唱到後沿用字幕藍。 */
   .lyric-jp .karaoke-unit,
   .lyric-romaji .karaoke-unit{
+    --karaoke-fill-color:var(--clap);
+    --karaoke-rest-color:rgba(169,154,128,0.62);
     color:rgba(169,154,128,0.62);
-    transition:color .08s linear, text-shadow .08s linear;
+    transition:text-shadow .08s linear;
   }
   .lyric-line.active .lyric-jp .karaoke-unit.karaoke-lit,
   .lyric-line.active .lyric-romaji .karaoke-unit.karaoke-lit{
@@ -1792,6 +1794,31 @@
   }
   .lyric-line.active .lyric-jp .karaoke-unit.karaoke-lit rt{
     color:rgba(126,205,247,0.9);
+  }
+  .lyric-jp .karaoke-unit rt{
+    --karaoke-fill-color:rgba(126,205,247,0.9);
+    --karaoke-rest-color:rgba(190,181,164,0.86);
+  }
+  /* ruby 外層的背景無法可靠涵蓋 rt；本文與讀音分別裁切同一個時間進度。 */
+  @supports (background-clip:text) or (-webkit-background-clip:text){
+    .song-page:not(.karaoke-off) .lyric-line.active .karaoke-current.karaoke-text,
+    .song-page:not(.karaoke-off) .lyric-line.active .karaoke-current .karaoke-text{
+      background-image:linear-gradient(90deg,
+        var(--karaoke-fill-color) calc(var(--karaoke-word-progress, 0) * 100%),
+        var(--karaoke-rest-color) calc(var(--karaoke-word-progress, 0) * 100%));
+      background-clip:text;
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      text-shadow:none;
+    }
+  }
+  @media (forced-colors:active){
+    .song-page:not(.karaoke-off) .lyric-line.active .karaoke-current.karaoke-text,
+    .song-page:not(.karaoke-off) .lyric-line.active .karaoke-current .karaoke-text{
+      background-image:none;
+      -webkit-text-fill-color:currentColor;
+      text-decoration:underline;
+    }
   }
   /* 關閉 Karaoke 時恢復整行日文原本的顏色，不影響句子同步與讀音切換。 */
   .song-page.karaoke-off .lyric-jp .karaoke-unit,

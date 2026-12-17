@@ -21,7 +21,7 @@ try {
   await page.route(/fonts\.(googleapis|gstatic)\.com/,route=>route.abort());
   await page.goto(base + "#/song/" + data.songs[0].id);
   const ready = async profile => {
-    await page.waitForFunction(({id,count}) => window.__ytTest?.instances.at(-1)
+    await page.waitForFunction(({id,count}) => window.__ytTest?.instances.at(-1)?.id === id
       && document.querySelectorAll('.lyric-line[data-karaoke-source^="review-"]').length === count
       && !document.getElementById("reading-btn").disabled, {id:profile.youtubeId,count:profile.lines.length});
     await page.waitForFunction(() => !document.getElementById("karaoke-source-status-text").textContent.includes("LRC"));
@@ -31,6 +31,21 @@ try {
     await page.evaluate(time => __ytTest.instances.at(-1).seekTo(time), time);
     // App refresh is driven by its normal playback timer.
     await page.waitForTimeout(200);
+  };
+  const assertFillVisible = async (row, label) => {
+    await row.locator('.karaoke-current').first().waitFor({ state: 'attached' });
+    const glyphs = await row.locator('.karaoke-current.karaoke-text, .karaoke-current .karaoke-text').evaluateAll(elements => elements
+      .filter(element => element.getBoundingClientRect().width > 0)
+      .map(element => {
+        const css = getComputedStyle(element);
+        return { text: element.textContent, image: css.backgroundImage, clip: css.backgroundClip, progress: css.getPropertyValue('--karaoke-word-progress') };
+      }));
+    assert.ok(glyphs.length, label + ': current text must remain visible');
+    for (const glyph of glyphs) {
+      assert.equal(glyph.clip, 'text', label + ': gradient must be clipped to ' + glyph.text);
+      assert.match(glyph.image, /linear-gradient/, label + ': missing fill for ' + glyph.text);
+      assert.ok(Number(glyph.progress) >= 0 && Number(glyph.progress) <= 1);
+    }
   };
   for (const profile of data.songs) {
     await page.evaluate(id => location.hash="#/song/"+id, profile.id);
@@ -60,6 +75,7 @@ try {
       await seek((unit.start+unit.end)/2);
       assert.equal(await row.getAttribute("class").then(value=>value.includes("active")),true);
       assert.ok(await row.locator(".lyric-jp .karaoke-current").count()>0,profile.id+": current measured unit");
+      await assertFillVisible(row, profile.id);
     }
     await page.evaluate(()=>__ytTest.instances.at(-1).emit("onStateChange",2));
     const paused=await row.locator(".karaoke-current").evaluateAll(units=>units.map(unit=>unit.style.getPropertyValue("--karaoke-word-progress")));
@@ -96,6 +112,44 @@ try {
     console.log("PASS "+profile.id);
   }
   assert.equal(remoteProviders.length,0,"Saved profiles never call remote lyric providers");
+  // Reproduce disappearing kana from the reported M八七 line with the real
+  // review-word style, both themes and every reading mode. Layout-only fixtures
+  // without data-karaoke-source="review-word" miss this cascade conflict.
+  const m87 = data.songs.find(song => song.id === "M87");
+  await page.evaluate(() => location.hash = "#/song/M87");
+  await ready(m87);
+  const m87Index = m87.lines.findIndex(line => line.text.includes("君が望むなら"));
+  assert.ok(m87Index >= 0);
+  const m87Row = page.locator('.lyric-line').nth(m87Index);
+  const m87Words = m87.lines[m87Index].words;
+  assert.ok(m87Words?.length);
+  for (const theme of ['dark', 'light']) {
+    await page.evaluate(theme => document.documentElement.dataset.theme = theme, theme);
+    for (const width of [390, 1440]) {
+      await page.setViewportSize({ width, height: 1000 });
+      for (const mode of ['kana', 'romaji', 'both']) {
+        const original = await m87Row.locator('.lyric-jp').textContent();
+        const translation = await m87Row.locator('.lyric-zh').textContent();
+        for (const word of m87Words) {
+          for (const fraction of [.25, .5, .75]) {
+            await seek(word.start + (word.end - word.start) * fraction);
+            await assertFillVisible(m87Row, `M87 ${theme} ${width} ${mode}`);
+            assert.equal(await m87Row.locator('.lyric-jp').textContent(), original);
+            assert.equal(await m87Row.locator('.lyric-zh').textContent(), translation);
+          }
+        }
+        if (mode === 'kana') {
+          const sample = m87Words.find(word => word.text.includes('それ')) || m87Words[0];
+          await seek((sample.start + sample.end) / 2);
+          await assertFillVisible(m87Row, `M87 screenshot ${theme} ${width}`);
+          await m87Row.screenshot({ path: path.join(output, `m87-fill-${theme}-${width}.png`) });
+        }
+        await page.locator('#reading-btn').click();
+      }
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+      console.log(`PASS M87 fill stays visible: ${theme}, ${width}px, kana/romaji/both, 25/50/75%`);
+    }
+  }
   await page.evaluate(()=>location.hash="#/song/MelancholyKitchen");
   const mel=data.songs.find(song=>song.id==="MelancholyKitchen");
   await ready(mel);

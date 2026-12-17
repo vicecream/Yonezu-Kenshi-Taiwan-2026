@@ -3037,7 +3037,7 @@ function karaokeUnitWeight(text){
 
 function appendKaraokeUnit(fragment, units, text, weight){
   const span = document.createElement("span");
-  span.className = "karaoke-unit";
+  span.className = "karaoke-unit karaoke-text";
   span.textContent = text;
   span.dataset.karaokeText = text;
   span.dataset.karaokeWeight = String(weight);
@@ -3095,6 +3095,20 @@ function decorateKaraokeLine(target){
         wrapper.dataset.karaokeWeight = String(karaokeUnitWeight(base));
         node.parentNode.insertBefore(wrapper, node);
         wrapper.appendChild(node);
+        // 本文與假名各有自己的填色寬度，共用外層詞單位的時間進度。
+        [...node.childNodes].forEach(child => {
+          if (child.nodeType !== Node.TEXT_NODE) return;
+          const text = document.createElement("span");
+          text.className = "karaoke-text";
+          child.replaceWith(text);
+          text.appendChild(child);
+        });
+        node.querySelectorAll("rt").forEach(reading => {
+          const text = document.createElement("span");
+          text.className = "karaoke-text";
+          text.append(...reading.childNodes);
+          reading.appendChild(text);
+        });
         units.push({ el: wrapper, weight: karaokeUnitWeight(base) });
         return;
       }
@@ -3372,6 +3386,8 @@ function updateKaraokeProgress(line, time){
       const current = !lit && reached > was;
       unit.el.classList.toggle("karaoke-lit", lit);
       unit.el.classList.toggle("karaoke-current", current);
+      const unitProgress = Math.max(0, Math.min(1, (reached - was) / Math.max(0.01, unit.weight)));
+      unit.el.style.setProperty("--karaoke-word-progress", unitProgress.toFixed(3));
     });
   });
 }
