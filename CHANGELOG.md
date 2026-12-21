@@ -2,7 +2,7 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
-## v3.3.0
+## [**v3.3.0**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/5c8f00e1c7fd0343f8448628f1bf0c9cfd710c90)
 
 2026-12-21 新增歌詞字級與整合播放設定，採 MINOR 升版。
 
