@@ -41,7 +41,7 @@ let countdownTimer = null;
 let selectedShowId = store("yonezu-selected-show") || undefined;
 let player = null;
 let syncTimer = null;
-let autoScrollEnabled = true;
+let autoScrollEnabled = store("yonezu-autoscroll") !== "0";
 let venueMode = false;          // 단축모드 (첫 실행 때 저장값을 읽어 옴)
 const READING_MODES = ["kana", "romaji", "both"];
 const storedReadingMode = store("yonezu-reading");
@@ -172,13 +172,23 @@ const LYRIC_LEAD_SEC     = 0.35;
 const SCROLL_DURATION_MS = 260;
 const KARAOKE_TAIL_SEC   = 0.08;
 const KARAOKE_UNIT_BEATS  = 0.65;
-const PLAYBACK_RATE_OPTIONS = Object.freeze([0.25, 0.5, 0.75, 1, 1.25, 1.5, 2]);
+const PLAYBACK_RATE_OPTIONS = Object.freeze([0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2]);
 const PLAYBACK_RATE_STORAGE_KEY = "yonezu-playback-rate";
 const storedPlaybackRate = Number(store(PLAYBACK_RATE_STORAGE_KEY));
 let playbackRate = PLAYBACK_RATE_OPTIONS.includes(storedPlaybackRate)
   ? storedPlaybackRate
   : 1;
 let availablePlaybackRates = [];
+const LYRIC_SIZE_OPTIONS = Object.freeze([
+  { value: "small", label: "小", scale: 0.85 },
+  { value: "normal", label: "標準", scale: 1 },
+  { value: "large", label: "大", scale: 1.2 },
+  { value: "xlarge", label: "特大", scale: 1.4 },
+  { value: "xxlarge", label: "超大", scale: 1.7 },
+]);
+const LYRIC_SIZE_STORAGE_KEY = "yonezu-lyric-size";
+let lyricSize = store(LYRIC_SIZE_STORAGE_KEY) || "normal";
+if (!LYRIC_SIZE_OPTIONS.some(option => option.value === lyricSize)) lyricSize = "normal";
 
 let scrollRafId = null;
 let currentSong = null;
@@ -215,6 +225,7 @@ function applyTheme(theme, save = false){
     button.setAttribute("aria-label", `切換至${label}`);
     button.setAttribute("title", `切換至${label}`);
   });
+  document.querySelectorAll("[data-theme-value]").forEach(label => { label.textContent = theme === "dark" ? "深色" : "淺色"; });
   updateDocumentPip();
 }
 document.addEventListener("click", event => {
@@ -1314,11 +1325,6 @@ function buildSongShell(){
 
       <div class="player-controls">
         <button class="play-toggle" id="play-toggle" aria-label="播放／暫停">${PLAY_SVG}</button>
-        <label class="playback-rate-control" for="playback-rate">
-          <select class="playback-rate-select" id="playback-rate" aria-label="目前倍速x1">
-            ${PLAYBACK_RATE_OPTIONS.map(rate => "<option value=\"" + rate + "\">" + formatPlaybackRate(rate) + "</option>").join("")}
-          </select>
-        </label>
         <button class="venue-toggle pip-toggle" id="pip-btn" type="button" aria-pressed="false" aria-label="開啟或聚焦同步字幕小窗" title="開啟或聚焦同步字幕小窗"${documentPip.supported ? "" : " hidden"}>
           ${PIP_SVG}
           <span class="venue-label venue-label-desktop">PiP</span>
@@ -1332,32 +1338,55 @@ function buildSongShell(){
           <span class="venue-label">簡潔</span>
           <span class="venue-switch"><span class="venue-knob"></span></span>
         </button>
-        <button class="venue-toggle reading-toggle" id="reading-btn" aria-pressed="${readingMode !== "kana" ? "true" : "false"}" aria-label="切換日文讀音：目前顯示${readingModeLabel()}">
-          <span class="venue-label">讀音</span>
-          <span class="reading-value reading-value-desktop" id="reading-value">${readingModeLabel()}</span>
-          <span class="reading-value reading-value-mobile" id="reading-value-mobile" aria-hidden="true">${readingModeShortLabel()}</span>
-        </button>
+        <button class="venue-toggle settings-toggle" id="settings-btn" type="button" aria-haspopup="dialog" aria-controls="song-settings">設定</button>
         <button class="venue-toggle display-toggle${showJapanese ? " active" : ""}" id="japanese-toggle" aria-pressed="${showJapanese ? "true" : "false"}" aria-label="切換原文歌詞：目前${showJapanese ? "顯示" : "隱藏"}">
-          <span class="venue-label venue-label-desktop">原文</span>
-          <span class="venue-label venue-label-mobile" aria-hidden="true">原</span>
+          <span class="venue-label">原文</span>
           <span class="venue-switch"><span class="venue-knob"></span></span>
         </button>
         <button class="venue-toggle display-toggle${showChinese ? " active" : ""}" id="chinese-toggle" aria-pressed="${showChinese ? "true" : "false"}" aria-label="切換繁中翻譯：目前${showChinese ? "顯示" : "隱藏"}">
-          <span class="venue-label venue-label-desktop">中文</span>
-          <span class="venue-label venue-label-mobile" aria-hidden="true">中</span>
-          <span class="venue-switch"><span class="venue-knob"></span></span>
-        </button>
-        <button class="venue-toggle display-toggle karaoke-toggle${karaokeEnabled ? " active" : ""}" id="karaoke-btn" aria-pressed="${karaokeEnabled ? "true" : "false"}" aria-label="切換逐字卡拉OK高亮：目前${karaokeEnabled ? "開啟" : "關閉"}">
-          <span class="venue-label venue-label-desktop">卡拉OK</span>
-          <span class="venue-label venue-label-mobile" aria-hidden="true">卡拉</span>
-          <span class="venue-switch"><span class="venue-knob"></span></span>
-        </button>
-        <button class="venue-toggle autoscroll-toggle${autoScrollEnabled ? " active" : ""}" id="autoscroll-btn" aria-label="開啟／關閉自動捲動">
-          <span class="venue-label venue-label-desktop">自動捲動</span>
-          <span class="venue-label venue-label-mobile" aria-hidden="true">同步</span>
+          <span class="venue-label">中文</span>
           <span class="venue-switch"><span class="venue-knob"></span></span>
         </button>
       </div>
+
+      <dialog class="song-settings" id="song-settings" aria-labelledby="song-settings-title">
+        <div class="song-settings-head">
+          <h2 id="song-settings-title">顯示與播放設定</h2>
+          <button type="button" class="song-settings-close" id="settings-close" aria-label="關閉設定">${CLOSE_SVG}</button>
+        </div>
+        <div class="song-settings-body">
+          <div class="settings-row"><span>主題</span><div class="settings-theme"><span data-theme-value>${currentTheme === "dark" ? "深色" : "淺色"}</span>${themeToggleHtml()}</div></div>
+          <div class="settings-row">
+            <label for="playback-rate">播放速度</label>
+            <select id="playback-rate" aria-describedby="playback-rate-note">
+              ${PLAYBACK_RATE_OPTIONS.map(rate => `<option value="${rate}">${formatPlaybackRate(rate)}</option>`).join("")}
+            </select>
+          </div>
+          <p class="settings-note" id="playback-rate-note">可選 x0.25～x2；不支援的速度會停用，以影片實際支援為準。</p>
+          <div class="settings-row">
+            <label for="lyric-size">歌詞字級</label>
+            <select id="lyric-size" aria-describedby="lyric-size-note">
+              ${LYRIC_SIZE_OPTIONS.map(option => `<option value="${option.value}">${option.label}</option>`).join("")}
+            </select>
+          </div>
+          <p class="settings-note" id="lyric-size-note">同步調整原文、假名、羅馬拼音與中文；設定會自動保存。</p>
+        <button class="venue-toggle reading-toggle settings-row" id="reading-btn" aria-pressed="${readingMode !== "kana" ? "true" : "false"}" aria-label="切換日文讀音：目前顯示${readingModeLabel()}">
+          <span class="venue-label">日文讀音</span>
+          <span class="reading-value reading-value-desktop" id="reading-value">${readingModeLabel()}</span>
+          <span class="reading-value reading-value-mobile" id="reading-value-mobile" aria-hidden="true">${readingModeShortLabel()}</span>
+        </button>
+        <button class="venue-toggle display-toggle karaoke-toggle settings-row${karaokeEnabled ? " active" : ""}" id="karaoke-btn" aria-pressed="${karaokeEnabled ? "true" : "false"}" aria-label="切換逐字卡拉OK高亮：目前${karaokeEnabled ? "開啟" : "關閉"}">
+          <span class="venue-label venue-label-desktop">卡拉 OK 高亮</span>
+          <span class="venue-label venue-label-mobile" aria-hidden="true">卡拉</span>
+          <span class="venue-switch"><span class="venue-knob"></span></span>
+        </button>
+        <button class="venue-toggle autoscroll-toggle settings-row${autoScrollEnabled ? " active" : ""}" id="autoscroll-btn" aria-pressed="${autoScrollEnabled ? "true" : "false"}" aria-label="開啟／關閉自動捲動">
+          <span class="venue-label venue-label-desktop">歌詞自動捲動</span>
+          <span class="venue-label venue-label-mobile" aria-hidden="true">同步</span>
+          <span class="venue-switch"><span class="venue-knob"></span></span>
+        </button>
+        </div>
+      </dialog>
 
       <div class="song-sheet" id="song-sheet" aria-hidden="true" inert>
         <div class="song-sheet-backdrop" data-close-sheet></div>
@@ -1383,6 +1412,28 @@ function buildSongShell(){
       </div>
     </div>
   `;
+
+  const settings = document.getElementById("song-settings");
+  document.getElementById("settings-btn").addEventListener("click", ()=>settings.showModal());
+  document.getElementById("settings-close").addEventListener("click", ()=>settings.close());
+  settings.addEventListener("close", ()=>{
+    if (isSongViewActive()) document.getElementById("settings-btn").focus();
+  });
+  settings.addEventListener("keydown", event=>{
+    if (event.key !== "Tab") return;
+    const controls = [...settings.querySelectorAll("button, select")].filter(control => !control.disabled && control.getClientRects().length);
+    const first = controls[0], last = controls.at(-1);
+    if (event.shiftKey && document.activeElement === first){ event.preventDefault(); last?.focus(); }
+    else if (!event.shiftKey && document.activeElement === last){ event.preventDefault(); first?.focus(); }
+  });
+  settings.addEventListener("click", event=>{
+    if (event.target !== settings) return;
+    const rect = settings.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) settings.close();
+  });
+  document.getElementById("lyric-size").addEventListener("change", event=>setLyricSize(event.currentTarget.value));
+  updateLyricSizeUi();
+  applyTheme(currentTheme);
 
   const karaokeSourcePopover = document.getElementById("karaoke-source-popover");
   let karaokeSourceCloseTimer = null;
@@ -1546,7 +1597,9 @@ function buildSongShell(){
 
   document.getElementById("autoscroll-btn").addEventListener("click", (e)=>{
     autoScrollEnabled = !autoScrollEnabled;
+    store("yonezu-autoscroll", autoScrollEnabled ? "1" : "0");
     e.currentTarget.classList.toggle("active", autoScrollEnabled);
+    e.currentTarget.setAttribute("aria-pressed", String(autoScrollEnabled));
     if (autoScrollEnabled) updateLyricsSync(true);   // 켜는 즉시 현재 위치로 이동
   });
 
@@ -1554,6 +1607,7 @@ function buildSongShell(){
   if (songKeyHandler) document.removeEventListener("keydown", songKeyHandler);
   songKeyHandler = (e)=>{
     if (!isSongViewActive()) return;                      // 다른 화면이면 무시
+    if (document.getElementById("song-settings")?.open) return;
     const sheet = document.getElementById("song-sheet");
     if (e.key === "Escape" && sheet.classList.contains("open")){ e.preventDefault(); closeSongSheet(); return; }
     if (sheet.classList.contains("open")){
@@ -1567,7 +1621,7 @@ function buildSongShell(){
       return;
     }
     const tag = (e.target && e.target.tagName || "").toLowerCase();
-    if (tag === "input" || tag === "textarea") return;
+    if (tag === "input" || tag === "textarea" || tag === "select") return;
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
     // 떼창만 듣기 중에는 구간 이동으로 (화면의 ‹ › 와 같은 동작)
     if (e.key === "ArrowLeft"){  e.preventDefault(); chantOnly ? skipPart(-1) : document.getElementById("prev-song").click(); }
@@ -1940,6 +1994,7 @@ function renderSong(song){
   updateReadingUi();                      // 假名／羅馬拼音顯示狀態
   updateLyricDisplayUi();                 // 日文／繁中顯示狀態
   updateKaraokeUi();                      // 逐字 Karaoke 高亮狀態
+  updateLyricSizeUi();
   updateLyricsPadding();                 // 첫 소절도 가운데 오도록 여백 계산
   observeLyricLines();                   // 보이는 줄의 아이콘만 움직이게
   requestWakeLock();                     // 가사 보는 동안 화면이 꺼지지 않게
@@ -2020,6 +2075,27 @@ function applyVenueMode(){
   // 글자 크기가 달라지므로 가운데 기준을 다시 잡고 현재 소절로 맞춘다
   updateLyricsPadding();
   updateLyricsSync(true);
+}
+
+function lyricSizeOption(){
+  return LYRIC_SIZE_OPTIONS.find(option => option.value === lyricSize) || LYRIC_SIZE_OPTIONS[1];
+}
+
+function updateLyricSizeUi(){
+  const option = lyricSizeOption();
+  document.getElementById("song-page")?.style.setProperty("--lyric-scale", String(option.scale));
+  const select = document.getElementById("lyric-size");
+  if (select) select.value = option.value;
+  updateDocumentPip();
+}
+
+function setLyricSize(value){
+  if (!LYRIC_SIZE_OPTIONS.some(option => option.value === value)) return;
+  lyricSize = value;
+  store(LYRIC_SIZE_STORAGE_KEY, lyricSize);
+  updateLyricSizeUi();
+  updateLyricsPadding();
+  if (autoScrollEnabled) updateLyricsSync(true);
 }
 
 function songReadingsLoaded(song = currentSong){
@@ -2155,6 +2231,8 @@ window.addEventListener("offline", ()=>{ if (songShellBuilt) applyVenueMode(); }
 /* 곡 화면을 벗어날 때 — 플레이어는 부수지 않고 일시정지만 한다
    (iframe 을 없앴다 다시 만들면 모바일에서 소리 권한이 초기화됨) */
 function leaveSongView(){
+  const settings = document.getElementById("song-settings");
+  if (settings?.open) settings.close();
   ++songRenderToken;
   stopSyncTimer();
   stopActiveGuard();
@@ -2834,6 +2912,7 @@ function buildDocumentPipViewModel(activeIdx = lastActiveIdx){
     showJapanese,
     showChinese,
     readingMode,
+    lyricScale: lyricSizeOption().scale,
     karaokeEnabled,
     iconBeatDuration: beatDuration,
     status: !songCapabilities(currentSong).hasOriginal && songCapabilities(currentSong).hasTranslation ? "目前提供照片中文閱讀，原文與同步時間待補。"

@@ -57,7 +57,10 @@ function getModule(url){
   const key = url.href;
   if (modules.has(key)) return modules.get(key);
   let module;
-  if (url.search === "?inline" || url.search === "?raw"){
+  if (url.pathname.endsWith(".json")){
+    const data = JSON.parse(fs.readFileSync(fileURLToPath(url), "utf8"));
+    module = new vm.SyntheticModule(["default"], function(){ this.setExport("default", data); }, { context, identifier: key });
+  } else if (url.search === "?inline" || url.search === "?raw"){
     const text = fs.readFileSync(fileURLToPath(new URL(url.pathname, url)), "utf8");
     module = new vm.SyntheticModule(["default"], function(){ this.setExport("default", text); }, { context, identifier: key });
   } else {

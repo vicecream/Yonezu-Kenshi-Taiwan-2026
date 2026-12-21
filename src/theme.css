@@ -341,7 +341,7 @@ button{touch-action:manipulation;}
   box-shadow:inset 2px 0 0 var(--gold);
 }
 .lyrics-list:has(.lyric-line.active) .lyric-line:not(.active){
-  opacity:.5;
+  opacity:1;
   transition:opacity .18s ease;
 }
 .lyrics-list:has(.lyric-line.active) .lyric-line:not(.active):is(:hover,:focus-visible){
@@ -652,7 +652,7 @@ button{touch-action:manipulation;}
 .song-page .song-sheet-item.current{background:var(--ui-hover);box-shadow:none;}
 .song-page .song-sheet-grip{background:var(--ui-line);}
 :root[data-theme="light"] .song-page .song-sheet-panel{background:var(--ui-surface);}
-:root[data-theme="light"] .lyrics-list:has(.lyric-line.active) .lyric-line:not(.active){opacity:.62;}
+:root[data-theme="light"] .lyrics-list:has(.lyric-line.active) .lyric-line:not(.active){opacity:1;}
 
 .app-banner{
   border:0;
@@ -841,8 +841,8 @@ button{touch-action:manipulation;}
       같았다. 왼쪽 금색 띠를 다시 붙여 한눈에 구분되게 한다. */
 @media (hover: none){
   .lyric-line:hover{background:none;}
-  .lyrics-list:has(.lyric-line.active) .lyric-line:not(.active):hover{opacity:.5;}
-  :root[data-theme="light"] .lyrics-list:has(.lyric-line.active) .lyric-line:not(.active):hover{opacity:.62;}
+  .lyrics-list:has(.lyric-line.active) .lyric-line:not(.active):hover{opacity:1;}
+  :root[data-theme="light"] .lyrics-list:has(.lyric-line.active) .lyric-line:not(.active):hover{opacity:1;}
 }
 .lyrics-list .lyric-line.active,
 .song-page .lyrics-list .lyric-line.active{
@@ -857,8 +857,8 @@ button{touch-action:manipulation;}
   background-color:rgba(29,29,31,.055);
 }
 /* 재생 중이 아닌 줄은 확실히 흐리게 — 한 줄만 도드라지도록 */
-.lyrics-list:has(.lyric-line.active) .lyric-line:not(.active){opacity:.45;}
-:root[data-theme="light"] .lyrics-list:has(.lyric-line.active) .lyric-line:not(.active){opacity:.55;}
+.lyrics-list:has(.lyric-line.active) .lyric-line:not(.active){opacity:1;}
+:root[data-theme="light"] .lyrics-list:has(.lyric-line.active) .lyric-line:not(.active){opacity:1;}
 
 /* 화면 판 번호 — 아주 작게, 눈에 거슬리지 않게 */
 .credits .build{font-variant-numeric:tabular-nums;}
@@ -1020,11 +1020,11 @@ button{touch-action:manipulation;}
 
   .song-page .lyric-jp,
   .song-page .lyric-romaji{
-    font-size:12px;
+    font-size:calc(12px * var(--lyric-scale, 1));
   }
 
   .song-page .lyric-zh{
-    font-size:15px;
+    font-size:calc(15px * var(--lyric-scale, 1));
   }
 
   /* 控制列固定留在最底部；項目太多時可左右滑動，不會折成第二排。 */
@@ -1180,6 +1180,79 @@ button.info-book-link { font:inherit;cursor:pointer; }
   .home-update{column-gap:8px;padding-inline:12px;}
   .home-update h2{font-size:12px;}
   .home-update > a.announcement-source{font-size:11.5px;}
+}
+
+/* 原生對話框提供焦點限制、Escape 關閉及背景隔離。 */
+.song-settings{
+  width:min(480px, calc(100vw - 24px));
+  max-height:calc(100dvh - 32px);
+  margin:auto;
+  padding:0;
+  border:1px solid var(--ui-line);
+  border-radius:16px;
+  background:var(--ui-surface);
+  color:var(--ui-text);
+  font-family:var(--font-tw-sans);
+  font-size:16px;
+  overflow:auto;
+  overscroll-behavior:contain;
+  color-scheme:light;
+}
+[data-theme="dark"] .song-settings{color-scheme:dark;}
+.song-settings::backdrop{background:rgba(0,0,0,.6);}
+.song-settings-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:12px 16px;
+  border-bottom:1px solid var(--ui-line);
+}
+.song-settings-head h2{margin:0;font-size:18px;}
+.song-settings-close{
+  display:grid;place-items:center;
+  width:44px;height:44px;
+  border:0;border-radius:50%;
+  background:var(--ui-hover);color:inherit;
+}
+.song-settings-close svg{width:20px;height:20px;}
+.song-settings-body{padding:0 16px 16px;}
+.song-settings .settings-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  width:100%;min-height:60px;
+  margin:0;padding:8px 0;
+  border:0;border-bottom:1px solid var(--ui-line);
+  border-radius:0;
+  background:transparent;color:inherit;
+  font-size:16px;
+  text-align:left;
+}
+.song-settings .settings-row[hidden]{display:none;}
+.song-settings .venue-label,.song-settings .reading-value{font-size:16px;}
+.song-settings .venue-label-desktop,.song-settings .reading-value-desktop{display:inline;}
+.song-settings .venue-label-mobile,.song-settings .reading-value-mobile{display:none;}
+.song-settings select{
+  width:116px;min-height:44px;
+  padding:8px 12px;
+  border:1px solid var(--ui-line);border-radius:8px;
+  background:var(--ui-bg);color:var(--ui-text);
+  font:inherit;
+}
+.song-settings :is(button,select):focus-visible{outline:2px solid var(--ui-accent);outline-offset:2px;}
+.song-settings .settings-note{margin:8px 0;color:var(--ui-muted);font-size:13px;line-height:1.6;}
+.song-settings .settings-theme{display:flex;align-items:center;gap:12px;}
+.song-settings .theme-toggle{width:44px;height:44px;min-width:44px;min-height:44px;}
+body:has(#song-view:not(.offstage)) .app-banner{bottom:calc(64px + env(safe-area-inset-bottom, 0px));}
+.song-page .settings-toggle{min-height:44px;min-width:60px;order:1;}
+.song-page .player-controls > :is(button,label){flex-shrink:0;min-height:44px;min-width:44px;}
+@media (max-width:899px){
+  .song-page .player-controls{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;overscroll-behavior-x:contain;}
+  .song-page .player-controls .venue-switch{display:none;}
+  .song-page .player-controls .venue-toggle{min-width:48px;min-height:44px;justify-content:center;}
+  .song-page .player-controls .settings-toggle{margin-left:auto;min-width:60px;position:sticky;right:0;background:var(--ui-raised);}
 }
 @media (max-width:340px){
   .home-update{grid-template-columns:minmax(0,1fr);padding-top:12px;}

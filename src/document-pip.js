@@ -157,6 +157,7 @@ export function createDocumentPip({
     const theme = model.theme === "light" ? "light" : "dark";
     documentRef.documentElement.dataset.theme = theme;
     root.dataset.theme = theme;
+    root.style.setProperty("--lyric-scale", String(Number(model.lyricScale) || 1));
     root.classList.toggle("reading-both", model.readingMode === "both");
     root.classList.toggle("hide-japanese", !showJapanese);
     root.classList.toggle("hide-chinese", !showChinese);
