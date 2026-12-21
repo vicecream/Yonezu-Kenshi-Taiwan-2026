@@ -2,7 +2,7 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
-## v3.3.3（尚未發佈）
+## [**v3.3.3**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/1b761d4279dd3d410bb033715696b52d4d7f9f6b)
 
 2026-12-21 補齊〈春が灯り〉繁中翻譯，採 PATCH 升版。
 
