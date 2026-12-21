@@ -2,6 +2,14 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
+## v3.3.0
+
+2026-12-21 新增歌詞字級與整合播放設定，採 MINOR 升版。
+
+- [PR #11](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/11)：新增小／標準／大／特大／超大五種歌詞字級，同步縮放日文、假名、羅馬拼音、中文及 PiP 字幕；播放速度集中至設定，提供 x0.25～x2、每 0.25 一級，依影片支援停用不可用速度並同步實際播放值。
+- [PR #11](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/11)：主題、讀音、高亮及自動捲動集中於可用鍵盤操作的設定對話框，保存偏好並於關閉後回復焦點；手機底部改為單列常用控制，未唱到的歌詞維持可讀亮度，離線通知不再遮住操作按鈕。
+- [PR #11](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/11)：補上 127 項設定與字級瀏覽器檢查、PiP 與離線操作驗證及介面截圖，並通過既有 26 首播放器與 Service Worker 回歸；倍速以受控 YouTube API 驗證，不宣稱實際音訊聽校。
+
 ## [**v3.2.1**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/7a391d6d2cc1a7233d4031b752c26174849085c4)
 
 2026-12-18 卡拉 OK 讀音填色與文字顯示修正，採 PATCH 升版。
