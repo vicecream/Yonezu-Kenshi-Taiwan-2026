@@ -64,11 +64,33 @@ export function wordSegments(line) {
   if (cursor < line.text.length) segments.push({ text: line.text.slice(cursor), wordIndex: null });
   return segments;
 }
+// JANE DOE #9 prints the entire answering vocal after the lead. Locate it
+// by text so regrouping syllables does not move the voice boundary.
+function answerStart(line) {
+  if (line.lineId !== "JaneDoe:8:113.62") return -1;
+  const segments = wordSegments(line);
+  const opening = segments?.findIndex(part => part.wordIndex === null && part.text.includes("("));
+  return opening >= 0 ? segments[opening + 1]?.wordIndex ?? -1 : -1;
+}
+
+// Parenthesized responses in these lines alternate with the lead.
+// Never shorten either voice or bridge a pause across a voice change.
+function voiceBoundaries(line) {
+  if (!/^Yumeutsutsu:(12|16|29|33):/.test(line.lineId)) return new Set([answerStart(line)]);
+  const boundaries = new Set();
+  let nextIndex = 0;
+  for (const part of wordSegments(line) || []) {
+    if (part.wordIndex !== null) nextIndex = part.wordIndex + 1;
+    else if (/[\uFF08\uFF09]/.test(part.text)) boundaries.add(nextIndex);
+  }
+  return boundaries;
+}
 // Playback may hold a completed word through a gap; measured times stay unchanged.
 export function wordPlayback(line, time, { bridgeGaps = true } = {}) {
+  const boundaries = voiceBoundaries(line);
   const inLine = isTime(time) && isTime(line.start) && isTime(line.end) && time >= line.start && time < line.end;
   return line.words.map((word, index) => {
-    const next = line.words[index + 1];
+    const next = boundaries.has(index + 1) ? null : line.words[index + 1];
     const timed = isTime(word.start) && isTime(word.end) && word.end > word.start;
     const nextStart = isTime(next?.start) ? next.start : null;
     const end = nextStart !== null && (bridgeGaps || nextStart < word.end) ? nextStart : word.end;
@@ -81,8 +103,10 @@ export function wordPlayback(line, time, { bridgeGaps = true } = {}) {
 export function connectWordBoundaries(line) {
   if (lineIssues(line, null, null, "word").length || !wordSegments(line)) throw new Error("請先補齊本句有效且完整的字詞時間。");
   const words = structuredClone(line.words);
+  const boundaries = voiceBoundaries(line);
   let changed = 0;
   for (let index = 0; index < words.length - 1; index++) {
+    if (boundaries.has(index + 1)) continue;
     const word = words[index], next = words[index + 1];
     if (next.start <= word.start) throw new Error("相鄰字詞起點相同，無法自動銜接；請先依實聽調整起點。");
     if (word.end !== next.start) { word.end = next.start; changed++; }
@@ -116,7 +140,9 @@ export function lineIssues(line, previous, next, level = "line") {
   if (level === "word") {
     if (!line.words.length || plain(line.words.map(word => word.text).join("")) !== plain(line.text)) issues.push("字詞未完整對應原文");
     let last = -Infinity;
-    for (const word of line.words) {
+    const answer = answerStart(line);
+    for (const [index, word] of line.words.entries()) {
+      if (index === answer) last = -Infinity;
       if (!isTime(word.start) || !isTime(word.end)) { issues.push("字詞時間待補"); break; }
       if (word.end <= word.start || word.start < last) { issues.push("字詞起訖或順序有誤"); break; }
       if (isTime(line.start) && isTime(line.end) && (word.start < line.start || word.end > line.end)) { issues.push("字詞超出本句起訖"); break; }

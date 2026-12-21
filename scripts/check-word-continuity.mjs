@@ -10,6 +10,34 @@ const line = { text: "まるでこの", start: 14.83, end: 19,
     { text: "こ", reading: "こ", start: 17.433, end: 17.453 },
     { text: "の", reading: "の", start: 17.953, end: 18.353 },
   ], review: { status: "passed", level: "word", note: "Keep this note" } };
+const duet = { lineId: "JaneDoe:8:113.62", text: "AB (CD)", start: 1, end: 6,
+  words: [{ text: "A", start: 1, end: 2 }, { text: "B", start: 3, end: 5 },
+    { text: "C", start: 2, end: 4 }, { text: "D", start: 4, end: 6 }],
+  review: { status: "pending", note: "" } };
+assert.deepEqual(lineIssues(duet, null, null, "word"), []);
+for (const bridgeGaps of [true, false]) {
+  const active = time => wordPlayback(duet, time, { bridgeGaps }).map(state => state.current);
+  assert.deepEqual(active(3.5), [false, true, true, false]);
+  assert.deepEqual(active(5), [false, false, false, true]);
+}
+assert.equal(connectWordBoundaries(duet), 1);
+assert.equal(duet.words[1].end, 5);
+duet.words[3].start = 1.5;
+assert.ok(lineIssues(duet, null, null, "word").length);
+
+// A response may begin before the lead ends and continue into the next phrase.
+for (const index of [12, 16, 29, 33]) {
+  const echo = { lineId: `Yumeutsutsu:${index}:0`, text: "A\uFF08B\uFF09C", start: 0, end: 4,
+    words: [{ text: "A", start: 0, end: 2 }, { text: "B", start: 1, end: 3 },
+      { text: "C", start: 2, end: 4 }] };
+  for (const bridgeGaps of [true, false]) {
+    const active = time => wordPlayback(echo, time, { bridgeGaps }).map(state => state.current);
+    assert.deepEqual(active(1.5), [true, true, false]);
+    assert.deepEqual(active(2.5), [false, true, true]);
+  }
+  assert.equal(connectWordBoundaries(echo), 0);
+}
+
 const before = structuredClone(line);
 const current = (time, options) => wordPlayback(line, time, options).findIndex(state => state.current);
 assert.equal(current(15.7), -1, "Never highlight before the first measured onset");

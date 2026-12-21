@@ -1,5 +1,5 @@
 {
-  "revision": "10c97454-a38a-43e9-9d62-4658d5ccd5cd",
+  "revision": "c7670fd0-a5ec-4eba-b54c-d2552cb277a5",
   "draft": {
     "format": "yonezu-timing-review-v1",
     "songId": "CranberryAndPancake",
@@ -73,90 +73,123 @@
           }
         ],
         "start": 0.44,
-        "end": 3.94,
+        "end": 4.34,
         "words": [
           {
             "text": "不意",
             "reading": "ふい",
-            "start": null,
-            "end": null
+            "start": 0.44,
+            "end": 1.4,
+            "score": 0.4974
           },
           {
             "text": "に",
             "reading": "に",
-            "start": null,
-            "end": null
+            "start": 1.4,
+            "end": 1.7,
+            "score": 0.991
           },
           {
             "text": "見",
             "reading": "み",
-            "start": null,
-            "end": null
+            "start": 1.7,
+            "end": 1.8,
+            "score": 0.1339
           },
           {
             "text": "か",
             "reading": "か",
-            "start": null,
-            "end": null
+            "start": 1.8,
+            "end": 2.04,
+            "score": 0.8291
           },
           {
             "text": "け",
             "reading": "け",
-            "start": null,
-            "end": null
+            "start": 2.04,
+            "end": 2.18,
+            "score": 0.9995
           },
           {
             "text": "た",
             "reading": "た",
-            "start": null,
-            "end": null
+            "start": 2.18,
+            "end": 2.44,
+            "score": 0.998
           },
           {
             "text": "ブ",
             "reading": "ブ",
-            "start": null,
-            "end": null
+            "start": 2.44,
+            "end": 2.7,
+            "score": 0.015
           },
           {
             "text": "ロ",
             "reading": "ロ",
-            "start": null,
-            "end": null
+            "start": 2.7,
+            "end": 2.84,
+            "score": 0.798
           },
           {
             "text": "ン",
             "reading": "ン",
-            "start": null,
-            "end": null
+            "start": 2.84,
+            "end": 2.98,
+            "score": 0.3569
           },
           {
             "text": "ズ",
             "reading": "ズ",
-            "start": null,
-            "end": null
+            "start": 2.98,
+            "end": 3.08,
+            "score": 0.8461
           },
           {
             "text": "の",
             "reading": "の",
-            "start": null,
-            "end": null
+            "start": 3.08,
+            "end": 3.46,
+            "score": 0.9847
           },
           {
             "text": "女神",
             "reading": "めがみ",
-            "start": null,
-            "end": null
+            "start": 3.46,
+            "end": 4,
+            "score": 0.9564
           },
           {
             "text": "の",
             "reading": "の",
-            "start": null,
-            "end": null
+            "start": 4,
+            "end": 4.24,
+            "score": 0.0328
           }
         ],
         "review": {
           "status": "pending",
           "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "line-realign-9aRAW3",
+          "generatedAt": "2026-12-19T09:28:07.822Z",
+          "rangeStart": 0.44,
+          "rangeEnd": 4.34,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
         }
       },
       {
@@ -215,78 +248,78 @@
             "reading": "う"
           }
         ],
-        "start": 3.94,
-        "end": 7.72,
+        "start": 4.34,
+        "end": 8.12,
         "words": [
           {
             "text": "お",
             "reading": "お",
-            "start": 3.94,
-            "end": 4.76,
-            "score": 0.0006
+            "start": 4.34,
+            "end": 4.8,
+            "score": 0.0012
           },
           {
             "text": "臍",
             "reading": "へそ",
-            "start": 4.76,
-            "end": 5.12,
-            "score": 0.0012
+            "start": 4.8,
+            "end": 5.16,
+            "score": 0.0025
           },
           {
             "text": "に",
             "reading": "に",
-            "start": 5.12,
-            "end": 5.5,
-            "score": 0.4617
+            "start": 5.16,
+            "end": 5.62,
+            "score": 0.7228
           },
           {
             "text": "煙草",
             "reading": "たばこ",
-            "start": 5.5,
-            "end": 6.12,
-            "score": 0.6269
+            "start": 5.62,
+            "end": 6.14,
+            "score": 0.6619
           },
           {
             "text": "擦",
             "reading": "す",
-            "start": 6.12,
-            "end": 6.4,
-            "score": 0.5136
+            "start": 6.14,
+            "end": 6.5,
+            "score": 0.5427
           },
           {
             "text": "り",
             "reading": "り",
-            "start": 6.4,
-            "end": 6.62,
-            "score": 0.9937
+            "start": 6.5,
+            "end": 6.64,
+            "score": 0.9962
           },
           {
             "text": "付",
             "reading": "つ",
-            "start": 6.62,
+            "start": 6.64,
             "end": 6.92,
-            "score": 0.2207
+            "score": 0.2654
           },
           {
             "text": "けて",
             "reading": "けて",
             "start": 6.92,
             "end": 7.3,
-            "score": 0.9769
+            "score": 0.9924
           },
           {
             "text": "笑",
             "reading": "わら",
             "start": 7.3,
-            "end": 7.64,
-            "score": 0.8744
+            "end": 7.72,
+            "score": 0.8859
           },
           {
             "text": "う",
             "reading": "う",
-            "start": 7.64,
-            "end": 7.7,
-            "score": 0.8769
+            "start": 7.72,
+            "end": 8.04,
+            "score": 0.9886
           }
         ],
         "review": {
@@ -299,10 +332,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.610Z",
-          "rangeStart": 3.94,
-          "rangeEnd": 7.72,
+          "runId": "line-realign-3nW63r",
+          "generatedAt": "2026-12-19T09:28:32.483Z",
+          "rangeStart": 4.34,
+          "rangeEnd": 8.12,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -366,71 +399,71 @@
             "reading": "る"
           }
         ],
-        "start": 7.72,
-        "end": 11.97,
+        "start": 8.12,
+        "end": 12.37,
         "words": [
           {
             "text": "思",
             "reading": "おも",
-            "start": 7.72,
-            "end": 8.78,
-            "score": 0.0009
+            "start": 8.12,
+            "end": 8.8,
+            "score": 0.0023
           },
           {
             "text": "い",
             "reading": "い",
-            "start": 8.78,
-            "end": 9.08,
-            "score": 0.9988
+            "start": 8.8,
+            "end": 9.02,
+            "score": 0.9985
           },
           {
             "text": "返",
             "reading": "かえ",
-            "start": 9.08,
-            "end": 9.42,
-            "score": 0.9793
+            "start": 9.02,
+            "end": 9.48,
+            "score": 0.9739
           },
           {
             "text": "せ",
             "reading": "せ",
-            "start": 9.42,
+            "start": 9.48,
             "end": 9.62,
-            "score": 0.9951
+            "score": 0.9928
           },
           {
             "text": "ば",
             "reading": "ば",
             "start": 9.62,
             "end": 9.88,
-            "score": 0.9994
+            "score": 0.9995
           },
           {
             "text": "馬鹿",
             "reading": "ばか",
             "start": 9.88,
-            "end": 10.78,
-            "score": 0.4581
+            "end": 10.74,
+            "score": 0.4532
           },
           {
             "text": "げ",
             "reading": "げ",
-            "start": 10.78,
-            "end": 11.4,
-            "score": 0.9434
+            "start": 10.74,
+            "end": 11.42,
+            "score": 0.9184
           },
           {
             "text": "て",
             "reading": "て",
-            "start": 11.4,
+            "start": 11.42,
             "end": 11.82,
-            "score": 0.964
+            "score": 0.9793
           },
           {
             "text": "いる",
             "reading": "いる",
             "start": 11.82,
-            "end": 11.94,
-            "score": 0.0434
+            "end": 12.16,
+            "score": 0.0502
           }
         ],
         "review": {
@@ -443,10 +476,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.610Z",
-          "rangeStart": 7.72,
-          "rangeEnd": 11.97,
+          "runId": "line-realign-PVdxlQ",
+          "generatedAt": "2026-12-19T09:29:12.307Z",
+          "rangeStart": 8.12,
+          "rangeEnd": 12.37,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -490,48 +523,52 @@
             "reading": "まいにち"
           }
         ],
-        "start": 11.97,
-        "end": 15.28,
+        "start": 12.37,
+        "end": 15.48,
         "words": [
           {
             "text": "大体",
             "reading": "だいたい",
-            "start": 11.97,
-            "end": 13.05,
-            "score": 0.2421
+            "start": 12.37,
+            "end": 13.15,
+            "score": 0.4188
           },
           {
             "text": "そんな",
             "reading": "そんな",
-            "start": 13.05,
-            "end": 13.21,
-            "score": 0.9583
+            "start": 13.15,
+            "end": 13.55,
+            "score": 0.9443
           },
           {
             "text": "毎日",
             "reading": "まいにち",
-            "start": 13.21,
-            "end": 14.39,
-            "score": 0.9967
+            "start": 13.55,
+            "end": 15.48,
+            "score": 0.8123
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "CHI/1120",
+          "reviewedAt": "2026-12-19T10:16:14.422Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[12.37,15.48,[[\"大体\",12.37,13.15],[\"そんな\",13.15,13.55],[\"毎日\",13.55,15.48]]]"
         },
         "candidateFlags": [
-          "dynamic-heads-retry",
-          "silence-adjustment-disabled",
-          "zero-duration",
-          "low-model-score"
+          "low-model-score",
+          "repeated-occurrence-listen"
         ],
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
-          "backend": "whisper-dynamic",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:39:17.859Z",
-          "rangeStart": 11.97,
-          "rangeEnd": 15.28,
+          "backend": "whisper",
+          "runId": "line-realign-4IEIkq",
+          "generatedAt": "2026-12-19T09:30:00.602Z",
+          "rangeStart": 12.37,
+          "rangeEnd": 15.38,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -603,85 +640,123 @@
             "reading": "け"
           }
         ],
-        "start": 15.28,
-        "end": 18.8,
+        "start": 15.48,
+        "end": 19.2,
         "words": [
           {
             "text": "そ",
             "reading": "そ",
-            "start": null,
-            "end": null
+            "start": 15.48,
+            "end": 15.98,
+            "score": 0.001
           },
           {
             "text": "の",
             "reading": "の",
-            "start": null,
-            "end": null
+            "start": 15.98,
+            "end": 16.26,
+            "score": 0.9981
           },
           {
             "text": "日",
             "reading": "ひ",
-            "start": null,
-            "end": null
+            "start": 16.26,
+            "end": 16.46,
+            "score": 0.9861
           },
           {
             "text": "限",
             "reading": "かぎ",
-            "start": null,
-            "end": null
+            "start": 16.46,
+            "end": 16.84,
+            "score": 0.9228
           },
           {
             "text": "り",
             "reading": "り",
-            "start": null,
-            "end": null
+            "start": 16.84,
+            "end": 17.18,
+            "score": 0.9993
           },
           {
             "text": "の",
             "reading": "の",
-            "start": null,
-            "end": null
+            "start": 17.18,
+            "end": 17.44,
+            "score": 0.9801
           },
           {
             "text": "甘",
             "reading": "あま",
-            "start": null,
-            "end": null
+            "start": 17.44,
+            "end": 17.9,
+            "score": 0.8824
           },
           {
             "text": "い",
             "reading": "い",
-            "start": null,
-            "end": null
+            "start": 17.9,
+            "end": 18.1,
+            "score": 0.896
           },
           {
             "text": "夜",
             "reading": "よる",
-            "start": null,
-            "end": null
+            "start": 18.1,
+            "end": 18.4,
+            "score": 0.9935
           },
           {
             "text": "を",
             "reading": "を",
-            "start": null,
-            "end": null
+            "start": 18.4,
+            "end": 18.76,
+            "score": 0.9974
           },
           {
             "text": "抜",
             "reading": "ぬ",
-            "start": null,
-            "end": null
+            "start": 18.76,
+            "end": 18.96,
+            "score": 0.8807
           },
           {
             "text": "け",
             "reading": "け",
-            "start": null,
-            "end": null
+            "start": 18.96,
+            "end": 19.12,
+            "score": 0.9915
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "CHI/1120",
+          "reviewedAt": "2026-12-19T10:16:24.985Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[15.48,19.2,[[\"そ\",15.48,15.98],[\"の\",15.98,16.26],[\"日\",16.26,16.46],[\"限\",16.46,16.84],[\"り\",16.84,17.18],[\"の\",17.18,17.44],[\"甘\",17.44,17.9],[\"い\",17.9,18.1],[\"夜\",18.1,18.4],[\"を\",18.4,18.76],[\"抜\",18.76,18.96],[\"け\",18.96,19.12]]]"
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "line-realign-Ff0ySl",
+          "generatedAt": "2026-12-19T10:17:07.747Z",
+          "rangeStart": 15.48,
+          "rangeEnd": 19.2,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
         }
       },
       {
@@ -764,115 +839,124 @@
             "reading": "ー"
           }
         ],
-        "start": 18.8,
-        "end": 22.54,
+        "start": 19.2,
+        "end": 22.94,
         "words": [
           {
             "text": "今",
             "reading": "いま",
-            "start": null,
-            "end": null
+            "start": 19.2,
+            "end": 19.82,
+            "score": 0.4872
           },
           {
-            "text": "じ",
-            "reading": "じ",
-            "start": null,
-            "end": null
-          },
-          {
-            "text": "ゃ",
-            "reading": "ゃ",
-            "start": null,
-            "end": null
+            "text": "じゃ",
+            "reading": "じゃ",
+            "start": 19.82,
+            "end": 20.08,
+            "score": 0.9862
           },
           {
             "text": "彷徨",
             "reading": "さまよ",
-            "start": null,
-            "end": null
+            "start": 20.08,
+            "end": 20.78,
+            "score": 0.9403
           },
           {
             "text": "う",
             "reading": "う",
-            "start": null,
-            "end": null
+            "start": 20.78,
+            "end": 21.04,
+            "score": 0.9976
           },
           {
             "text": "惨",
             "reading": "みじ",
-            "start": null,
-            "end": null
+            "start": 21.04,
+            "end": 21.5,
+            "score": 0.6289
           },
           {
             "text": "め",
             "reading": "め",
-            "start": null,
-            "end": null
+            "start": 21.5,
+            "end": 21.72,
+            "score": 0.9976
           },
           {
             "text": "な",
             "reading": "な",
-            "start": null,
-            "end": null
+            "start": 21.72,
+            "end": 21.94,
+            "score": 0.9678
           },
           {
-            "text": "ス",
-            "reading": "ス",
-            "start": null,
-            "end": null
-          },
-          {
-            "text": "ト",
-            "reading": "ト",
-            "start": null,
-            "end": null
+            "text": "スト",
+            "reading": "スト",
+            "start": 21.94,
+            "end": 22.26,
+            "score": 0.7085
           },
           {
             "text": "ー",
             "reading": "ー",
-            "start": null,
-            "end": null
+            "start": 22.26,
+            "end": 22.36,
+            "score": 0.9441
           },
           {
             "text": "リ",
             "reading": "リ",
-            "start": null,
-            "end": null
+            "start": 22.36,
+            "end": 22.52,
+            "score": 0.9703
           },
           {
             "text": "ー",
             "reading": "ー",
-            "start": null,
-            "end": null
+            "start": 22.52,
+            "end": 22.56,
+            "score": 0.9524
           },
           {
-            "text": "ラ",
-            "reading": "ラ",
-            "start": null,
-            "end": null
+            "text": "ライ",
+            "reading": "ライ",
+            "start": 22.56,
+            "end": 22.68,
+            "score": 0.9609
           },
           {
-            "text": "イ",
-            "reading": "イ",
-            "start": null,
-            "end": null
-          },
-          {
-            "text": "タ",
-            "reading": "タ",
-            "start": null,
-            "end": null
-          },
-          {
-            "text": "ー",
-            "reading": "ー",
-            "start": null,
-            "end": null
+            "text": "ター",
+            "reading": "ター",
+            "start": 22.68,
+            "end": 22.8,
+            "score": 0.0099
           }
         ],
         "review": {
           "status": "pending",
           "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "line-realign-ho4wNj",
+          "generatedAt": "2026-12-19T09:30:48.827Z",
+          "rangeStart": 19.2,
+          "rangeEnd": 22.94,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
         }
       },
       {
@@ -935,71 +1019,71 @@
             "reading": "う"
           }
         ],
-        "start": 22.54,
-        "end": 26.8,
+        "start": 22.94,
+        "end": 27.2,
         "words": [
           {
             "text": "誰",
             "reading": "だれ",
-            "start": 22.54,
-            "end": 23.48,
-            "score": 0.4914
+            "start": 22.94,
+            "end": 23.5,
+            "score": 0.4957
           },
           {
             "text": "か",
             "reading": "か",
-            "start": 23.48,
-            "end": 23.98,
-            "score": 0.9987
+            "start": 23.5,
+            "end": 23.84,
+            "score": 0.9966
           },
           {
             "text": "わ",
             "reading": "わ",
-            "start": 23.98,
-            "end": 24.08,
-            "score": 0.069
+            "start": 23.84,
+            "end": 24.1,
+            "score": 0.0656
           },
           {
             "text": "た",
             "reading": "た",
-            "start": 24.08,
-            "end": 24.28,
-            "score": 0.9963
+            "start": 24.1,
+            "end": 24.3,
+            "score": 0.9966
           },
           {
             "text": "し",
             "reading": "し",
-            "start": 24.28,
-            "end": 24.5,
-            "score": 0.9971
+            "start": 24.3,
+            "end": 24.52,
+            "score": 0.9969
           },
           {
             "text": "と",
             "reading": "と",
-            "start": 24.5,
-            "end": 25.14,
-            "score": 0.9923
+            "start": 24.52,
+            "end": 25.1,
+            "score": 0.9931
           },
           {
             "text": "踊",
             "reading": "おど",
-            "start": 25.14,
+            "start": 25.1,
             "end": 25.92,
-            "score": 0.9681
+            "score": 0.9707
           },
           {
             "text": "り",
             "reading": "り",
             "start": 25.92,
             "end": 26.26,
-            "score": 0.9994
+            "score": 0.9995
           },
           {
             "text": "ましょう",
             "reading": "ましょう",
             "start": 26.26,
-            "end": 26.78,
-            "score": 0.7566
+            "end": 27.12,
+            "score": 0.8498
           }
         ],
         "review": {
@@ -1012,10 +1096,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.610Z",
-          "rangeStart": 22.54,
-          "rangeEnd": 26.8,
+          "runId": "line-realign-3REW4l",
+          "generatedAt": "2026-12-19T09:31:45.191Z",
+          "rangeStart": 22.94,
+          "rangeEnd": 27.2,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -1083,71 +1167,71 @@
             "reading": "に"
           }
         ],
-        "start": 26.8,
-        "end": 29.97,
+        "start": 27.2,
+        "end": 30.17,
         "words": [
           {
             "text": "な",
             "reading": "な",
-            "start": 26.8,
-            "end": 27.58,
-            "score": 0.0003
+            "start": 27.2,
+            "end": 27.66,
+            "score": 0.0009
           },
           {
             "text": "ん",
             "reading": "ん",
-            "start": 27.58,
+            "start": 27.66,
             "end": 27.84,
-            "score": 0.9736
+            "score": 0.981
           },
           {
             "text": "て",
             "reading": "て",
             "start": 27.84,
-            "end": 27.98,
-            "score": 0.9923
+            "end": 28,
+            "score": 0.9935
           },
           {
             "text": "その",
             "reading": "その",
-            "start": 27.98,
-            "end": 28.18,
-            "score": 0.8262
+            "start": 28,
+            "end": 28.16,
+            "score": 0.8335
           },
           {
             "text": "気",
             "reading": "き",
-            "start": 28.18,
+            "start": 28.16,
             "end": 28.34,
-            "score": 0.982
+            "score": 0.9853
           },
           {
             "text": "も",
             "reading": "も",
             "start": 28.34,
             "end": 28.64,
-            "score": 0.9931
+            "score": 0.9953
           },
           {
             "text": "ない",
             "reading": "ない",
             "start": 28.64,
-            "end": 29.14,
-            "score": 0.9047
+            "end": 29.16,
+            "score": 0.8858
           },
           {
             "text": "の",
             "reading": "の",
-            "start": 29.14,
-            "end": 29.46,
-            "score": 0.9933
+            "start": 29.16,
+            "end": 29.44,
+            "score": 0.9947
           },
           {
             "text": "に",
             "reading": "に",
-            "start": 29.46,
-            "end": 29.8,
-            "score": 0.9963
+            "start": 29.44,
+            "end": 29.84,
+            "score": 0.9973
           }
         ],
         "review": {
@@ -1160,10 +1244,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.610Z",
-          "rangeStart": 26.8,
-          "rangeEnd": 29.97,
+          "runId": "line-realign-We6Qw3",
+          "generatedAt": "2026-12-19T09:32:15.565Z",
+          "rangeStart": 27.2,
+          "rangeEnd": 30.17,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -1227,68 +1311,68 @@
             "reading": "ク"
           }
         ],
-        "start": 29.97,
-        "end": 31.86,
+        "start": 30.17,
+        "end": 32.06,
         "words": [
           {
             "text": "ヒ",
             "reading": "ヒ",
-            "start": null,
-            "end": null
+            "start": 30.17,
+            "end": 30.359
           },
           {
             "text": "ッ",
             "reading": "ッ",
-            "start": null,
-            "end": null
+            "start": 30.359,
+            "end": 30.548
           },
           {
             "text": "ピ",
             "reading": "ピ",
-            "start": null,
-            "end": null
+            "start": 30.548,
+            "end": 30.737
           },
           {
             "text": "ヒ",
             "reading": "ヒ",
-            "start": null,
-            "end": null
+            "start": 30.737,
+            "end": 30.926
           },
           {
             "text": "ッ",
             "reading": "ッ",
-            "start": null,
-            "end": null
+            "start": 30.926,
+            "end": 31.115
           },
           {
             "text": "ピ",
             "reading": "ピ",
-            "start": null,
-            "end": null
+            "start": 31.115,
+            "end": 31.304
           },
           {
             "text": "シ",
             "reading": "シ",
-            "start": null,
-            "end": null
+            "start": 31.304,
+            "end": 31.493
           },
           {
             "text": "ェ",
             "reading": "ェ",
-            "start": null,
-            "end": null
+            "start": 31.493,
+            "end": 31.682
           },
           {
             "text": "イ",
             "reading": "イ",
-            "start": null,
-            "end": null
+            "start": 31.682,
+            "end": 31.871
           },
           {
             "text": "ク",
             "reading": "ク",
-            "start": null,
-            "end": null
+            "start": 31.871,
+            "end": 32.06
           }
         ],
         "review": {
@@ -1352,79 +1436,90 @@
             "reading": "で"
           }
         ],
-        "start": 31.86,
-        "end": 33.77,
+        "start": 32.06,
+        "end": 33.87,
         "words": [
           {
             "text": "ダ",
             "reading": "ダ",
-            "start": null,
-            "end": null
+            "start": 32.06,
+            "end": 32.34,
+            "score": 0.1559
           },
           {
-            "text": "ン",
-            "reading": "ン",
-            "start": null,
-            "end": null
-          },
-          {
-            "text": "デ",
-            "reading": "デ",
-            "start": null,
-            "end": null
+            "text": "ンデ",
+            "reading": "ンデ",
+            "start": 32.34,
+            "end": 32.86,
+            "score": 0.4891
           },
           {
             "text": "ィ",
             "reading": "ィ",
-            "start": null,
-            "end": null
+            "start": 32.86,
+            "end": 33.02,
+            "score": 0.0192
           },
           {
             "text": "ダ",
             "reading": "ダ",
-            "start": null,
-            "end": null
+            "start": 33.02,
+            "end": 33.04,
+            "score": 0.0853
           },
           {
-            "text": "ン",
-            "reading": "ン",
-            "start": null,
-            "end": null
-          },
-          {
-            "text": "デ",
-            "reading": "デ",
-            "start": null,
-            "end": null
+            "text": "ンデ",
+            "reading": "ンデ",
+            "start": 33.04,
+            "end": 33.56,
+            "score": 0.6942
           },
           {
             "text": "ィ",
             "reading": "ィ",
-            "start": null,
-            "end": null
+            "start": 33.56,
+            "end": 33.66,
+            "score": 0.1543
           },
           {
-            "text": "ド",
-            "reading": "ド",
-            "start": null,
-            "end": null
-          },
-          {
-            "text": "ン",
-            "reading": "ン",
-            "start": null,
-            "end": null
+            "text": "ドン",
+            "reading": "ドン",
+            "start": 33.66,
+            "end": 33.7,
+            "score": 0.014
           },
           {
             "text": "で",
             "reading": "で",
-            "start": null,
-            "end": null
+            "start": 33.7,
+            "end": 33.84,
+            "score": 0.1272
           }
         ],
         "review": {
           "status": "pending",
           "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "line-realign-cMG6ym",
+          "generatedAt": "2026-12-19T09:33:03.381Z",
+          "rangeStart": 32.06,
+          "rangeEnd": 33.87,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
         }
       },
       {
@@ -1503,92 +1598,92 @@
             "reading": "ね"
           }
         ],
-        "start": 33.77,
-        "end": 37.17,
+        "start": 33.87,
+        "end": 37.27,
         "words": [
           {
             "text": "ク",
             "reading": "ク",
-            "start": 33.77,
-            "end": 34.17,
-            "score": 0.0028
+            "start": 33.87,
+            "end": 34.15,
+            "score": 0.0016
           },
           {
             "text": "ラ",
             "reading": "ラ",
-            "start": 34.17,
+            "start": 34.15,
             "end": 34.53,
-            "score": 0.8472
+            "score": 0.8361
           },
           {
             "text": "ンベ",
             "reading": "ンベ",
             "start": 34.53,
             "end": 34.91,
-            "score": 0.7121
+            "score": 0.6775
           },
           {
             "text": "リ",
             "reading": "リ",
             "start": 34.91,
-            "end": 35.21,
-            "score": 0.986
+            "end": 35.19,
+            "score": 0.9843
           },
           {
             "text": "ー",
             "reading": "ー",
-            "start": 35.21,
+            "start": 35.19,
             "end": 35.29,
-            "score": 0.9611
+            "score": 0.9619
           },
           {
             "text": "の",
             "reading": "の",
             "start": 35.29,
-            "end": 35.45,
-            "score": 0.959
+            "end": 35.43,
+            "score": 0.969
           },
           {
             "text": "ジャ",
             "reading": "ジャ",
-            "start": 35.45,
-            "end": 35.75,
-            "score": 0.6152
+            "start": 35.43,
+            "end": 35.73,
+            "score": 0.6447
           },
           {
             "text": "ム",
             "reading": "ム",
-            "start": 35.75,
+            "start": 35.73,
             "end": 35.93,
-            "score": 0.903
+            "score": 0.9153
           },
           {
             "text": "でも",
             "reading": "でも",
             "start": 35.93,
             "end": 36.29,
-            "score": 0.8025
+            "score": 0.8102
           },
           {
             "text": "作",
             "reading": "つく",
             "start": 36.29,
-            "end": 36.77,
-            "score": 0.5644
+            "end": 36.79,
+            "score": 0.792
           },
           {
             "text": "ろう",
             "reading": "ろう",
-            "start": 36.77,
-            "end": 37.07,
-            "score": 0.9946
+            "start": 36.79,
+            "end": 37.11,
+            "score": 0.9971
           },
           {
             "text": "ね",
             "reading": "ね",
-            "start": 37.07,
-            "end": 37.15,
-            "score": 0.7559
+            "start": 37.11,
+            "end": 37.25,
+            "score": 0.8073
           }
         ],
         "review": {
@@ -1602,10 +1697,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.610Z",
-          "rangeStart": 33.77,
-          "rangeEnd": 37.17,
+          "runId": "line-realign-j8gtBy",
+          "generatedAt": "2026-12-19T09:33:22.350Z",
+          "rangeStart": 33.87,
+          "rangeEnd": 37.27,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -1717,146 +1812,152 @@
             "reading": "て"
           }
         ],
-        "start": 37.17,
-        "end": 44.73,
+        "start": 37.27,
+        "end": 44.93,
         "words": [
           {
             "text": "パ",
             "reading": "パ",
-            "start": 37.17,
-            "end": 37.95,
+            "start": 37.27,
+            "end": 38.05,
             "score": 0.0335
           },
           {
             "text": "ン",
             "reading": "ン",
-            "start": 37.95,
-            "end": 38.13,
+            "start": 38.05,
+            "end": 38.23,
             "score": 0.2738
           },
           {
             "text": "ケ",
             "reading": "ケ",
-            "start": 38.13,
-            "end": 38.23,
+            "start": 38.23,
+            "end": 38.33,
             "score": 0.668
           },
           {
             "text": "ー",
             "reading": "ー",
-            "start": 38.23,
-            "end": 38.39,
+            "start": 38.33,
+            "end": 38.49,
             "score": 0.5176
           },
           {
             "text": "キ",
             "reading": "キ",
-            "start": 38.39,
-            "end": 38.55,
+            "start": 38.49,
+            "end": 38.65,
             "score": 0.9976
           },
           {
             "text": "と",
             "reading": "と",
-            "start": 38.55,
-            "end": 38.79,
+            "start": 38.65,
+            "end": 38.89,
             "score": 0.9934
           },
           {
             "text": "一緒",
             "reading": "いっしょ",
-            "start": 38.79,
-            "end": 39.47,
+            "start": 38.89,
+            "end": 39.57,
             "score": 0.9496
           },
           {
             "text": "に",
             "reading": "に",
-            "start": 39.47,
-            "end": 39.79,
+            "start": 39.57,
+            "end": 39.89,
             "score": 0.9976
           },
           {
             "text": "食べ",
             "reading": "たべ",
-            "start": 39.79,
-            "end": 40.07,
+            "start": 39.89,
+            "end": 40.17,
             "score": 0.9709
           },
           {
             "text": "よう",
             "reading": "よう",
-            "start": 40.07,
-            "end": 40.51,
+            "start": 40.17,
+            "end": 40.61,
             "score": 0.0661
           },
           {
             "text": "ね",
             "reading": "ね",
-            "start": 40.51,
-            "end": 40.95,
+            "start": 40.61,
+            "end": 41.05,
             "score": 0.9357
           },
           {
             "text": "ほ",
             "reading": "ほ",
-            "start": 40.95,
-            "end": 41.33,
+            "start": 41.05,
+            "end": 41.43,
             "score": 0.5733
           },
           {
             "text": "ら",
             "reading": "ら",
-            "start": 41.33,
-            "end": 41.55,
+            "start": 41.43,
+            "end": 41.65,
             "score": 0.9757
           },
           {
             "text": "丁寧",
             "reading": "ていねい",
-            "start": 41.55,
-            "end": 42.11,
+            "start": 41.65,
+            "end": 42.21,
             "score": 0.6154
           },
           {
             "text": "に",
             "reading": "に",
-            "start": 42.11,
-            "end": 42.37,
+            "start": 42.21,
+            "end": 42.47,
             "score": 0.9936
           },
           {
             "text": "切",
             "reading": "き",
-            "start": 42.37,
-            "end": 42.49,
+            "start": 42.47,
+            "end": 42.59,
             "score": 0.9665
           },
           {
             "text": "り",
             "reading": "り",
-            "start": 42.49,
-            "end": 42.77,
+            "start": 42.59,
+            "end": 42.87,
             "score": 0.1015
           },
           {
             "text": "分",
             "reading": "わ",
-            "start": 42.77,
-            "end": 42.99,
+            "start": 42.87,
+            "end": 43.09,
             "score": 0.8631
           },
           {
             "text": "けて",
             "reading": "けて",
-            "start": 42.99,
-            "end": 43.73,
+            "start": 43.09,
+            "end": 43.93,
             "score": 0.9923
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "CHI/1120",
+          "reviewedAt": "2026-12-19T09:34:04.834Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[37.27,44.93,[[\"パ\",37.27,38.05],[\"ン\",38.05,38.23],[\"ケ\",38.23,38.33],[\"ー\",38.33,38.49],[\"キ\",38.49,38.65],[\"と\",38.65,38.89],[\"一緒\",38.89,39.57],[\"に\",39.57,39.89],[\"食べ\",39.89,40.17],[\"よう\",40.17,40.61],[\"ね\",40.61,41.05],[\"ほ\",41.05,41.43],[\"ら\",41.43,41.65],[\"丁寧\",41.65,42.21],[\"に\",42.21,42.47],[\"切\",42.47,42.59],[\"り\",42.59,42.87],[\"分\",42.87,43.09],[\"けて\",43.09,43.93]]]"
         },
         "candidateFlags": [
           "low-model-score",
@@ -1932,73 +2033,79 @@
             "reading": "ク"
           }
         ],
-        "start": 44.73,
-        "end": 46.6,
+        "start": 44.93,
+        "end": 46.9,
         "words": [
           {
             "text": "ヒ",
             "reading": "ヒ",
-            "start": null,
-            "end": null
+            "start": 44.93,
+            "end": 45.127
           },
           {
             "text": "ッ",
             "reading": "ッ",
-            "start": null,
-            "end": null
+            "start": 45.127,
+            "end": 45.324
           },
           {
             "text": "ピ",
             "reading": "ピ",
-            "start": null,
-            "end": null
+            "start": 45.324,
+            "end": 45.521
           },
           {
             "text": "ヒ",
             "reading": "ヒ",
-            "start": null,
-            "end": null
+            "start": 45.521,
+            "end": 45.718
           },
           {
             "text": "ッ",
             "reading": "ッ",
-            "start": null,
-            "end": null
+            "start": 45.718,
+            "end": 45.915
           },
           {
             "text": "ピ",
             "reading": "ピ",
-            "start": null,
-            "end": null
+            "start": 45.915,
+            "end": 46.112
           },
           {
             "text": "シ",
             "reading": "シ",
-            "start": null,
-            "end": null
+            "start": 46.112,
+            "end": 46.309
           },
           {
             "text": "ェ",
             "reading": "ェ",
-            "start": null,
-            "end": null
+            "start": 46.309,
+            "end": 46.506
           },
           {
             "text": "イ",
             "reading": "イ",
-            "start": null,
-            "end": null
+            "start": 46.506,
+            "end": 46.703
           },
           {
             "text": "ク",
             "reading": "ク",
-            "start": null,
-            "end": null
+            "start": 46.703,
+            "end": 46.9
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "CHI/1120",
+          "reviewedAt": "2026-12-19T10:25:57.828Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[44.93,46.9,[[\"ヒ\",44.93,45.127],[\"ッ\",45.127,45.324],[\"ピ\",45.324,45.521],[\"ヒ\",45.521,45.718],[\"ッ\",45.718,45.915],[\"ピ\",45.915,46.112],[\"シ\",46.112,46.309],[\"ェ\",46.309,46.506],[\"イ\",46.506,46.703],[\"ク\",46.703,46.9]]]"
         }
       },
       {
@@ -2057,79 +2164,90 @@
             "reading": "で"
           }
         ],
-        "start": 46.6,
-        "end": 48.53,
+        "start": 46.9,
+        "end": 48.73,
         "words": [
           {
             "text": "ダ",
             "reading": "ダ",
-            "start": null,
-            "end": null
+            "start": 46.9,
+            "end": 47.5,
+            "score": 0.2593
           },
           {
-            "text": "ン",
-            "reading": "ン",
-            "start": null,
-            "end": null
-          },
-          {
-            "text": "デ",
-            "reading": "デ",
-            "start": null,
-            "end": null
+            "text": "ンデ",
+            "reading": "ンデ",
+            "start": 47.5,
+            "end": 47.78,
+            "score": 0.8054
           },
           {
             "text": "ィ",
             "reading": "ィ",
-            "start": null,
-            "end": null
+            "start": 47.78,
+            "end": 47.92,
+            "score": 0.5059
           },
           {
             "text": "ダ",
             "reading": "ダ",
-            "start": null,
-            "end": null
+            "start": 47.92,
+            "end": 48.18,
+            "score": 0.2944
           },
           {
-            "text": "ン",
-            "reading": "ン",
-            "start": null,
-            "end": null
-          },
-          {
-            "text": "デ",
-            "reading": "デ",
-            "start": null,
-            "end": null
+            "text": "ンデ",
+            "reading": "ンデ",
+            "start": 48.18,
+            "end": 48.48,
+            "score": 0.9862
           },
           {
             "text": "ィ",
             "reading": "ィ",
-            "start": null,
-            "end": null
+            "start": 48.48,
+            "end": 48.58,
+            "score": 0.9229
           },
           {
-            "text": "ド",
-            "reading": "ド",
-            "start": null,
-            "end": null
-          },
-          {
-            "text": "ン",
-            "reading": "ン",
-            "start": null,
-            "end": null
+            "text": "ドン",
+            "reading": "ドン",
+            "start": 48.58,
+            "end": 48.7,
+            "score": 0.0064
           },
           {
             "text": "で",
             "reading": "で",
-            "start": null,
-            "end": null
+            "start": 48.7,
+            "end": 48.72,
+            "score": 0.1066
           }
         ],
         "review": {
           "status": "pending",
           "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score",
+          "repeated-occurrence-listen"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "line-realign-S5xh8D",
+          "generatedAt": "2026-12-19T09:35:28.758Z",
+          "rangeStart": 46.9,
+          "rangeEnd": 48.73,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
         }
       },
       {
@@ -2184,57 +2302,57 @@
             "reading": "え"
           }
         ],
-        "start": 48.53,
-        "end": 52,
+        "start": 48.73,
+        "end": 52.3,
         "words": [
           {
             "text": "全部",
             "reading": "ぜんぶ",
-            "start": 48.53,
-            "end": 49.51,
-            "score": 0.4068
+            "start": 48.73,
+            "end": 49.55,
+            "score": 0.4695
           },
           {
             "text": "頬張",
             "reading": "ほおば",
-            "start": 49.51,
+            "start": 49.55,
             "end": 50.29,
-            "score": 0.773
+            "score": 0.7549
           },
           {
             "text": "って",
             "reading": "って",
             "start": 50.29,
-            "end": 50.53,
-            "score": 0.9962
+            "end": 50.51,
+            "score": 0.9978
           },
           {
             "text": "隠",
             "reading": "かく",
-            "start": 50.53,
+            "start": 50.51,
             "end": 51.15,
-            "score": 0.9651
+            "score": 0.9655
           },
           {
             "text": "して",
             "reading": "して",
             "start": 51.15,
-            "end": 51.45,
-            "score": 0.9921
+            "end": 51.47,
+            "score": 0.995
           },
           {
             "text": "しま",
             "reading": "しま",
-            "start": 51.45,
-            "end": 51.83,
-            "score": 0.9913
+            "start": 51.47,
+            "end": 51.95,
+            "score": 0.9931
           },
           {
             "text": "え",
             "reading": "え",
-            "start": 51.83,
-            "end": 51.99,
-            "score": 0.9394
+            "start": 51.95,
+            "end": 52.27,
+            "score": 0.9896
           }
         ],
         "review": {
@@ -2247,10 +2365,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.610Z",
-          "rangeStart": 48.53,
-          "rangeEnd": 52,
+          "runId": "line-realign-uimh0j",
+          "generatedAt": "2026-12-19T09:36:17.458Z",
+          "rangeStart": 48.73,
+          "rangeEnd": 52.3,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -2322,92 +2440,92 @@
             "reading": "て"
           }
         ],
-        "start": 52,
-        "end": 55.42,
+        "start": 52.3,
+        "end": 55.72,
         "words": [
           {
             "text": "や",
             "reading": "や",
-            "start": 52,
-            "end": 52.06,
-            "score": 0.1127
+            "start": 52.3,
+            "end": 52.94,
+            "score": 0.0006
           },
           {
             "text": "が",
             "reading": "が",
-            "start": 52.06,
-            "end": 53,
-            "score": 0.9715
+            "start": 52.94,
+            "end": 53.2,
+            "score": 0.9857
           },
           {
             "text": "て",
             "reading": "て",
-            "start": 53,
-            "end": 53.34,
-            "score": 0.9959
+            "start": 53.2,
+            "end": 53.56,
+            "score": 0.9987
           },
           {
             "text": "熱",
             "reading": "あつ",
-            "start": 53.34,
-            "end": 53.68,
-            "score": 0.0453
+            "start": 53.56,
+            "end": 53.86,
+            "score": 0.0005
           },
           {
             "text": "さ",
             "reading": "さ",
-            "start": 53.68,
-            "end": 53.98,
-            "score": 0.9668
+            "start": 53.86,
+            "end": 54.16,
+            "score": 0.9478
           },
           {
             "text": "に",
             "reading": "に",
-            "start": 53.98,
-            "end": 54.2,
-            "score": 0.992
+            "start": 54.16,
+            "end": 54.36,
+            "score": 0.9941
           },
           {
             "text": "も",
             "reading": "も",
-            "start": 54.2,
-            "end": 54.22,
-            "score": 0.9127
+            "start": 54.36,
+            "end": 54.56,
+            "score": 0.9006
           },
           {
             "text": "耐",
             "reading": "た",
-            "start": 54.22,
-            "end": 54.72,
-            "score": 0.6923
+            "start": 54.56,
+            "end": 54.88,
+            "score": 0.7952
           },
           {
             "text": "え",
             "reading": "え",
-            "start": 54.72,
-            "end": 54.86,
-            "score": 0.9847
+            "start": 54.88,
+            "end": 55.14,
+            "score": 0.9848
           },
           {
             "text": "か",
             "reading": "か",
-            "start": 54.86,
-            "end": 55.14,
-            "score": 0.4558
+            "start": 55.14,
+            "end": 55.36,
+            "score": 0.6562
           },
           {
             "text": "ね",
             "reading": "ね",
-            "start": 55.14,
-            "end": 55.34,
-            "score": 0.0994
+            "start": 55.36,
+            "end": 55.52,
+            "score": 0.1027
           },
           {
             "text": "て",
             "reading": "て",
-            "start": 55.34,
-            "end": 55.4,
-            "score": 0.0591
+            "start": 55.52,
+            "end": 55.7,
+            "score": 0.772
           }
         ],
         "review": {
@@ -2415,17 +2533,16 @@
           "note": ""
         },
         "candidateFlags": [
-          "dynamic-heads-retry",
-          "silence-adjustment-disabled",
-          "low-model-score"
+          "low-model-score",
+          "repeated-occurrence-listen"
         ],
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
-          "backend": "whisper-dynamic",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:39:17.859Z",
-          "rangeStart": 52,
-          "rangeEnd": 55.42,
+          "backend": "whisper",
+          "runId": "line-realign-Dhv08M",
+          "generatedAt": "2026-12-19T09:37:06.382Z",
+          "rangeStart": 52.3,
+          "rangeEnd": 55.72,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -2485,69 +2602,75 @@
             "reading": "た"
           }
         ],
-        "start": 55.42,
-        "end": 59.76,
+        "start": 55.72,
+        "end": 60.06,
         "words": [
           {
             "text": "嗚呼",
             "reading": "ああ",
-            "start": 55.42,
-            "end": 56.34,
+            "start": 55.72,
+            "end": 56.22,
             "score": 0.7387
           },
           {
             "text": "き",
             "reading": "き",
-            "start": 56.34,
-            "end": 56.5,
+            "start": 56.22,
+            "end": 56.46,
             "score": 0.006
           },
           {
             "text": "み",
             "reading": "み",
-            "start": 56.5,
-            "end": 56.72,
+            "start": 56.46,
+            "end": 56.73,
             "score": 0.5036
           },
           {
             "text": "は",
             "reading": "は",
-            "start": 56.72,
-            "end": 56.96,
+            "start": 56.73,
+            "end": 56.91,
             "score": 0.7856
           },
           {
             "text": "吐",
             "reading": "は",
-            "start": 56.96,
-            "end": 57.32,
+            "start": 56.91,
+            "end": 57.2,
             "score": 0.9801
           },
           {
             "text": "き",
             "reading": "き",
-            "start": 57.32,
-            "end": 57.42,
+            "start": 57.2,
+            "end": 57.44,
             "score": 0.9951
           },
           {
             "text": "出",
             "reading": "だ",
-            "start": 57.42,
-            "end": 57.64,
+            "start": 57.44,
+            "end": 57.63,
             "score": 0.9272
           },
           {
             "text": "した",
             "reading": "した",
-            "start": 57.64,
-            "end": 57.68,
+            "start": 57.63,
+            "end": 57.98,
             "score": 0.9352
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "CHI/1120",
+          "reviewedAt": "2026-12-19T10:18:49.035Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[55.72,60.06,[[\"嗚呼\",55.72,56.22],[\"き\",56.22,56.46],[\"み\",56.46,56.73],[\"は\",56.73,56.91],[\"吐\",56.91,57.2],[\"き\",57.2,57.44],[\"出\",57.44,57.63],[\"した\",57.63,57.98]]]"
         },
         "candidateFlags": [
           "dynamic-heads-retry",
@@ -2629,78 +2752,78 @@
             "reading": "り"
           }
         ],
-        "start": 67.33,
-        "end": 70.84,
+        "start": 67.73,
+        "end": 71.34,
         "words": [
           {
             "text": "戯",
             "reading": "たわむ",
-            "start": 67.33,
-            "end": 68.25,
-            "score": 0.2849
+            "start": 67.73,
+            "end": 68.29,
+            "score": 0.2635
           },
           {
             "text": "れ",
             "reading": "れ",
-            "start": 68.25,
-            "end": 68.79,
-            "score": 0.9466
+            "start": 68.29,
+            "end": 68.81,
+            "score": 0.9806
           },
           {
             "text": "哀",
             "reading": "あわ",
-            "start": 68.79,
+            "start": 68.81,
             "end": 69.17,
-            "score": 0.3605
+            "score": 0.295
           },
           {
             "text": "れ",
             "reading": "れ",
             "start": 69.17,
-            "end": 69.45,
-            "score": 0.9912
+            "end": 69.47,
+            "score": 0.9937
           },
           {
             "text": "ハ",
             "reading": "ハ",
-            "start": 69.45,
+            "start": 69.47,
             "end": 69.73,
-            "score": 0.0152
+            "score": 0.0125
           },
           {
             "text": "メ",
             "reading": "メ",
             "start": 69.73,
-            "end": 69.89,
-            "score": 0.9235
+            "end": 69.87,
+            "score": 0.9285
           },
           {
             "text": "外",
             "reading": "はず",
-            "start": 69.89,
-            "end": 70.21,
-            "score": 0.3857
+            "start": 69.87,
+            "end": 70.23,
+            "score": 0.5988
           },
           {
             "text": "す",
             "reading": "す",
-            "start": 70.21,
-            "end": 70.61,
-            "score": 0.9839
+            "start": 70.23,
+            "end": 70.63,
+            "score": 0.9883
           },
           {
             "text": "あ",
             "reading": "あ",
-            "start": 70.61,
-            "end": 70.81,
-            "score": 0.0642
+            "start": 70.63,
+            "end": 70.85,
+            "score": 0.595
           },
           {
             "text": "まり",
             "reading": "まり",
-            "start": 70.81,
-            "end": 70.83,
-            "score": 0.0738
+            "start": 70.85,
+            "end": 71.17,
+            "score": 0.9876
           }
         ],
         "review": {
@@ -2713,10 +2836,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.610Z",
-          "rangeStart": 67.33,
-          "rangeEnd": 70.84,
+          "runId": "line-realign-KygEKb",
+          "generatedAt": "2026-12-19T09:37:54.377Z",
+          "rangeStart": 67.73,
+          "rangeEnd": 71.34,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -2788,92 +2911,92 @@
             "reading": "り"
           }
         ],
-        "start": 70.84,
-        "end": 74.64,
+        "start": 71.34,
+        "end": 75.04,
         "words": [
           {
             "text": "足",
             "reading": "あし",
-            "start": 70.883,
-            "end": 71.703,
-            "score": 0.4343
+            "start": 71.443,
+            "end": 71.903,
+            "score": 0.358
           },
           {
             "text": "滑",
             "reading": "すべ",
             "start": 71.903,
-            "end": 72.063,
-            "score": 0.0062
+            "end": 72.703,
+            "score": 0.1307
           },
           {
             "text": "ら",
             "reading": "ら",
             "start": 72.703,
-            "end": 72.723,
-            "score": 0.0087
+            "end": 73.003,
+            "score": 0.0053
           },
           {
             "text": "せ",
             "reading": "せ",
             "start": 73.003,
-            "end": 73.023,
-            "score": 0.0343
+            "end": 73.063,
+            "score": 0.0064
           },
           {
             "text": "て",
             "reading": "て",
             "start": 73.063,
-            "end": 73.083,
-            "score": 0.9928
+            "end": 73.203,
+            "score": 0.9923
           },
           {
             "text": "砂",
             "reading": "すな",
             "start": 73.203,
-            "end": 73.323,
-            "score": 0.0008
+            "end": 73.563,
+            "score": 0.0014
           },
           {
             "text": "を",
             "reading": "を",
             "start": 73.563,
-            "end": 73.583,
-            "score": 0.1508
+            "end": 73.763,
+            "score": 0.3401
           },
           {
             "text": "噛",
             "reading": "か",
             "start": 73.763,
-            "end": 73.783,
-            "score": 0.0943
+            "end": 74.003,
+            "score": 0.0126
           },
           {
             "text": "む",
             "reading": "む",
             "start": 74.003,
-            "end": 74.023,
+            "end": 74.243,
             "score": 0
           },
           {
             "text": "ば",
             "reading": "ば",
-            "start": 74.263,
-            "end": 74.283,
-            "score": 0.0011
+            "start": 74.243,
+            "end": 74.463,
+            "score": 0.0047
           },
           {
             "text": "か",
             "reading": "か",
             "start": 74.463,
-            "end": 74.483,
-            "score": 0.2477
+            "end": 74.723,
+            "score": 0
           },
           {
             "text": "り",
             "reading": "り",
-            "start": 74.583,
-            "end": 74.603,
-            "score": 0
+            "start": 74.723,
+            "end": 74.743,
+            "score": 0.0003
           }
         ],
         "review": {
@@ -2886,10 +3009,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "ctc",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:34:26.419Z",
-          "rangeStart": 70.84,
-          "rangeEnd": 74.64,
+          "runId": "line-realign-3ipE08",
+          "generatedAt": "2026-12-19T09:38:00.224Z",
+          "rangeStart": 71.34,
+          "rangeEnd": 75.04,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -2957,71 +3080,71 @@
             "reading": "け"
           }
         ],
-        "start": 74.64,
-        "end": 79.01,
+        "start": 75.04,
+        "end": 79.41,
         "words": [
           {
             "text": "憶",
             "reading": "おぼ",
-            "start": 74.64,
-            "end": 75.8,
-            "score": 0.3275
+            "start": 75.04,
+            "end": 75.82,
+            "score": 0.3313
           },
           {
             "text": "え",
             "reading": "え",
-            "start": 75.8,
-            "end": 76.06,
-            "score": 0.9823
+            "start": 75.82,
+            "end": 76.08,
+            "score": 0.9838
           },
           {
             "text": "ちゃ",
             "reading": "ちゃ",
-            "start": 76.06,
-            "end": 76.28,
-            "score": 0.173
+            "start": 76.08,
+            "end": 76.26,
+            "score": 0.0944
           },
           {
             "text": "い",
             "reading": "い",
-            "start": 76.28,
-            "end": 76.54,
-            "score": 0.9884
+            "start": 76.26,
+            "end": 76.52,
+            "score": 0.9898
           },
           {
             "text": "ない",
             "reading": "ない",
-            "start": 76.54,
-            "end": 76.96,
-            "score": 0.9808
+            "start": 76.52,
+            "end": 76.88,
+            "score": 0.9913
           },
           {
             "text": "痣",
             "reading": "あざ",
-            "start": 76.96,
-            "end": 77.74,
-            "score": 0.0792
+            "start": 76.88,
+            "end": 77.76,
+            "score": 0.097
           },
           {
             "text": "だ",
             "reading": "だ",
-            "start": 77.74,
-            "end": 78.08,
-            "score": 0.9269
+            "start": 77.76,
+            "end": 78.28,
+            "score": 0.9228
           },
           {
             "text": "ら",
             "reading": "ら",
-            "start": 78.08,
-            "end": 78.76,
-            "score": 0.9945
+            "start": 78.28,
+            "end": 78.78,
+            "score": 0.9947
           },
           {
             "text": "け",
             "reading": "け",
-            "start": 78.76,
-            "end": 78.92,
-            "score": 0.9937
+            "start": 78.78,
+            "end": 79.16,
+            "score": 0.9988
           }
         ],
         "review": {
@@ -3034,10 +3157,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.610Z",
-          "rangeStart": 74.64,
-          "rangeEnd": 79.01,
+          "runId": "line-realign-aW7W27",
+          "generatedAt": "2026-12-19T09:38:59.332Z",
+          "rangeStart": 75.04,
+          "rangeEnd": 79.41,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -3081,29 +3204,29 @@
             "reading": "まいにち"
           }
         ],
-        "start": 79.01,
-        "end": 82.06,
+        "start": 79.41,
+        "end": 82.46,
         "words": [
           {
             "text": "大体",
             "reading": "だいたい",
-            "start": 79.01,
+            "start": 79.41,
             "end": 80.09,
-            "score": 0.4109
+            "score": 0.4377
           },
           {
             "text": "そんな",
             "reading": "そんな",
             "start": 80.09,
             "end": 80.49,
-            "score": 0.8022
+            "score": 0.8736
           },
           {
             "text": "毎日",
             "reading": "まいにち",
             "start": 80.49,
-            "end": 81.65,
-            "score": 0.9976
+            "end": 81.71,
+            "score": 0.9974
           }
         ],
         "review": {
@@ -3117,10 +3240,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.610Z",
-          "rangeStart": 79.01,
-          "rangeEnd": 82.06,
+          "runId": "line-realign-AZUERh",
+          "generatedAt": "2026-12-19T09:39:09.210Z",
+          "rangeStart": 79.41,
+          "rangeEnd": 82.46,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -3192,85 +3315,85 @@
             "reading": "ゃ"
           }
         ],
-        "start": 82.06,
-        "end": 85.98,
+        "start": 82.46,
+        "end": 86.18,
         "words": [
           {
             "text": "廃墟",
             "reading": "はいきょ",
-            "start": 82.06,
+            "start": 82.46,
             "end": 83.38,
-            "score": 0.793
+            "score": 0.8177
           },
           {
             "text": "だ",
             "reading": "だ",
             "start": 83.38,
-            "end": 83.64,
-            "score": 0.9825
+            "end": 83.66,
+            "score": 0.9772
           },
           {
             "text": "ら",
             "reading": "ら",
-            "start": 83.64,
-            "end": 83.86,
-            "score": 0.9968
+            "start": 83.66,
+            "end": 83.88,
+            "score": 0.9963
           },
           {
             "text": "け",
             "reading": "け",
-            "start": 83.86,
-            "end": 84.08,
-            "score": 0.9996
+            "start": 83.88,
+            "end": 84.1,
+            "score": 0.9994
           },
           {
             "text": "の",
             "reading": "の",
-            "start": 84.08,
+            "start": 84.1,
             "end": 84.38,
-            "score": 0.9463
+            "score": 0.8603
           },
           {
             "text": "メ",
             "reading": "メ",
             "start": 84.38,
             "end": 84.56,
-            "score": 0.14
+            "score": 0.1394
           },
           {
             "text": "ル",
             "reading": "ル",
             "start": 84.56,
             "end": 84.74,
-            "score": 0.6528
+            "score": 0.7173
           },
           {
             "text": "ヘ",
             "reading": "ヘ",
             "start": 84.74,
             "end": 85.04,
-            "score": 0.5052
+            "score": 0.5317
           },
           {
             "text": "ン",
             "reading": "ン",
             "start": 85.04,
             "end": 85.3,
-            "score": 0.994
+            "score": 0.9924
           },
           {
             "text": "市街",
             "reading": "しがい",
             "start": 85.3,
-            "end": 85.72,
-            "score": 0.0373
+            "end": 85.84,
+            "score": 0.3713
           },
           {
             "text": "じゃ",
             "reading": "じゃ",
-            "start": 85.72,
-            "end": 85.96,
-            "score": 0.0276
+            "start": 85.84,
+            "end": 86.1,
+            "score": 0.8808
           }
         ],
         "review": {
@@ -3283,10 +3406,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.610Z",
-          "rangeStart": 82.06,
-          "rangeEnd": 85.98,
+          "runId": "line-realign-ZtlJKd",
+          "generatedAt": "2026-12-19T09:39:38.051Z",
+          "rangeStart": 82.46,
+          "rangeEnd": 86.18,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -3362,85 +3485,85 @@
             "reading": "る"
           }
         ],
-        "start": 85.98,
-        "end": 89.46,
+        "start": 86.18,
+        "end": 89.96,
         "words": [
           {
             "text": "マ",
             "reading": "マ",
-            "start": 85.98,
+            "start": 86.18,
             "end": 86.6,
-            "score": 0.1199
+            "score": 0.1289
           },
           {
             "text": "セ",
             "reading": "セ",
             "start": 86.6,
             "end": 86.88,
-            "score": 0.8162
+            "score": 0.8371
           },
           {
             "text": "ガ",
             "reading": "ガ",
             "start": 86.88,
-            "end": 87.08,
-            "score": 0.9608
+            "end": 87.06,
+            "score": 0.9498
           },
           {
             "text": "キ",
             "reading": "キ",
-            "start": 87.08,
+            "start": 87.06,
             "end": 87.36,
-            "score": 0.9689
+            "score": 0.9769
           },
           {
             "text": "達",
             "reading": "たち",
             "start": 87.36,
-            "end": 87.66,
-            "score": 0.1609
+            "end": 87.68,
+            "score": 0.1389
           },
           {
             "text": "が",
             "reading": "が",
-            "start": 87.66,
-            "end": 87.98,
-            "score": 0.9925
+            "start": 87.68,
+            "end": 88,
+            "score": 0.9938
           },
           {
             "text": "隠",
             "reading": "かく",
-            "start": 87.98,
+            "start": 88,
             "end": 88.56,
-            "score": 0.9146
+            "score": 0.9269
           },
           {
             "text": "れて",
             "reading": "れて",
             "start": 88.56,
             "end": 88.84,
-            "score": 0.9013
+            "score": 0.951
           },
           {
             "text": "キ",
             "reading": "キ",
             "start": 88.84,
             "end": 89.2,
-            "score": 0.409
+            "score": 0.2723
           },
           {
             "text": "ス",
             "reading": "ス",
             "start": 89.2,
-            "end": 89.32,
-            "score": 0.9519
+            "end": 89.48,
+            "score": 0.958
           },
           {
             "text": "する",
             "reading": "する",
-            "start": 89.32,
-            "end": 89.44,
-            "score": 0.9321
+            "start": 89.48,
+            "end": 89.74,
+            "score": 0.9102
           }
         ],
         "review": {
@@ -3451,10 +3574,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.611Z",
-          "rangeStart": 85.98,
-          "rangeEnd": 89.46,
+          "runId": "line-realign-PQAyWl",
+          "generatedAt": "2026-12-19T09:40:03.762Z",
+          "rangeStart": 86.18,
+          "rangeEnd": 89.96,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -3538,78 +3661,78 @@
             "reading": "に"
           }
         ],
-        "start": 89.46,
-        "end": 96.69,
+        "start": 89.96,
+        "end": 96.99,
         "words": [
           {
             "text": "涙",
             "reading": "なみだ",
-            "start": 89.46,
-            "end": 90.8,
-            "score": 0.5809
+            "start": 89.96,
+            "end": 90.82,
+            "score": 0.6125
           },
           {
             "text": "交",
             "reading": "ま",
-            "start": 90.8,
-            "end": 91.14,
-            "score": 0.0185
+            "start": 90.82,
+            "end": 91.16,
+            "score": 0.0283
           },
           {
             "text": "じ",
             "reading": "じ",
-            "start": 91.14,
+            "start": 91.16,
             "end": 91.38,
-            "score": 0.807
+            "score": 0.7959
           },
           {
             "text": "り",
             "reading": "り",
             "start": 91.38,
             "end": 91.52,
-            "score": 0.9972
+            "score": 0.9989
           },
           {
             "text": "の",
             "reading": "の",
             "start": 91.52,
             "end": 91.82,
-            "score": 0.9965
+            "score": 0.9969
           },
           {
             "text": "恋",
             "reading": "こい",
             "start": 91.82,
-            "end": 92.64,
-            "score": 0.979
+            "end": 92.66,
+            "score": 0.9858
           },
           {
             "text": "にな",
             "reading": "にな",
-            "start": 92.64,
-            "end": 93.74,
-            "score": 0.8999
+            "start": 92.66,
+            "end": 93.7,
+            "score": 0.8993
           },
           {
             "text": "り",
             "reading": "り",
-            "start": 93.74,
+            "start": 93.7,
             "end": 94.28,
-            "score": 0.9981
+            "score": 0.9977
           },
           {
             "text": "ません",
             "reading": "ません",
             "start": 94.28,
             "end": 94.9,
-            "score": 0.9886
+            "score": 0.9903
           },
           {
             "text": "ように",
             "reading": "ように",
             "start": 94.9,
             "end": 96.22,
-            "score": 0.9511
+            "score": 0.9528
           }
         ],
         "review": {
@@ -3622,10 +3745,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.611Z",
-          "rangeStart": 89.46,
-          "rangeEnd": 96.69,
+          "runId": "line-realign-O5se95",
+          "generatedAt": "2026-12-19T09:40:38.348Z",
+          "rangeStart": 89.96,
+          "rangeEnd": 96.99,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -3690,47 +3813,47 @@
           }
         ],
         "start": 96.69,
-        "end": 99.233,
+        "end": 99.033,
         "words": [
           {
             "text": "ヒ",
             "reading": "ヒ",
             "start": 96.69,
-            "end": 97.81,
+            "end": 97.35,
             "score": 0.0531
           },
           {
             "text": "ッ",
             "reading": "ッ",
-            "start": 97.81,
-            "end": 97.97,
+            "start": 97.35,
+            "end": 97.48,
             "score": 0.1085
           },
           {
             "text": "ピ",
             "reading": "ピ",
-            "start": 97.97,
-            "end": 98.13,
+            "start": 97.48,
+            "end": 97.77,
             "score": 0.3259
           },
           {
             "text": "ヒ",
             "reading": "ヒ",
-            "start": 98.13,
-            "end": 98.51,
+            "start": 97.77,
+            "end": 98.32,
             "score": 0.0015
           },
           {
             "text": "ッ",
             "reading": "ッ",
-            "start": 98.51,
-            "end": 98.63,
+            "start": 98.32,
+            "end": 98.45,
             "score": 0.8857
           },
           {
             "text": "ピ",
             "reading": "ピ",
-            "start": 98.63,
+            "start": 98.45,
             "end": 98.69,
             "score": 0.8925
           },
@@ -3738,34 +3861,40 @@
             "text": "シ",
             "reading": "シ",
             "start": 98.69,
-            "end": 98.85,
+            "end": 98.76,
             "score": 0.1353
           },
           {
             "text": "ェ",
             "reading": "ェ",
-            "start": 98.85,
-            "end": 98.99,
+            "start": 98.76,
+            "end": 98.84,
             "score": 0.0016
           },
           {
             "text": "イ",
             "reading": "イ",
-            "start": 98.99,
-            "end": 99.03,
+            "start": 98.84,
+            "end": 98.92,
             "score": 0.0482
           },
           {
             "text": "ク",
             "reading": "ク",
-            "start": 99.03,
-            "end": 99.13,
+            "start": 98.92,
+            "end": 99.033,
             "score": 0.5513
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "CHI/1120",
+          "reviewedAt": "2026-12-19T09:46:28.394Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[96.69,99.033,[[\"ヒ\",96.69,97.35],[\"ッ\",97.35,97.48],[\"ピ\",97.48,97.77],[\"ヒ\",97.77,98.32],[\"ッ\",98.32,98.45],[\"ピ\",98.45,98.69],[\"シ\",98.69,98.76],[\"ェ\",98.76,98.84],[\"イ\",98.84,98.92],[\"ク\",98.92,99.033]]]"
         },
         "candidateFlags": [
           "low-model-score",
@@ -3845,90 +3974,96 @@
             "reading": "で"
           }
         ],
-        "start": 99.233,
-        "end": 100.752,
+        "start": 99.033,
+        "end": 101.05,
         "words": [
           {
             "text": "ダ",
             "reading": "ダ",
-            "start": 99.233,
-            "end": 99.252,
+            "start": 99.033,
+            "end": 99.35,
             "score": 0.001
           },
           {
             "text": "ン",
             "reading": "ン",
-            "start": 99.472,
-            "end": 99.532,
+            "start": 99.35,
+            "end": 99.53,
             "score": 0.7714
           },
           {
             "text": "デ",
             "reading": "デ",
-            "start": 99.573,
-            "end": 99.593,
+            "start": 99.53,
+            "end": 99.69,
             "score": 0.0073
           },
           {
             "text": "ィ",
             "reading": "ィ",
-            "start": 99.632,
-            "end": 99.653,
+            "start": 99.69,
+            "end": 99.73,
             "score": 0.0121
           },
           {
             "text": "ダ",
             "reading": "ダ",
-            "start": 99.832,
-            "end": 99.853,
+            "start": 99.73,
+            "end": 99.992,
             "score": 0.0127
           },
           {
             "text": "ン",
             "reading": "ン",
-            "start": 100.192,
-            "end": 100.233,
+            "start": 99.992,
+            "end": 100.19,
             "score": 0.6053
           },
           {
             "text": "デ",
             "reading": "デ",
-            "start": 100.272,
-            "end": 100.293,
+            "start": 100.19,
+            "end": 100.31,
             "score": 0.0004
           },
           {
             "text": "ィ",
             "reading": "ィ",
-            "start": 100.332,
-            "end": 100.353,
+            "start": 100.31,
+            "end": 100.45,
             "score": 0.0029
           },
           {
             "text": "ド",
             "reading": "ド",
-            "start": 100.513,
-            "end": 100.552,
+            "start": 100.45,
+            "end": 100.62,
             "score": 0.0777
           },
           {
             "text": "ン",
             "reading": "ン",
-            "start": 100.672,
-            "end": 100.692,
+            "start": 100.62,
+            "end": 100.73,
             "score": 0.8278
           },
           {
             "text": "で",
             "reading": "で",
-            "start": 100.733,
-            "end": 100.752,
+            "start": 100.73,
+            "end": 101.05,
             "score": 0.0032
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "CHI/1120",
+          "reviewedAt": "2026-12-19T09:51:49.311Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[99.033,101.05,[[\"ダ\",99.033,99.35],[\"ン\",99.35,99.53],[\"デ\",99.53,99.69],[\"ィ\",99.69,99.73],[\"ダ\",99.73,99.992],[\"ン\",99.992,100.19],[\"デ\",100.19,100.31],[\"ィ\",100.31,100.45],[\"ド\",100.45,100.62],[\"ン\",100.62,100.73],[\"で\",100.73,101.05]]]"
         },
         "candidateFlags": [
           "low-model-score",
@@ -4000,85 +4135,87 @@
             "reading": "ね"
           }
         ],
-        "start": 100.65,
-        "end": 104.08,
+        "start": 101.05,
+        "end": 104.38,
         "words": [
           {
             "text": "ラ",
             "reading": "ラ",
-            "start": 100.65,
-            "end": 101.29,
-            "score": 0.2425
+            "start": 101.05,
+            "end": 101.19,
+            "score": 0.0113
           },
           {
             "text": "ンド",
             "reading": "ンド",
-            "start": 101.29,
+            "start": 101.19,
             "end": 101.73,
-            "score": 0.9941
+            "score": 0.9703
           },
           {
             "text": "リ",
             "reading": "リ",
             "start": 101.73,
-            "end": 102.01,
-            "score": 0.2197
+            "end": 102.11,
+            "score": 0.2728
           },
           {
             "text": "ー",
             "reading": "ー",
-            "start": 102.01,
-            "end": 102.13,
-            "score": 0.8704
+            "start": 102.11,
+            "end": 102.27,
+            "score": 0.8219
           },
           {
             "text": "まで",
             "reading": "まで",
-            "start": 102.13,
-            "end": 102.69,
-            "score": 0.9891
+            "start": 102.27,
+            "end": 102.67,
+            "score": 0.9906
           },
           {
             "text": "歩",
             "reading": "ある",
-            "start": 102.69,
+            "start": 102.67,
             "end": 103.29,
-            "score": 0.9588
+            "score": 0.9392
           },
           {
             "text": "いて",
             "reading": "いて",
             "start": 103.29,
             "end": 103.65,
-            "score": 0.9978
+            "score": 0.9984
           },
           {
             "text": "こう",
             "reading": "こう",
             "start": 103.65,
-            "end": 103.97,
-            "score": 0.6867
+            "end": 104.01,
+            "score": 0.787
           },
           {
             "text": "ね",
             "reading": "ね",
-            "start": 103.97,
-            "end": 104.07,
-            "score": 0.4322
+            "start": 104.01,
+            "end": 104.29,
+            "score": 0.9675
           }
         ],
         "review": {
           "status": "pending",
           "note": ""
         },
-        "candidateFlags": [],
+        "candidateFlags": [
+          "low-model-score"
+        ],
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.611Z",
-          "rangeStart": 100.65,
-          "rangeEnd": 104.08,
+          "runId": "line-realign-6pGolK",
+          "generatedAt": "2026-12-19T09:52:27.863Z",
+          "rangeStart": 101.05,
+          "rangeEnd": 104.38,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -4146,79 +4283,96 @@
             "reading": "ね"
           }
         ],
-        "start": 104.08,
-        "end": 107.54,
+        "start": 104.38,
+        "end": 107.84,
         "words": [
           {
             "text": "汚",
             "reading": "よご",
-            "start": null,
-            "end": null
+            "start": 104.38,
+            "end": 105.28,
+            "score": 0.5782
           },
           {
-            "text": "れ",
-            "reading": "れ",
-            "start": null,
-            "end": null
-          },
-          {
-            "text": "た",
-            "reading": "た",
-            "start": null,
-            "end": null
+            "text": "れた",
+            "reading": "れた",
+            "start": 105.28,
+            "end": 105.64,
+            "score": 0.998
           },
           {
             "text": "シ",
             "reading": "シ",
-            "start": null,
-            "end": null
+            "start": 105.64,
+            "end": 106.18,
+            "score": 0.1261
           },
           {
-            "text": "ー",
-            "reading": "ー",
-            "start": null,
-            "end": null
-          },
-          {
-            "text": "ツ",
-            "reading": "ツ",
-            "start": null,
-            "end": null
+            "text": "ーツ",
+            "reading": "ーツ",
+            "start": 106.18,
+            "end": 106.44,
+            "score": 0.8911
           },
           {
             "text": "を",
             "reading": "を",
-            "start": null,
-            "end": null
+            "start": 106.44,
+            "end": 106.76,
+            "score": 0.0502
           },
           {
             "text": "洗",
             "reading": "あら",
-            "start": null,
-            "end": null
+            "start": 106.76,
+            "end": 107.16,
+            "score": 0.0093
           },
           {
             "text": "お",
             "reading": "お",
-            "start": null,
-            "end": null
+            "start": 107.16,
+            "end": 107.44,
+            "score": 0.1073
           },
           {
             "text": "う",
             "reading": "う",
-            "start": null,
-            "end": null
+            "start": 107.44,
+            "end": 107.58,
+            "score": 0.9993
           },
           {
             "text": "ね",
             "reading": "ね",
-            "start": null,
-            "end": null
+            "start": 107.58,
+            "end": 107.74,
+            "score": 0.9657
           }
         ],
         "review": {
           "status": "pending",
           "note": ""
+        },
+        "candidateFlags": [
+          "low-model-score"
+        ],
+        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "wordAlignment": {
+          "backend": "whisper",
+          "runId": "line-realign-1eaElc",
+          "generatedAt": "2026-12-19T09:53:05.544Z",
+          "rangeStart": 104.38,
+          "rangeEnd": 107.84,
+          "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
+          "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
+          "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
+          "models": {
+            "whisper": {
+              "id": "openai/whisper-medium",
+              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            }
+          }
         }
       },
       {
@@ -4269,43 +4423,43 @@
             "reading": "て"
           }
         ],
-        "start": 107.54,
-        "end": 111.62,
+        "start": 107.84,
+        "end": 111.92,
         "words": [
           {
             "text": "ほ",
             "reading": "ほ",
-            "start": 107.54,
+            "start": 107.84,
             "end": 108.32,
-            "score": 0.4987
+            "score": 0.4982
           },
           {
             "text": "ら",
             "reading": "ら",
             "start": 108.32,
             "end": 108.6,
-            "score": 0.982
+            "score": 0.9883
           },
           {
             "text": "丁寧",
             "reading": "ていねい",
             "start": 108.6,
-            "end": 109.08,
-            "score": 0.6599
+            "end": 109.06,
+            "score": 0.7011
           },
           {
             "text": "に",
             "reading": "に",
-            "start": 109.08,
-            "end": 109.4,
+            "start": 109.06,
+            "end": 109.38,
             "score": 0.9974
           },
           {
             "text": "取",
             "reading": "と",
-            "start": 109.4,
+            "start": 109.38,
             "end": 109.58,
-            "score": 0.3553
+            "score": 0.3477
           },
           {
             "text": "り",
@@ -4319,14 +4473,14 @@
             "reading": "わ",
             "start": 109.74,
             "end": 109.96,
-            "score": 0.9176
+            "score": 0.9307
           },
           {
             "text": "けて",
             "reading": "けて",
             "start": 109.96,
-            "end": 110.72,
-            "score": 0.9833
+            "end": 111.24,
+            "score": 0.9827
           }
         ],
         "review": {
@@ -4337,10 +4491,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.611Z",
-          "rangeStart": 107.54,
-          "rangeEnd": 111.62,
+          "runId": "line-realign-iRblwc",
+          "generatedAt": "2026-12-19T09:53:18.516Z",
+          "rangeStart": 107.84,
+          "rangeEnd": 111.92,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -4404,68 +4558,68 @@
             "reading": "ク"
           }
         ],
-        "start": 111.62,
-        "end": 113.52,
+        "start": 111.92,
+        "end": 113.82,
         "words": [
           {
             "text": "ヒ",
             "reading": "ヒ",
-            "start": null,
-            "end": null
+            "start": 111.92,
+            "end": 112.11
           },
           {
             "text": "ッ",
             "reading": "ッ",
-            "start": null,
-            "end": null
+            "start": 112.11,
+            "end": 112.3
           },
           {
             "text": "ピ",
             "reading": "ピ",
-            "start": null,
-            "end": null
+            "start": 112.3,
+            "end": 112.49
           },
           {
             "text": "ヒ",
             "reading": "ヒ",
-            "start": null,
-            "end": null
+            "start": 112.49,
+            "end": 112.68
           },
           {
             "text": "ッ",
             "reading": "ッ",
-            "start": null,
-            "end": null
+            "start": 112.68,
+            "end": 112.87
           },
           {
             "text": "ピ",
             "reading": "ピ",
-            "start": null,
-            "end": null
+            "start": 112.87,
+            "end": 113.06
           },
           {
             "text": "シ",
             "reading": "シ",
-            "start": null,
-            "end": null
+            "start": 113.06,
+            "end": 113.25
           },
           {
             "text": "ェ",
             "reading": "ェ",
-            "start": null,
-            "end": null
+            "start": 113.25,
+            "end": 113.44
           },
           {
             "text": "イ",
             "reading": "イ",
-            "start": null,
-            "end": null
+            "start": 113.44,
+            "end": 113.63
           },
           {
             "text": "ク",
             "reading": "ク",
-            "start": null,
-            "end": null
+            "start": 113.63,
+            "end": 113.82
           }
         ],
         "review": {
@@ -4529,74 +4683,74 @@
             "reading": "で"
           }
         ],
-        "start": 113.52,
-        "end": 115.48,
+        "start": 113.82,
+        "end": 115.78,
         "words": [
           {
             "text": "ダ",
             "reading": "ダ",
-            "start": null,
-            "end": null
+            "start": 113.82,
+            "end": 113.998
           },
           {
             "text": "ン",
             "reading": "ン",
-            "start": null,
-            "end": null
+            "start": 113.998,
+            "end": 114.176
           },
           {
             "text": "デ",
             "reading": "デ",
-            "start": null,
-            "end": null
+            "start": 114.176,
+            "end": 114.355
           },
           {
             "text": "ィ",
             "reading": "ィ",
-            "start": null,
-            "end": null
+            "start": 114.355,
+            "end": 114.533
           },
           {
             "text": "ダ",
             "reading": "ダ",
-            "start": null,
-            "end": null
+            "start": 114.533,
+            "end": 114.711
           },
           {
             "text": "ン",
             "reading": "ン",
-            "start": null,
-            "end": null
+            "start": 114.711,
+            "end": 114.889
           },
           {
             "text": "デ",
             "reading": "デ",
-            "start": null,
-            "end": null
+            "start": 114.889,
+            "end": 115.067
           },
           {
             "text": "ィ",
             "reading": "ィ",
-            "start": null,
-            "end": null
+            "start": 115.067,
+            "end": 115.245
           },
           {
             "text": "ド",
             "reading": "ド",
-            "start": null,
-            "end": null
+            "start": 115.245,
+            "end": 115.424
           },
           {
             "text": "ン",
             "reading": "ン",
-            "start": null,
-            "end": null
+            "start": 115.424,
+            "end": 115.602
           },
           {
             "text": "で",
             "reading": "で",
-            "start": null,
-            "end": null
+            "start": 115.602,
+            "end": 115.78
           }
         ],
         "review": {
@@ -4664,78 +4818,78 @@
             "reading": "へ"
           }
         ],
-        "start": 115.48,
-        "end": 119.07,
+        "start": 115.78,
+        "end": 119.27,
         "words": [
           {
             "text": "もう",
             "reading": "もう",
-            "start": 115.48,
-            "end": 115.94,
-            "score": 0.1889
+            "start": 115.78,
+            "end": 116.26,
+            "score": 0.4844
           },
           {
             "text": "一度",
             "reading": "いちど",
-            "start": 115.94,
-            "end": 116.6,
-            "score": 0.987
+            "start": 116.26,
+            "end": 116.94,
+            "score": 0.9899
           },
           {
             "text": "浮",
             "reading": "う",
-            "start": 116.6,
-            "end": 117.2,
-            "score": 0.6254
+            "start": 116.94,
+            "end": 117.28,
+            "score": 0.6337
           },
           {
             "text": "か",
             "reading": "か",
-            "start": 117.2,
-            "end": 117.22,
-            "score": 0.9984
+            "start": 117.28,
+            "end": 117.4,
+            "score": 0.9982
           },
           {
             "text": "れた",
             "reading": "れた",
-            "start": 117.22,
-            "end": 117.56,
-            "score": 0.0169
+            "start": 117.4,
+            "end": 117.82,
+            "score": 0.0361
           },
           {
             "text": "祈",
             "reading": "いの",
-            "start": 117.56,
-            "end": 118.04,
-            "score": 0.8727
+            "start": 117.82,
+            "end": 118.28,
+            "score": 0.8283
           },
           {
             "text": "り",
             "reading": "り",
-            "start": 118.04,
-            "end": 118.4,
-            "score": 0.4691
+            "start": 118.28,
+            "end": 118.58,
+            "score": 0.1713
           },
           {
             "text": "の",
             "reading": "の",
-            "start": 118.4,
-            "end": 118.6,
-            "score": 0.771
+            "start": 118.58,
+            "end": 118.98,
+            "score": 0.732
           },
           {
             "text": "方",
             "reading": "ほう",
-            "start": 118.6,
-            "end": 118.62,
-            "score": 0.0033
+            "start": 118.98,
+            "end": 119,
+            "score": 0.0107
           },
           {
             "text": "へ",
             "reading": "へ",
-            "start": 118.62,
-            "end": 118.94,
-            "score": 0.6976
+            "start": 119,
+            "end": 119.22,
+            "score": 0.9486
           }
         ],
         "review": {
@@ -4743,17 +4897,15 @@
           "note": ""
         },
         "candidateFlags": [
-          "dynamic-heads-retry",
-          "silence-adjustment-disabled",
           "low-model-score"
         ],
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
-          "backend": "whisper-dynamic",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:39:17.859Z",
-          "rangeStart": 115.48,
-          "rangeEnd": 119.07,
+          "backend": "whisper",
+          "runId": "line-realign-aQie3r",
+          "generatedAt": "2026-12-19T09:54:22.752Z",
+          "rangeStart": 115.78,
+          "rangeEnd": 119.27,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -4825,64 +4977,64 @@
             "reading": "ん"
           }
         ],
-        "start": 119.07,
-        "end": 122.44,
+        "start": 119.27,
+        "end": 122.74,
         "words": [
           {
             "text": "こ",
             "reading": "こ",
-            "start": 119.07,
-            "end": 119.81,
-            "score": 0.0011
+            "start": 119.27,
+            "end": 119.83,
+            "score": 0.0014
           },
           {
             "text": "んな",
             "reading": "んな",
-            "start": 119.81,
-            "end": 120.09,
-            "score": 0.9938
+            "start": 119.83,
+            "end": 120.11,
+            "score": 0.9948
           },
           {
             "text": "馬鹿",
             "reading": "ばか",
-            "start": 120.09,
+            "start": 120.11,
             "end": 120.67,
-            "score": 0.6264
+            "score": 0.6362
           },
           {
             "text": "な",
             "reading": "な",
             "start": 120.67,
             "end": 120.91,
-            "score": 0.9965
+            "score": 0.9976
           },
           {
             "text": "歌",
             "reading": "うた",
             "start": 120.91,
-            "end": 121.19,
-            "score": 0.8477
+            "end": 121.21,
+            "score": 0.8685
           },
           {
             "text": "です",
             "reading": "です",
-            "start": 121.19,
-            "end": 121.63,
-            "score": 0.0334
+            "start": 121.21,
+            "end": 121.55,
+            "score": 0.0438
           },
           {
             "text": "い",
             "reading": "い",
-            "start": 121.63,
-            "end": 122.05,
-            "score": 0.9347
+            "start": 121.55,
+            "end": 122.07,
+            "score": 0.9391
           },
           {
             "text": "ません",
             "reading": "ません",
-            "start": 122.05,
-            "end": 122.41,
-            "score": 0.9784
+            "start": 122.07,
+            "end": 122.53,
+            "score": 0.9945
           }
         ],
         "review": {
@@ -4896,10 +5048,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.611Z",
-          "rangeStart": 119.07,
-          "rangeEnd": 122.44,
+          "runId": "line-realign-UmISOE",
+          "generatedAt": "2026-12-19T09:54:40.498Z",
+          "rangeStart": 119.27,
+          "rangeEnd": 122.74,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -4951,49 +5103,49 @@
             "reading": "し"
           }
         ],
-        "start": 122.44,
-        "end": 127.44,
+        "start": 122.74,
+        "end": 127.74,
         "words": [
           {
             "text": "嗚呼",
             "reading": "ああ",
-            "start": 122.44,
-            "end": 123.18,
+            "start": 122.74,
+            "end": 123.48,
             "score": 0.729
           },
           {
             "text": "毎度",
             "reading": "まいど",
-            "start": 123.18,
-            "end": 124,
+            "start": 123.48,
+            "end": 124.3,
             "score": 0.6926
           },
           {
             "text": "あり",
             "reading": "あり",
-            "start": 124,
-            "end": 124.36,
+            "start": 124.3,
+            "end": 124.66,
             "score": 0.731
           },
           {
             "text": "が",
             "reading": "が",
-            "start": 124.36,
-            "end": 124.6,
+            "start": 124.66,
+            "end": 124.9,
             "score": 0.4989
           },
           {
             "text": "た",
             "reading": "た",
-            "start": 124.6,
-            "end": 124.86,
+            "start": 124.9,
+            "end": 125.16,
             "score": 0.7569
           },
           {
             "text": "し",
             "reading": "し",
-            "start": 124.86,
-            "end": 125,
+            "start": 125.16,
+            "end": 125.3,
             "score": 0.3259
           }
         ],
@@ -5121,7 +5273,7 @@
           }
         ],
         "start": 134.46,
-        "end": 142.183,
+        "end": 141.983,
         "words": [
           {
             "text": "微睡",
@@ -5225,13 +5377,19 @@
             "text": "まで",
             "reading": "まで",
             "start": 141.34,
-            "end": 141.8,
+            "end": 141.983,
             "score": 0.9955
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "CHI/1120",
+          "reviewedAt": "2026-12-19T09:55:02.815Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[134.46,141.983,[[\"微睡\",134.46,135.6],[\"んで\",135.6,136.1],[\"いた\",136.1,136.56],[\"い\",136.56,136.82],[\"き\",136.82,137.1],[\"み\",137.1,137.34],[\"みたい\",137.34,137.9],[\"に\",137.9,138.48],[\"この\",138.48,139.08],[\"宇宙\",139.08,139.94],[\"が\",139.94,140.52],[\"終\",140.52,140.88],[\"わ\",140.88,141.08],[\"る\",141.08,141.34],[\"まで\",141.34,141.983]]]"
         },
         "candidateFlags": [
           "low-model-score",
@@ -5351,118 +5509,166 @@
             "reading": "で"
           }
         ],
-        "start": 142.183,
-        "end": 150.042,
+        "start": 141.983,
+        "end": 149.35,
         "words": [
           {
             "text": "微睡",
             "reading": "まどろ",
-            "start": 142.183,
-            "end": 143.083,
-            "score": 0.221
+            "start": 142.206,
+            "end": 143.106,
+            "score": 0
           },
           {
-            "text": "んで",
-            "reading": "んで",
-            "start": 143.083,
-            "end": 143.563,
-            "score": 0.9618
+            "text": "ん",
+            "reading": "ん",
+            "start": 143.106,
+            "end": 143.206,
+            "score": 0.8989
           },
           {
-            "text": "いた",
-            "reading": "いた",
-            "start": 143.563,
-            "end": 143.943,
-            "score": 0.7862
+            "text": "で",
+            "reading": "で",
+            "start": 143.206,
+            "end": 143.406,
+            "score": 0.0432
           },
           {
             "text": "い",
             "reading": "い",
-            "start": 143.943,
-            "end": 144.203,
-            "score": 0.224
+            "start": 143.406,
+            "end": 143.506,
+            "score": 0.095
+          },
+          {
+            "text": "た",
+            "reading": "た",
+            "start": 143.506,
+            "end": 143.626,
+            "score": 0.6062
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": 143.626,
+            "end": 144.146,
+            "score": 0.0011
           },
           {
             "text": "き",
             "reading": "き",
-            "start": 144.203,
-            "end": 144.443,
-            "score": 0.5038
+            "start": 144.146,
+            "end": 144.406,
+            "score": 0.0011
           },
           {
             "text": "み",
             "reading": "み",
-            "start": 144.443,
-            "end": 144.743,
-            "score": 0.9892
+            "start": 144.406,
+            "end": 144.546,
+            "score": 0.0046
           },
           {
-            "text": "みたい",
-            "reading": "みたい",
-            "start": 144.743,
-            "end": 145.403,
-            "score": 0.985
+            "text": "み",
+            "reading": "み",
+            "start": 144.546,
+            "end": 145.146,
+            "score": 0.0008
+          },
+          {
+            "text": "た",
+            "reading": "た",
+            "start": 145.146,
+            "end": 145.326,
+            "score": 0.0071
+          },
+          {
+            "text": "い",
+            "reading": "い",
+            "start": 145.326,
+            "end": 145.486,
+            "score": 0.0025
           },
           {
             "text": "に",
             "reading": "に",
-            "start": 145.403,
-            "end": 146.063,
-            "score": 0.9907
+            "start": 145.486,
+            "end": 145.926,
+            "score": 0.491
           },
           {
-            "text": "この",
-            "reading": "この",
-            "start": 146.063,
-            "end": 146.543,
-            "score": 0.7542
+            "text": "こ",
+            "reading": "こ",
+            "start": 145.926,
+            "end": 146.266,
+            "score": 0.5098
+          },
+          {
+            "text": "の",
+            "reading": "の",
+            "start": 146.266,
+            "end": 146.726,
+            "score": 0.4612
           },
           {
             "text": "宇宙",
             "reading": "うちゅう",
-            "start": 146.543,
-            "end": 147.343,
-            "score": 0.9988
+            "start": 146.726,
+            "end": 147.326,
+            "score": 0.0006
           },
           {
             "text": "が",
             "reading": "が",
-            "start": 147.343,
-            "end": 147.983,
-            "score": 0.9927
+            "start": 147.326,
+            "end": 147.906,
+            "score": 0.0001
           },
           {
             "text": "終",
             "reading": "お",
-            "start": 147.983,
-            "end": 148.363,
-            "score": 0.5823
+            "start": 147.906,
+            "end": 148.126,
+            "score": 0
           },
           {
             "text": "わ",
             "reading": "わ",
-            "start": 148.363,
-            "end": 148.563,
-            "score": 0.9849
+            "start": 148.126,
+            "end": 148.426,
+            "score": 0.013
           },
           {
             "text": "る",
             "reading": "る",
-            "start": 148.563,
-            "end": 148.803,
-            "score": 0.9986
+            "start": 148.426,
+            "end": 148.746,
+            "score": 0.0105
           },
           {
-            "text": "まで",
-            "reading": "まで",
-            "start": 148.803,
-            "end": 149.323,
-            "score": 0.9654
+            "text": "ま",
+            "reading": "ま",
+            "start": 148.746,
+            "end": 148.866,
+            "score": 0.0181
+          },
+          {
+            "text": "で",
+            "reading": "で",
+            "start": 148.866,
+            "end": 148.886,
+            "score": 0.0036
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "CHI/1120",
+          "reviewedAt": "2026-12-19T10:26:15.873Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[141.983,149.35,[[\"微睡\",142.206,143.106],[\"ん\",143.106,143.206],[\"で\",143.206,143.406],[\"い\",143.406,143.506],[\"た\",143.506,143.626],[\"い\",143.626,144.146],[\"き\",144.146,144.406],[\"み\",144.406,144.546],[\"み\",144.546,145.146],[\"た\",145.146,145.326],[\"い\",145.326,145.486],[\"に\",145.486,145.926],[\"こ\",145.926,146.266],[\"の\",146.266,146.726],[\"宇宙\",146.726,147.326],[\"が\",147.326,147.906],[\"終\",147.906,148.126],[\"わ\",148.126,148.426],[\"る\",148.426,148.746],[\"ま\",148.746,148.866],[\"で\",148.866,148.886]]]"
         },
         "candidateFlags": [
           "low-model-score",
@@ -5470,18 +5676,18 @@
         ],
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
-          "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.611Z",
-          "rangeStart": 142.183,
-          "rangeEnd": 150.042,
+          "backend": "ctc",
+          "runId": "line-realign-IXKsuH",
+          "generatedAt": "2026-12-19T09:57:42.528Z",
+          "rangeStart": 141.983,
+          "rangeEnd": 149.35,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
           "models": {
-            "whisper": {
-              "id": "openai/whisper-medium",
-              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            "ja": {
+              "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+              "revision": "cf031e020336460d15a417eba710bbc5bb43be9a"
             }
           }
         }
@@ -5582,172 +5788,178 @@
             "reading": "で"
           }
         ],
-        "start": 149.15,
-        "end": 156.5,
+        "start": 149.35,
+        "end": 156.7,
         "words": [
           {
             "text": "微睡",
             "reading": "まどろ",
-            "start": 151.273,
-            "end": 151.673,
+            "start": 149.4,
+            "end": 150.54,
             "score": 0.0001
           },
           {
             "text": "ん",
             "reading": "ん",
-            "start": 152.053,
-            "end": 152.073,
-            "score": 0.0147
+            "start": 150.54,
+            "end": 150.74,
+            "score": 0.0124
           },
           {
             "text": "で",
             "reading": "で",
-            "start": 152.133,
-            "end": 152.153,
-            "score": 0.7144
+            "start": 150.74,
+            "end": 150.96,
+            "score": 0.6545
           },
           {
             "text": "い",
             "reading": "い",
-            "start": 152.333,
-            "end": 152.353,
-            "score": 0.084
+            "start": 150.96,
+            "end": 151.12,
+            "score": 0.0831
           },
           {
             "text": "た",
             "reading": "た",
-            "start": 152.513,
-            "end": 152.533,
-            "score": 0.8724
+            "start": 151.12,
+            "end": 151.33,
+            "score": 0.802
           },
           {
             "text": "い",
             "reading": "い",
-            "start": 152.693,
-            "end": 152.713,
+            "start": 151.33,
+            "end": 151.6,
             "score": 0
           },
           {
             "text": "き",
             "reading": "き",
-            "start": 152.933,
-            "end": 152.953,
-            "score": 0.0001
+            "start": 151.6,
+            "end": 151.88,
+            "score": 0.0002
           },
           {
             "text": "み",
             "reading": "み",
-            "start": 152.973,
-            "end": 152.993,
-            "score": 0.0134
+            "start": 151.88,
+            "end": 152.14,
+            "score": 0.0144
           },
           {
             "text": "み",
             "reading": "み",
-            "start": 153.013,
-            "end": 153.033,
-            "score": 0.0001
+            "start": 152.14,
+            "end": 152.46,
+            "score": 0.0002
           },
           {
             "text": "た",
             "reading": "た",
-            "start": 153.113,
-            "end": 153.133,
-            "score": 0.9629
+            "start": 152.46,
+            "end": 152.68,
+            "score": 0.9352
           },
           {
             "text": "い",
             "reading": "い",
-            "start": 153.393,
-            "end": 153.413,
-            "score": 0.0386
+            "start": 152.68,
+            "end": 152.89,
+            "score": 0.0692
           },
           {
             "text": "に",
             "reading": "に",
-            "start": 153.413,
-            "end": 153.433,
-            "score": 0.0318
+            "start": 152.89,
+            "end": 153.37,
+            "score": 0.04
           },
           {
             "text": "こ",
             "reading": "こ",
-            "start": 153.633,
-            "end": 153.673,
-            "score": 0.7309
+            "start": 153.37,
+            "end": 153.73,
+            "score": 0.9021
           },
           {
             "text": "の",
             "reading": "の",
-            "start": 153.733,
-            "end": 153.753,
-            "score": 0.0017
+            "start": 153.73,
+            "end": 154.013,
+            "score": 0.0023
           },
           {
             "text": "宇宙",
             "reading": "うちゅう",
             "start": 154.013,
-            "end": 154.353,
+            "end": 154.713,
             "score": 0
           },
           {
             "text": "が",
             "reading": "が",
             "start": 154.713,
-            "end": 154.733,
-            "score": 0.016
+            "end": 155.173,
+            "score": 0.0394
           },
           {
             "text": "終",
             "reading": "お",
             "start": 155.173,
-            "end": 155.193,
+            "end": 155.52,
             "score": 0
           },
           {
             "text": "わ",
             "reading": "わ",
-            "start": 155.573,
-            "end": 155.593,
-            "score": 0.0027
+            "start": 155.52,
+            "end": 155.87,
+            "score": 0.011
           },
           {
             "text": "る",
             "reading": "る",
-            "start": 156.033,
-            "end": 156.053,
-            "score": 0.0805
+            "start": 155.87,
+            "end": 156.14,
+            "score": 0.0616
           },
           {
             "text": "ま",
             "reading": "ま",
-            "start": 156.213,
-            "end": 156.233,
-            "score": 0.0222
+            "start": 156.14,
+            "end": 156.36,
+            "score": 0.0062
           },
           {
             "text": "で",
             "reading": "で",
-            "start": 156.413,
-            "end": 156.433,
-            "score": 0.0014
+            "start": 156.36,
+            "end": 156.65,
+            "score": 0.0038
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "CHI/1120",
+          "reviewedAt": "2026-12-19T10:39:20.697Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[149.35,156.7,[[\"微睡\",149.4,150.54],[\"ん\",150.54,150.74],[\"で\",150.74,150.96],[\"い\",150.96,151.12],[\"た\",151.12,151.33],[\"い\",151.33,151.6],[\"き\",151.6,151.88],[\"み\",151.88,152.14],[\"み\",152.14,152.46],[\"た\",152.46,152.68],[\"い\",152.68,152.89],[\"に\",152.89,153.37],[\"こ\",153.37,153.73],[\"の\",153.73,154.013],[\"宇宙\",154.013,154.713],[\"が\",154.713,155.173],[\"終\",155.173,155.52],[\"わ\",155.52,155.87],[\"る\",155.87,156.14],[\"ま\",156.14,156.36],[\"で\",156.36,156.65]]]"
         },
         "candidateFlags": [
           "low-model-score",
           "repeated-occurrence-listen"
         ],
-        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "candidateBasis": "Manual timing adjustment from slowed mix.wav; word listening pending",
         "wordAlignment": {
           "backend": "ctc",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:34:26.420Z",
-          "rangeStart": 149.15,
-          "rangeEnd": 156.5,
+          "runId": "line-realign-o7gMoH",
+          "generatedAt": "2026-12-19T10:28:20.227Z",
+          "rangeStart": 149.35,
+          "rangeEnd": 156.7,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -5851,120 +6063,120 @@
             "reading": "で"
           }
         ],
-        "start": 156.5,
+        "start": 156.7,
         "end": 164.26,
         "words": [
           {
             "text": "微睡",
             "reading": "まどろ",
-            "start": 156.5,
-            "end": 157.82,
-            "score": 0.3114
+            "start": 156.7,
+            "end": 158.02,
+            "score": 0.3762
           },
           {
             "text": "んで",
             "reading": "んで",
-            "start": 157.82,
-            "end": 158.46,
-            "score": 0.3537
+            "start": 158.02,
+            "end": 158.52,
+            "score": 0.4355
           },
           {
             "text": "いた",
             "reading": "いた",
-            "start": 158.46,
-            "end": 158.82,
-            "score": 0.437
+            "start": 158.52,
+            "end": 158.86,
+            "score": 0.5068
           },
           {
             "text": "い",
             "reading": "い",
-            "start": 158.82,
-            "end": 159.14,
-            "score": 0.2025
+            "start": 158.86,
+            "end": 159.12,
+            "score": 0.0297
           },
           {
             "text": "き",
             "reading": "き",
-            "start": 159.14,
+            "start": 159.12,
             "end": 159.4,
-            "score": 0.5035
+            "score": 0.5037
           },
           {
             "text": "み",
             "reading": "み",
             "start": 159.4,
             "end": 159.7,
-            "score": 0.9776
+            "score": 0.9891
           },
           {
             "text": "と",
             "reading": "と",
             "start": 159.7,
-            "end": 159.92,
-            "score": 0.9867
+            "end": 159.86,
+            "score": 0.9903
           },
           {
             "text": "一緒",
             "reading": "いっしょ",
-            "start": 159.92,
-            "end": 160.26,
-            "score": 0.9705
+            "start": 159.86,
+            "end": 160.24,
+            "score": 0.9741
           },
           {
             "text": "に",
             "reading": "に",
-            "start": 160.26,
+            "start": 160.24,
             "end": 160.78,
-            "score": 0.9996
+            "score": 0.9997
           },
           {
             "text": "この",
             "reading": "この",
             "start": 160.78,
             "end": 161.3,
-            "score": 0.7169
+            "score": 0.7489
           },
           {
             "text": "世界",
             "reading": "せかい",
             "start": 161.3,
-            "end": 162.12,
-            "score": 0.9752
+            "end": 162.1,
+            "score": 0.9751
           },
           {
             "text": "が",
             "reading": "が",
-            "start": 162.12,
-            "end": 162.82,
-            "score": 0.9914
+            "start": 162.1,
+            "end": 162.8,
+            "score": 0.9928
           },
           {
             "text": "終",
             "reading": "お",
-            "start": 162.82,
+            "start": 162.8,
             "end": 163.24,
-            "score": 0.5968
+            "score": 0.6072
           },
           {
             "text": "わ",
             "reading": "わ",
             "start": 163.24,
             "end": 163.38,
-            "score": 0.9801
+            "score": 0.9808
           },
           {
             "text": "る",
             "reading": "る",
             "start": 163.38,
             "end": 163.66,
-            "score": 0.9981
+            "score": 0.9984
           },
           {
             "text": "まで",
             "reading": "まで",
             "start": 163.66,
             "end": 164.16,
-            "score": 0.9944
+            "score": 0.9946
           }
         ],
         "review": {
@@ -5977,9 +6189,9 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.611Z",
-          "rangeStart": 156.5,
+          "runId": "line-realign-PjwLK9",
+          "generatedAt": "2026-12-19T09:58:40.282Z",
+          "rangeStart": 156.7,
           "rangeEnd": 164.26,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
@@ -6045,67 +6257,67 @@
           }
         ],
         "start": 164.26,
-        "end": 165.81,
+        "end": 166.01,
         "words": [
           {
             "text": "ヒ",
             "reading": "ヒ",
-            "start": null,
-            "end": null
+            "start": 164.26,
+            "end": 164.435
           },
           {
             "text": "ッ",
             "reading": "ッ",
-            "start": null,
-            "end": null
+            "start": 164.435,
+            "end": 164.61
           },
           {
             "text": "ピ",
             "reading": "ピ",
-            "start": null,
-            "end": null
+            "start": 164.61,
+            "end": 164.785
           },
           {
             "text": "ヒ",
             "reading": "ヒ",
-            "start": null,
-            "end": null
+            "start": 164.785,
+            "end": 164.96
           },
           {
             "text": "ッ",
             "reading": "ッ",
-            "start": null,
-            "end": null
+            "start": 164.96,
+            "end": 165.135
           },
           {
             "text": "ピ",
             "reading": "ピ",
-            "start": null,
-            "end": null
+            "start": 165.135,
+            "end": 165.31
           },
           {
             "text": "シ",
             "reading": "シ",
-            "start": null,
-            "end": null
+            "start": 165.31,
+            "end": 165.485
           },
           {
             "text": "ェ",
             "reading": "ェ",
-            "start": null,
-            "end": null
+            "start": 165.485,
+            "end": 165.66
           },
           {
             "text": "イ",
             "reading": "イ",
-            "start": null,
-            "end": null
+            "start": 165.66,
+            "end": 165.835
           },
           {
             "text": "ク",
             "reading": "ク",
-            "start": null,
-            "end": null
+            "start": 165.835,
+            "end": 166.01
           }
         ],
         "review": {
@@ -6169,74 +6381,74 @@
             "reading": "で"
           }
         ],
-        "start": 165.81,
-        "end": 167.57,
+        "start": 166.01,
+        "end": 167.87,
         "words": [
           {
             "text": "ダ",
             "reading": "ダ",
-            "start": null,
-            "end": null
+            "start": 166.01,
+            "end": 166.179
           },
           {
             "text": "ン",
             "reading": "ン",
-            "start": null,
-            "end": null
+            "start": 166.179,
+            "end": 166.348
           },
           {
             "text": "デ",
             "reading": "デ",
-            "start": null,
-            "end": null
+            "start": 166.348,
+            "end": 166.517
           },
           {
             "text": "ィ",
             "reading": "ィ",
-            "start": null,
-            "end": null
+            "start": 166.517,
+            "end": 166.686
           },
           {
             "text": "ダ",
             "reading": "ダ",
-            "start": null,
-            "end": null
+            "start": 166.686,
+            "end": 166.855
           },
           {
             "text": "ン",
             "reading": "ン",
-            "start": null,
-            "end": null
+            "start": 166.855,
+            "end": 167.025
           },
           {
             "text": "デ",
             "reading": "デ",
-            "start": null,
-            "end": null
+            "start": 167.025,
+            "end": 167.194
           },
           {
             "text": "ィ",
             "reading": "ィ",
-            "start": null,
-            "end": null
+            "start": 167.194,
+            "end": 167.363
           },
           {
             "text": "ド",
             "reading": "ド",
-            "start": null,
-            "end": null
+            "start": 167.363,
+            "end": 167.532
           },
           {
             "text": "ン",
             "reading": "ン",
-            "start": null,
-            "end": null
+            "start": 167.532,
+            "end": 167.701
           },
           {
             "text": "で",
             "reading": "で",
-            "start": null,
-            "end": null
+            "start": 167.701,
+            "end": 167.87
           }
         ],
         "review": {
@@ -6320,92 +6532,120 @@
             "reading": "ね"
           }
         ],
-        "start": 167.57,
-        "end": 170.93,
+        "start": 167.87,
+        "end": 171.23,
         "words": [
           {
             "text": "ク",
             "reading": "ク",
-            "start": 167.57,
-            "end": 167.89,
-            "score": 0.0043
+            "start": 168.433,
+            "end": 168.533,
+            "score": 0.0003
           },
           {
             "text": "ラ",
             "reading": "ラ",
-            "start": 167.89,
-            "end": 168.35,
-            "score": 0.8093
+            "start": 168.533,
+            "end": 168.613,
+            "score": 0.7484
           },
           {
-            "text": "ンベ",
-            "reading": "ンベ",
-            "start": 168.35,
-            "end": 168.53,
-            "score": 0.6636
+            "text": "ン",
+            "reading": "ン",
+            "start": 168.613,
+            "end": 168.653,
+            "score": 0.0003
+          },
+          {
+            "text": "ベ",
+            "reading": "ベ",
+            "start": 168.653,
+            "end": 168.733,
+            "score": 0.0479
           },
           {
             "text": "リ",
             "reading": "リ",
-            "start": 168.53,
-            "end": 168.69,
-            "score": 0.982
+            "start": 168.733,
+            "end": 169.033,
+            "score": 0.0019
           },
           {
             "text": "ー",
             "reading": "ー",
-            "start": 168.69,
-            "end": 169.07,
-            "score": 0.9524
+            "start": 169.033,
+            "end": 169.113,
+            "score": 0.3516
           },
           {
             "text": "の",
             "reading": "の",
-            "start": 169.07,
-            "end": 169.27,
-            "score": 0.9216
+            "start": 169.113,
+            "end": 169.333,
+            "score": 0.006
           },
           {
-            "text": "ジャ",
-            "reading": "ジャ",
-            "start": 169.27,
-            "end": 169.39,
-            "score": 0.541
+            "text": "ジ",
+            "reading": "ジ",
+            "start": 169.333,
+            "end": 169.413,
+            "score": 0.0041
+          },
+          {
+            "text": "ャ",
+            "reading": "ャ",
+            "start": 169.413,
+            "end": 169.613,
+            "score": 0.002
           },
           {
             "text": "ム",
             "reading": "ム",
-            "start": 169.39,
-            "end": 169.73,
-            "score": 0.8996
+            "start": 169.613,
+            "end": 169.813,
+            "score": 0.297
           },
           {
-            "text": "でも",
-            "reading": "でも",
-            "start": 169.73,
-            "end": 170.01,
-            "score": 0.2072
+            "text": "で",
+            "reading": "で",
+            "start": 169.813,
+            "end": 170.053,
+            "score": 0.0001
+          },
+          {
+            "text": "も",
+            "reading": "も",
+            "start": 170.053,
+            "end": 170.333,
+            "score": 0.8738
           },
           {
             "text": "作",
             "reading": "つく",
-            "start": 170.01,
-            "end": 170.47,
-            "score": 0.6724
+            "start": 170.333,
+            "end": 170.873,
+            "score": 0
           },
           {
-            "text": "ろう",
-            "reading": "ろう",
-            "start": 170.47,
-            "end": 170.69,
-            "score": 0.9914
+            "text": "ろ",
+            "reading": "ろ",
+            "start": 170.873,
+            "end": 170.913,
+            "score": 0.1787
+          },
+          {
+            "text": "う",
+            "reading": "う",
+            "start": 170.913,
+            "end": 171.073,
+            "score": 0.3011
           },
           {
             "text": "ね",
             "reading": "ね",
-            "start": 170.69,
-            "end": 170.91,
-            "score": 0.1172
+            "start": 171.073,
+            "end": 171.093,
+            "score": 0.0001
           }
         ],
         "review": {
@@ -6413,24 +6653,23 @@
           "note": ""
         },
         "candidateFlags": [
-          "dynamic-heads-retry",
-          "silence-adjustment-disabled",
-          "low-model-score"
+          "low-model-score",
+          "repeated-occurrence-listen"
         ],
-        "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
+        "candidateBasis": "automatic-audio-alignment within current line bounds; ends connected to next starts; word listening pending",
         "wordAlignment": {
-          "backend": "whisper-dynamic",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:39:17.859Z",
-          "rangeStart": 167.57,
-          "rangeEnd": 170.93,
+          "backend": "ctc",
+          "runId": "line-realign-50rrsS",
+          "generatedAt": "2026-12-19T11:06:04.621Z",
+          "rangeStart": 167.87,
+          "rangeEnd": 171.23,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
           "models": {
-            "whisper": {
-              "id": "openai/whisper-medium",
-              "sha256": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1"
+            "ja": {
+              "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+              "revision": "cf031e020336460d15a417eba710bbc5bb43be9a"
             }
           }
         }
@@ -6535,57 +6774,57 @@
             "reading": "て"
           }
         ],
-        "start": 170.93,
-        "end": 178.58,
+        "start": 171.23,
+        "end": 178.88,
         "words": [
           {
             "text": "パ",
             "reading": "パ",
-            "start": 170.93,
-            "end": 171.95,
-            "score": 0.4928
+            "start": 171.23,
+            "end": 171.91,
+            "score": 0.4888
           },
           {
             "text": "ン",
             "reading": "ン",
-            "start": 171.95,
+            "start": 171.91,
             "end": 172.05,
-            "score": 0.9558
+            "score": 0.9734
           },
           {
             "text": "ケ",
             "reading": "ケ",
             "start": 172.05,
-            "end": 172.29,
-            "score": 0.9923
+            "end": 172.31,
+            "score": 0.9933
           },
           {
             "text": "ー",
             "reading": "ー",
-            "start": 172.29,
-            "end": 172.31,
-            "score": 0.973
+            "start": 172.31,
+            "end": 172.37,
+            "score": 0.9671
           },
           {
             "text": "キ",
             "reading": "キ",
-            "start": 172.31,
-            "end": 172.47,
-            "score": 0.9988
+            "start": 172.37,
+            "end": 172.49,
+            "score": 0.9981
           },
           {
             "text": "と",
             "reading": "と",
-            "start": 172.47,
+            "start": 172.49,
             "end": 172.73,
-            "score": 0.8626
+            "score": 0.9314
           },
           {
             "text": "一緒",
             "reading": "いっしょ",
             "start": 172.73,
             "end": 173.43,
-            "score": 0.963
+            "score": 0.9598
           },
           {
             "text": "に",
@@ -6599,77 +6838,77 @@
             "reading": "たべ",
             "start": 173.69,
             "end": 174.01,
-            "score": 0.9757
+            "score": 0.9821
           },
           {
             "text": "よう",
             "reading": "よう",
             "start": 174.01,
             "end": 174.51,
-            "score": 0.9819
+            "score": 0.9792
           },
           {
             "text": "ね",
             "reading": "ね",
             "start": 174.51,
-            "end": 174.93,
-            "score": 0.9682
+            "end": 174.89,
+            "score": 0.9705
           },
           {
             "text": "ほ",
             "reading": "ほ",
-            "start": 174.93,
+            "start": 174.89,
             "end": 175.29,
-            "score": 0.7994
+            "score": 0.8172
           },
           {
             "text": "ら",
             "reading": "ら",
             "start": 175.29,
-            "end": 175.49,
-            "score": 0.9988
+            "end": 175.47,
+            "score": 0.999
           },
           {
             "text": "丁寧",
             "reading": "ていねい",
-            "start": 175.49,
+            "start": 175.47,
             "end": 176.05,
-            "score": 0.5328
+            "score": 0.5307
           },
           {
             "text": "に",
             "reading": "に",
             "start": 176.05,
             "end": 176.31,
-            "score": 0.9882
+            "score": 0.9892
           },
           {
             "text": "切",
             "reading": "き",
             "start": 176.31,
             "end": 176.43,
-            "score": 0.5988
+            "score": 0.7129
           },
           {
             "text": "り",
             "reading": "り",
             "start": 176.43,
             "end": 176.73,
-            "score": 0.0042
+            "score": 0.0045
           },
           {
             "text": "分",
             "reading": "わ",
             "start": 176.73,
             "end": 176.91,
-            "score": 0.8228
+            "score": 0.8789
           },
           {
             "text": "けて",
             "reading": "けて",
             "start": 176.91,
-            "end": 177.67,
-            "score": 0.9916
+            "end": 178.01,
+            "score": 0.9907
           }
         ],
         "review": {
@@ -6683,10 +6922,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.611Z",
-          "rangeStart": 170.93,
-          "rangeEnd": 178.58,
+          "runId": "line-realign-e62ap8",
+          "generatedAt": "2026-12-19T10:00:01.471Z",
+          "rangeStart": 171.23,
+          "rangeEnd": 178.88,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -6750,68 +6989,68 @@
             "reading": "ク"
           }
         ],
-        "start": 178.58,
-        "end": 180.51,
+        "start": 178.88,
+        "end": 180.91,
         "words": [
           {
             "text": "ヒ",
             "reading": "ヒ",
-            "start": null,
-            "end": null
+            "start": 178.88,
+            "end": 179.083
           },
           {
             "text": "ッ",
             "reading": "ッ",
-            "start": null,
-            "end": null
+            "start": 179.083,
+            "end": 179.286
           },
           {
             "text": "ピ",
             "reading": "ピ",
-            "start": null,
-            "end": null
+            "start": 179.286,
+            "end": 179.489
           },
           {
             "text": "ヒ",
             "reading": "ヒ",
-            "start": null,
-            "end": null
+            "start": 179.489,
+            "end": 179.692
           },
           {
             "text": "ッ",
             "reading": "ッ",
-            "start": null,
-            "end": null
+            "start": 179.692,
+            "end": 179.895
           },
           {
             "text": "ピ",
             "reading": "ピ",
-            "start": null,
-            "end": null
+            "start": 179.895,
+            "end": 180.098
           },
           {
             "text": "シ",
             "reading": "シ",
-            "start": null,
-            "end": null
+            "start": 180.098,
+            "end": 180.301
           },
           {
             "text": "ェ",
             "reading": "ェ",
-            "start": null,
-            "end": null
+            "start": 180.301,
+            "end": 180.504
           },
           {
             "text": "イ",
             "reading": "イ",
-            "start": null,
-            "end": null
+            "start": 180.504,
+            "end": 180.707
           },
           {
             "text": "ク",
             "reading": "ク",
-            "start": null,
-            "end": null
+            "start": 180.707,
+            "end": 180.91
           }
         ],
         "review": {
@@ -6875,64 +7114,64 @@
             "reading": "で"
           }
         ],
-        "start": 179.873,
-        "end": 182.613,
+        "start": 180.91,
+        "end": 182.713,
         "words": [
           {
             "text": "ダ",
             "reading": "ダ",
-            "start": 179.873,
-            "end": 180.853,
-            "score": 0.0006
+            "start": 180.91,
+            "end": 181.43,
+            "score": 0.4849
           },
           {
             "text": "ンデ",
             "reading": "ンデ",
-            "start": 180.853,
-            "end": 181.613,
-            "score": 0.8694
+            "start": 181.43,
+            "end": 181.73,
+            "score": 0.9376
           },
           {
             "text": "ィ",
             "reading": "ィ",
-            "start": 181.613,
-            "end": 181.693,
-            "score": 0.1453
+            "start": 181.73,
+            "end": 181.95,
+            "score": 0.6702
           },
           {
             "text": "ダ",
             "reading": "ダ",
-            "start": 181.693,
-            "end": 181.853,
-            "score": 0.2905
+            "start": 181.95,
+            "end": 182.09,
+            "score": 0.2743
           },
           {
             "text": "ンデ",
             "reading": "ンデ",
-            "start": 181.853,
-            "end": 182.293,
-            "score": 0.995
+            "start": 182.09,
+            "end": 182.41,
+            "score": 0.9908
           },
           {
             "text": "ィ",
             "reading": "ィ",
-            "start": 182.293,
-            "end": 182.333,
-            "score": 0.9206
+            "start": 182.41,
+            "end": 182.55,
+            "score": 0.9697
           },
           {
             "text": "ドン",
             "reading": "ドン",
-            "start": 182.333,
-            "end": 182.513,
-            "score": 0.0638
+            "start": 182.55,
+            "end": 182.61,
+            "score": 0.1115
           },
           {
             "text": "で",
             "reading": "で",
-            "start": 182.513,
-            "end": 182.593,
-            "score": 0.0611
+            "start": 182.61,
+            "end": 182.69,
+            "score": 0.1681
           }
         ],
         "review": {
@@ -6940,17 +7179,15 @@
           "note": ""
         },
         "candidateFlags": [
-          "dynamic-heads-retry",
-          "silence-adjustment-disabled",
-          "low-model-score"
+          "repeated-occurrence-listen"
         ],
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
-          "backend": "whisper-dynamic",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:39:17.859Z",
-          "rangeStart": 179.873,
-          "rangeEnd": 182.613,
+          "backend": "whisper",
+          "runId": "line-realign-rGO0hb",
+          "generatedAt": "2026-12-19T10:00:39.418Z",
+          "rangeStart": 180.91,
+          "rangeEnd": 182.713,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -7014,57 +7251,57 @@
             "reading": "え"
           }
         ],
-        "start": 182.34,
+        "start": 182.713,
         "end": 186.02,
         "words": [
           {
             "text": "全部",
             "reading": "ぜんぶ",
-            "start": 182.34,
-            "end": 183.22,
-            "score": 0.118
+            "start": 182.713,
+            "end": 183.513,
+            "score": 0.4749
           },
           {
             "text": "頬張",
             "reading": "ほおば",
-            "start": 183.22,
-            "end": 184.24,
-            "score": 0.7562
+            "start": 183.513,
+            "end": 184.253,
+            "score": 0.7437
           },
           {
             "text": "って",
             "reading": "って",
-            "start": 184.24,
-            "end": 184.48,
-            "score": 0.9929
+            "start": 184.253,
+            "end": 184.473,
+            "score": 0.9937
           },
           {
             "text": "隠",
             "reading": "かく",
-            "start": 184.48,
-            "end": 185.12,
-            "score": 0.9518
+            "start": 184.473,
+            "end": 185.113,
+            "score": 0.9552
           },
           {
             "text": "して",
             "reading": "して",
-            "start": 185.12,
-            "end": 185.46,
-            "score": 0.9878
+            "start": 185.113,
+            "end": 185.433,
+            "score": 0.9884
           },
           {
             "text": "しま",
             "reading": "しま",
-            "start": 185.46,
-            "end": 185.8,
-            "score": 0.997
+            "start": 185.433,
+            "end": 185.813,
+            "score": 0.9922
           },
           {
             "text": "え",
             "reading": "え",
-            "start": 185.8,
-            "end": 186,
-            "score": 0.5454
+            "start": 185.813,
+            "end": 185.993,
+            "score": 0.9347
           }
         ],
         "review": {
@@ -7077,9 +7314,9 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.611Z",
-          "rangeStart": 182.34,
+          "runId": "line-realign-oqdpJN",
+          "generatedAt": "2026-12-19T10:03:09.101Z",
+          "rangeStart": 182.713,
           "rangeEnd": 186.02,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
@@ -7153,91 +7390,91 @@
           }
         ],
         "start": 186.02,
-        "end": 189.31,
+        "end": 189.71,
         "words": [
           {
             "text": "や",
             "reading": "や",
             "start": 186.02,
-            "end": 186.62,
-            "score": 0.5048
+            "end": 186.92,
+            "score": 0.001
           },
           {
             "text": "が",
             "reading": "が",
-            "start": 186.62,
-            "end": 186.92,
-            "score": 0.9866
+            "start": 186.92,
+            "end": 187.18,
+            "score": 0.987
           },
           {
             "text": "て",
             "reading": "て",
-            "start": 186.92,
-            "end": 187.28,
-            "score": 0.9977
+            "start": 187.18,
+            "end": 187.5,
+            "score": 0.9979
           },
           {
             "text": "熱",
             "reading": "あつ",
-            "start": 187.28,
-            "end": 187.8,
-            "score": 0.0045
+            "start": 187.5,
+            "end": 187.78,
+            "score": 0.0065
           },
           {
             "text": "さ",
             "reading": "さ",
-            "start": 187.8,
-            "end": 187.92,
-            "score": 0.9829
+            "start": 187.78,
+            "end": 188.12,
+            "score": 0.9904
           },
           {
             "text": "に",
             "reading": "に",
-            "start": 187.92,
-            "end": 188.16,
-            "score": 0.9822
+            "start": 188.12,
+            "end": 188.36,
+            "score": 0.9868
           },
           {
             "text": "も",
             "reading": "も",
-            "start": 188.16,
-            "end": 188.24,
-            "score": 0.0553
+            "start": 188.36,
+            "end": 188.6,
+            "score": 0.0754
           },
           {
             "text": "耐",
             "reading": "た",
-            "start": 188.24,
-            "end": 188.6,
-            "score": 0.6441
+            "start": 188.6,
+            "end": 188.84,
+            "score": 0.71
           },
           {
             "text": "え",
             "reading": "え",
-            "start": 188.6,
-            "end": 188.82,
-            "score": 0.9955
+            "start": 188.84,
+            "end": 189.16,
+            "score": 0.99
           },
           {
             "text": "か",
             "reading": "か",
-            "start": 188.82,
-            "end": 189.06,
-            "score": 0.1143
+            "start": 189.16,
+            "end": 189.32,
+            "score": 0.2102
           },
           {
             "text": "ね",
             "reading": "ね",
-            "start": 189.06,
-            "end": 189.24,
-            "score": 0.0109
+            "start": 189.32,
+            "end": 189.48,
+            "score": 0.0251
           },
           {
             "text": "て",
             "reading": "て",
-            "start": 189.24,
-            "end": 189.28,
-            "score": 0.0598
+            "start": 189.48,
+            "end": 189.6,
+            "score": 0.6562
           }
         ],
         "review": {
@@ -7245,17 +7482,16 @@
           "note": ""
         },
         "candidateFlags": [
-          "dynamic-heads-retry",
-          "silence-adjustment-disabled",
-          "low-model-score"
+          "low-model-score",
+          "repeated-occurrence-listen"
         ],
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
-          "backend": "whisper-dynamic",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:39:17.860Z",
+          "backend": "whisper",
+          "runId": "line-realign-1P1TwO",
+          "generatedAt": "2026-12-19T10:03:42.548Z",
           "rangeStart": 186.02,
-          "rangeEnd": 189.31,
+          "rangeEnd": 189.71,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -7315,69 +7551,75 @@
             "reading": "た"
           }
         ],
-        "start": 189.31,
-        "end": 193.36,
+        "start": 189.71,
+        "end": 193.66,
         "words": [
           {
             "text": "嗚呼",
             "reading": "ああ",
-            "start": 189.31,
-            "end": 190.51,
+            "start": 189.71,
+            "end": 190.05,
             "score": 0.6381
           },
           {
             "text": "き",
             "reading": "き",
-            "start": 190.51,
-            "end": 190.55,
+            "start": 190.05,
+            "end": 190.46,
             "score": 0.0134
           },
           {
             "text": "み",
             "reading": "み",
-            "start": 190.55,
-            "end": 190.81,
+            "start": 190.46,
+            "end": 190.7,
             "score": 0.0139
           },
           {
             "text": "は",
             "reading": "は",
-            "start": 190.81,
-            "end": 191.01,
+            "start": 190.7,
+            "end": 191.03,
             "score": 0.5878
           },
           {
             "text": "吐",
             "reading": "は",
-            "start": 191.01,
-            "end": 191.39,
+            "start": 191.03,
+            "end": 191.21,
             "score": 0.4885
           },
           {
             "text": "き",
             "reading": "き",
-            "start": 191.39,
-            "end": 191.53,
+            "start": 191.21,
+            "end": 191.44,
             "score": 0.9955
           },
           {
             "text": "出",
             "reading": "だ",
-            "start": 191.53,
-            "end": 191.77,
+            "start": 191.44,
+            "end": 191.75,
             "score": 0.9403
           },
           {
             "text": "した",
             "reading": "した",
-            "start": 191.77,
-            "end": 192.35,
+            "start": 191.75,
+            "end": 192.75,
             "score": 0.9026
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "CHI/1120",
+          "reviewedAt": "2026-12-19T10:08:15.512Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[189.71,193.66,[[\"嗚呼\",189.71,190.05],[\"き\",190.05,190.46],[\"み\",190.46,190.7],[\"は\",190.7,191.03],[\"吐\",191.03,191.21],[\"き\",191.21,191.44],[\"出\",191.44,191.75],[\"した\",191.75,192.75]]]"
         },
         "candidateFlags": [
           "low-model-score",
@@ -7461,64 +7703,64 @@
             "reading": "ん"
           }
         ],
-        "start": 193.36,
-        "end": 196.96,
+        "start": 193.66,
+        "end": 197.16,
         "words": [
           {
             "text": "こ",
             "reading": "こ",
-            "start": 193.36,
-            "end": 194.28,
-            "score": 0.0014
+            "start": 193.66,
+            "end": 194.3,
+            "score": 0.0013
           },
           {
             "text": "んな",
             "reading": "んな",
-            "start": 194.28,
+            "start": 194.3,
             "end": 194.52,
-            "score": 0.9931
+            "score": 0.9936
           },
           {
             "text": "馬鹿",
             "reading": "ばか",
             "start": 194.52,
             "end": 195.08,
-            "score": 0.536
+            "score": 0.5303
           },
           {
             "text": "な",
             "reading": "な",
             "start": 195.08,
-            "end": 195.36,
-            "score": 0.9941
+            "end": 195.38,
+            "score": 0.9962
           },
           {
             "text": "歌",
             "reading": "うた",
-            "start": 195.36,
-            "end": 195.62,
-            "score": 0.8231
+            "start": 195.38,
+            "end": 195.64,
+            "score": 0.8338
           },
           {
             "text": "です",
             "reading": "です",
-            "start": 195.62,
+            "start": 195.64,
             "end": 196.16,
-            "score": 0.0256
+            "score": 0.0408
           },
           {
             "text": "い",
             "reading": "い",
             "start": 196.16,
-            "end": 196.52,
-            "score": 0.9194
+            "end": 196.54,
+            "score": 0.9454
           },
           {
             "text": "ません",
             "reading": "ません",
-            "start": 196.52,
-            "end": 196.8,
-            "score": 0.9863
+            "start": 196.54,
+            "end": 196.84,
+            "score": 0.9938
           }
         ],
         "review": {
@@ -7532,10 +7774,10 @@
         "candidateBasis": "automatic-audio-alignment within current line bounds; word listening pending",
         "wordAlignment": {
           "backend": "whisper",
-          "runId": "batch-realign-2026-11-27T09-30-09-693Z",
-          "generatedAt": "2026-11-27T09:37:39.611Z",
-          "rangeStart": 193.36,
-          "rangeEnd": 196.96,
+          "runId": "line-realign-Mx703y",
+          "generatedAt": "2026-12-19T10:05:09.519Z",
+          "rangeStart": 193.66,
+          "rangeEnd": 197.16,
           "sourceFingerprint": "d5039a146d2eff097557cb7e51fe6335c3a0104588ca42c8e21c4a5dec89f8fc",
           "audioSha256": "3ec5bc9381088148c40c5c58febce59997a8e5f5ae538a5f4f90457624566241",
           "alignmentAudioSha256": "b4f3e015a1af9a443f9b03e558a044fa4ad0529304ff7d4cdf327fc1f4ee601c",
@@ -7587,55 +7829,61 @@
             "reading": "し"
           }
         ],
-        "start": 196.96,
-        "end": 200.45,
+        "start": 197.16,
+        "end": 200.65,
         "words": [
           {
             "text": "嗚呼",
             "reading": "ああ",
-            "start": 196.96,
-            "end": 197.7,
+            "start": 197.16,
+            "end": 197.65,
             "score": 0.7195
           },
           {
             "text": "毎度",
             "reading": "まいど",
-            "start": 197.7,
-            "end": 198.46,
+            "start": 197.65,
+            "end": 198.66,
             "score": 0.732
           },
           {
             "text": "あり",
             "reading": "あり",
-            "start": 198.46,
-            "end": 198.78,
+            "start": 198.66,
+            "end": 198.98,
             "score": 0.515
           },
           {
             "text": "が",
             "reading": "が",
-            "start": 198.78,
-            "end": 198.96,
+            "start": 198.98,
+            "end": 199.16,
             "score": 0.9975
           },
           {
             "text": "た",
             "reading": "た",
-            "start": 198.96,
-            "end": 199.06,
+            "start": 199.16,
+            "end": 199.26,
             "score": 0.2263
           },
           {
             "text": "し",
             "reading": "し",
-            "start": 199.06,
-            "end": 199.36,
+            "start": 199.26,
+            "end": 200.65,
             "score": 0.4418
           }
         ],
         "review": {
-          "status": "pending",
-          "note": ""
+          "status": "passed",
+          "note": "",
+          "level": "line",
+          "reviewer": "CHI/1120",
+          "reviewedAt": "2026-12-19T10:05:20.851Z",
+          "listened": true,
+          "mediaIdentity": "youtube",
+          "timingSignature": "[197.16,200.65,[[\"嗚呼\",197.16,197.65],[\"毎度\",197.65,198.66],[\"あり\",198.66,198.98],[\"が\",198.98,199.16],[\"た\",199.16,199.26],[\"し\",199.26,200.65]]]"
         },
         "candidateFlags": [
           "dynamic-heads-retry",
