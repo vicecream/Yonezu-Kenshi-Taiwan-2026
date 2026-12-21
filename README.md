@@ -4,7 +4,7 @@
 
 [正式網站](https://yonezu-kenshi-taiwan-2026.pages.dev/) · [專案儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [主辦專頁](https://yk2026.abigart.com/?lang=zh) · [藝人官方網站](https://reissuerecords.net/)
 
-目前來源版本為 **3.3.0**，本次發布內容見 [PR #11](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/11) 與[更新紀錄](CHANGELOG.md)。[正式網站](https://yonezu-kenshi-taiwan-2026.pages.dev/)已連接 Cloudflare Pages 原生 GitHub 整合；main 推送後，Cloudflare 執行含驗證的建置並發布 dist，GitHub Actions 另外執行檢查。設定與部署核對方式見[部署指南](CLOUDFLARE_DEPLOY.md)。
+目前來源版本為 **3.3.1**，本次發布內容見 [PR #12](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/12) 與[更新紀錄](CHANGELOG.md)。[正式網站](https://yonezu-kenshi-taiwan-2026.pages.dev/)已連接 Cloudflare Pages 原生 GitHub 整合；main 推送後，Cloudflare 執行含驗證的建置並發布 dist，GitHub Actions 另外執行檢查。設定與部署核對方式見[部署指南](CLOUDFLARE_DEPLOY.md)。
 
 ## 文件導覽
 
@@ -50,7 +50,7 @@ Node 設定見 `.node-version`；CI 直接讀取該檔。可額外傳入外部�
 
 ## 功能與資料狀態
 
-- 首頁提供兩場選擇、倒數、票務、座位圖、交通與入場提醒。無手動選擇時優先當日場次，再選下一個演出日期；手動選擇會保存。開演當日維持「已開演」，隔日才視為該場日期已過。
+- 首頁海報依螢幕比例選用直式或橫式原圖，滿版顯示。頂部可直達場次、歌曲預習與行前資訊，支援鍵盤與減少動態效果。首頁提供兩場選擇、倒數、票務、座位圖、交通與入場提醒。無手動選擇時優先當日場次，再選下一個演出日期；手動選擇會保存。開演當日維持「已開演」，隔日才視為該場日期已過。
 - 完整曲庫保留 28 首，網站目前顯示 26 首；〈春が灯り〉、〈こんにちはごきげんよう！〉暫時隱藏，清單、搜尋、換歌及直接歌曲網址均不展示這兩首。其餘歌曲沿用原本預習編號，保留名稱排序、原題／羅馬字／編號搜尋及播放器。編號不是演出順序；`#/setlist` 顯示台北場歌單待確認。
 - 26 首已有 YouTube 入口：20 首 MV、6 首官方發行音源。〈死神〉改用完整官方音源，避免短版 MV 截斷整首 LRC。〈春が灯り〉、〈こんにちはごきげんよう！〉目前只確認主題歌公告與預告，不當成完整 MV。
 - 已從本機 LRCLIB JSON 匯入 26 首、1,021 行日文原文，並對齊使用者提供的 26 首中文稿，共 987 列有譯文；19 首完整、7 首部分整理。34 列未附譯文，另 16 列的和聲或片段仍待補，範圍見[翻譯對照報告](artifacts/translations-alignment-review-2026-11-20.md)。26 首 LRC 已啟用逐句高亮、自動跟隨及點句跳轉，使用 `timingMode: preview` 明示影片待校正；`sourceTime` 原樣保留，`time` 用於試播，不宣稱已逐首聽辨對齊。兩首隱藏曲的原文及同步仍待補。

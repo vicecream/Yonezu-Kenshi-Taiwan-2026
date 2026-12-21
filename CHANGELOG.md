@@ -2,6 +2,14 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
+## v3.3.1
+
+2026-12-21 調整首頁海報、字體與導覽，採 PATCH 升版。
+
+- [PR #12](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/12) 將 GHOST 海報等比例鋪滿頁寬，依螢幕比例切換橫式或直式原圖，保留人物、日期及主辦標誌。導覽與內文沿用海報黑底，移除重複的巡演標題和外框。
+- [PR #12](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/12) 將場次、歌曲預習、行前資訊放進頁首。桌機並列場次與倒數，手機並排選場，放大票務、交通及入場提醒文字，整理公告、分享與歌單連結。
+- [PR #12](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/12) 調整標題字體與倒數數字，加入海報淡入、導覽進場與按鈕過渡。鍵盤可直接跳到段落標題，啟用減少動態效果後會停用動畫與平滑捲動。
+
 ## [**v3.3.0**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/5c8f00e1c7fd0343f8448628f1bf0c9cfd710c90)
 
 2026-12-21 新增歌詞字級與整合播放設定，採 MINOR 升版。
