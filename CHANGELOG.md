@@ -2,7 +2,7 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
-## v3.3.4
+## [**v3.3.4**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/954c8837a74432c4f7c991e3af3209c5d8366893)
 
 2026-12-21 更新逐字卡拉 OK 時間與雙聲部校對預覽，採 PATCH 升版。
 
