@@ -32,6 +32,42 @@ try {
   await page.route("https://www.youtube.com/iframe_api*", route => route.fulfill({ contentType: "text/javascript", body: fixture }));
   await page.route(/fonts\.(googleapis|gstatic)\.com/, route => route.abort());
   await page.goto(base);
+  const poster = page.locator(".official-poster img");
+  for (const [width, height] of [[320,568],[360,800],[375,667],[390,844],[430,932],[667,375],[768,1024],[820,1180],[844,390],[1024,768],[1440,900],[1920,1080]]) {
+    await page.setViewportSize({ width, height });
+    await page.waitForFunction(portrait => {
+      const image = document.querySelector(".official-poster img");
+      return image.complete && image.naturalWidth > 0 && (image.naturalWidth < image.naturalHeight) === portrait;
+    }, width / height <= .8);
+    check("Full-width original poster ratio with clear navigation at " + width, await poster.evaluate(image => {
+      const box = image.getBoundingClientRect();
+      return box.left === 0 && Math.abs(box.right - document.documentElement.clientWidth) < 1
+        && Math.abs(box.height - box.width * image.naturalHeight / image.naturalWidth) < 1
+        && box.top >= document.querySelector(".home-header").getBoundingClientRect().bottom
+        && box.bottom <= document.querySelector(".home-scroll").getBoundingClientRect().top;
+    }));
+    check("Home controls fit and have 44px targets at " + width, await page.evaluate(() =>
+      [...document.querySelectorAll(".hero button, .hero a")].every(el => {
+        const box = el.getBoundingClientRect();
+        return box.width >= 44 && box.height >= 44 && box.left >= 0 && box.right <= innerWidth;
+      })));
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  check("Reduced motion disables the poster and navigation entry animations", await page.evaluate(() =>
+    [".official-poster", ".home-header", ".home-scroll"].every(selector => getComputedStyle(document.querySelector(selector)).animationName === "none")));
+  for (const selector of [".home-header [data-home-jump='shows-title']", "[data-home-jump='info-title']", ".home-scroll"]) {
+    const button = page.locator(selector);
+    await button.press("Enter");
+    check("Keyboard jump moves focus without changing routes: " + selector, await button.evaluate(el =>
+      document.activeElement.id === el.dataset.homeJump && document.activeElement.getBoundingClientRect().top < innerHeight && !location.hash));
+  }
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.locator(".home-header a").click();
+  await page.locator(".song-row").last().waitFor();
+  check("Header opens the preparation guide", await page.locator(".song-row").count() === VISIBLE_SONGS.length);
+  await page.locator("#back-btn").click();
+  await page.locator(".hero").waitFor();
   check("Default selects the Taipei date despite a different browser timezone", await page.locator('[data-show-id="2026-12-26"]').getAttribute("aria-pressed") === "true");
   await page.locator('[data-show-id="2026-12-27"]').click();
   await page.reload();
@@ -202,6 +238,14 @@ try {
   await offlinePage.reload();
   await offlinePage.waitForFunction(() => document.querySelector('[data-show-id][aria-pressed="true"]'));
   check("Cached homepage and its JavaScript initialize offline", await offlinePage.locator(".hero").count() === 1);
+  for (const [width,height] of [[390,844],[1440,900]]) {
+    await offlinePage.setViewportSize({ width,height });
+    await offlinePage.waitForFunction(portrait => {
+      const img = document.querySelector(".official-poster img");
+      return img.complete && img.naturalWidth > 0 && (img.naturalWidth < img.naturalHeight) === portrait;
+    }, width < height);
+    check("Offline poster loads at " + width, true);
+  }
   await offlinePage.waitForFunction(() => document.getElementById("app-banner-msg")?.textContent.includes("已快取的活動資訊"));
   check("Offline message accurately describes cached local content", /影片及外部網站需要網路/.test(await offlinePage.locator("#app-banner-msg").innerText()));
   await offlinePage.evaluate(() => location.hash = "#/song/YellowGhost");

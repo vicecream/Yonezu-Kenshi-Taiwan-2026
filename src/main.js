@@ -217,13 +217,14 @@ function applyTheme(theme, save = false){
   document.documentElement.dataset.theme = theme;
   const homeVisible = app.style.display !== "none" && Boolean(app.querySelector(".hero"));
   document.querySelector('meta[name="theme-color"]').content = homeVisible
-    ? "#111216" : theme === "dark" ? "#151619" : "#f5f5f7";
+    ? "#000000" : theme === "dark" ? "#151619" : "#f5f5f7";
   if (save) store("yonezu-theme", theme);
   document.querySelectorAll("[data-theme-toggle]").forEach(button => {
     const label = theme === "dark" ? "淺色模式" : "深色模式";
     button.innerHTML = theme === "dark" ? SUN_SVG : MOON_SVG;
-    button.setAttribute("aria-label", `切換至${label}`);
-    button.setAttribute("title", `切換至${label}`);
+    const action = button.classList.contains("home-theme") ? `將歌曲頁切換至${label}` : `切換至${label}`;
+    button.setAttribute("aria-label", action);
+    button.setAttribute("title", action);
   });
   document.querySelectorAll("[data-theme-value]").forEach(label => { label.textContent = theme === "dark" ? "深色" : "淺色"; });
   updateDocumentPip();
@@ -712,7 +713,14 @@ function renderHome(){
   }
   canReuseHome = false;
 
-  document.getElementById("guide-btn").addEventListener("click", ()=>{ location.hash = "#/guide"; });
+  // Keep section jumps separate from the hash routes used by the player.
+  app.querySelectorAll("[data-home-jump]").forEach(button => {
+    button.addEventListener("click", () => {
+      const heading = document.getElementById(button.dataset.homeJump);
+      heading.focus({ preventScroll: true });
+      heading.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+    });
+  });
   document.getElementById("setlist-btn").addEventListener("click", ()=>{ location.hash = "#/setlist"; });
   setupAccordions();
   setupNoticeViewer();
@@ -721,24 +729,11 @@ function renderHome(){
   startCountdown();
 }
 
-// CSS centers the closed homepage without a synchronous startup layout.
-// Freeze that space when a card opens so the heading stays in place.
-function freezeHeroSpacing(card){
-  const inner = card.closest(".hero-inner");
-  if (!inner || inner.style.marginTop) return;
-  inner.style.marginTop = getComputedStyle(inner).marginTop;
-  inner.style.marginBottom = "0px";
-}
 let lastHeroWidth = null;
 window.addEventListener("resize", ()=>{
   if (window.innerWidth === lastHeroWidth) return;
   lastHeroWidth = window.innerWidth;
-  const inner = document.querySelector(".hero-inner");
-  if (inner && !inner.querySelector(".info-card.open")){
-    inner.style.marginTop = "";
-    inner.style.marginBottom = "";
-  }
-  inner?.querySelectorAll(".info-card.open .info-panel").forEach(panel => refreshAccordion(panel));
+  app.querySelectorAll(".info-card.open .info-panel").forEach(refreshAccordion);
 });
 
 /* 홈 화면 "공연 정보" 아코디언 — 클릭 시 관객 입장안내가 아래로 펼쳐짐 */
@@ -764,7 +759,6 @@ function setupOneAccordion(card){
         panel.style.maxHeight = "0px";
       });
     } else {
-      freezeHeroSpacing(card);
       const template = panel.querySelector(":scope > .info-panel-template");
       if (template) panel.replaceChild(template.content.cloneNode(true), template);
       panel.inert = false;
@@ -1111,7 +1105,9 @@ function startCountdown(){
       button.classList.toggle("past", showState(now, button.dataset.showId).phase === "past");
     });
     const label = document.getElementById("selected-show-label");
-    if (label) label.textContent = `${state.show.shortLabel} · ${selectedShowId && SHOWS.some(show => show.id === selectedShowId) ? "已選場次" : "自動選擇場次"}`;
+    const selection = selectedShowId === state.show.id ? "已選場次" : "自動選擇場次";
+    const caption = `${state.show.shortLabel}${state.phase === "upcoming" ? "開演倒數" : ""} · ${selection}`;
+    if (label && label.textContent !== caption) label.textContent = caption;
     updateTodayCard(now);
     if (state.phase === "past"){ setPill("演出日期已過", "", "end"); }
     else if (state.phase === "started"){ setPill("已開演", "", "live"); }

@@ -251,15 +251,22 @@ try {
     await songReady(SONGS.find(song => song.id === "Lemon"));
     const chinese = await page.locator(".lyric-zh").allTextContents();
     assert.equal(await page.locator("#reading-value").textContent(), "振り仮名");
+    await page.locator("#settings-btn").click();
     const touch = await page.locator("#reading-btn").boundingBox();
     assert.ok(touch.width >= 44 && touch.height >= 44, "Reading switch meets the touch target size");
+    await page.locator("#settings-close").click();
     await page.screenshot({ path: path.join(output, "readings-kana-mobile.png") });
-    await page.locator("#reading-btn").click();
+    const switchReading = async () => {
+      await page.locator("#settings-btn").click();
+      await page.locator("#reading-btn").click();
+      await page.locator("#settings-close").click();
+    };
+    await switchReading();
     assert.equal(await page.locator("#reading-value").textContent(), "羅馬拼音");
     assert.equal(await page.locator(".lyric-jp").first().getAttribute("lang"), "ja-Latn");
     assert.doesNotMatch((await page.locator(".lyric-jp").allTextContents()).join(""), /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u);
     await page.screenshot({ path: path.join(output, "readings-romaji-mobile.png") });
-    await page.locator("#reading-btn").click();
+    await switchReading();
     assert.equal(await page.locator("#reading-value").textContent(), "假名＋拼音");
     assert.ok(await page.locator(".lyric-romaji").first().isVisible());
     await page.screenshot({ path: path.join(output, "readings-both-mobile.png") });
@@ -274,7 +281,7 @@ try {
     await page.locator("#next-song").click();
     await songReady(SONGS.find(song => song.id === "JaneDoe"));
     assert.equal(await page.locator("#reading-value").textContent(), "假名＋拼音");
-    await page.locator("#reading-btn").click();
+    await switchReading();
     assert.equal(await page.locator("#reading-value").textContent(), "振り仮名");
     assert.equal(await page.evaluate(() => localStorage.getItem("yonezu-reading")), "kana");
   });
@@ -312,7 +319,9 @@ try {
       await retryPage.route(/\/assets\/furigana-[^/]+\.js$/, route => ++attempts === 1 ? route.abort() : route.continue());
       await retryPage.goto(base + "#/song/Lemon");
       await retryPage.waitForFunction(() => document.getElementById("reading-value")?.textContent === "重試讀音");
+      await retryPage.locator("#settings-btn").click();
       await retryPage.locator("#reading-btn").click();
+      await retryPage.locator("#settings-close").click();
       await retryPage.waitForFunction(() => document.querySelector(".lyric-jp ruby rt"));
       assert.equal(await retryPage.locator("#reading-value").textContent(), "振り仮名");
       assert.ok(await retryPage.locator("#reading-btn").isEnabled());
@@ -421,11 +430,13 @@ try {
           await offlinePage.locator("#app-banner-close").click({ noWaitAfter: true });
         }
         assert.ok(await offlinePage.locator(".lyric-jp ruby rt").count() > 0, song.id + ": offline furigana");
+        await offlinePage.locator("#settings-btn").click();
         await offlinePage.locator("#reading-btn").click({ noWaitAfter: true });
         assert.doesNotMatch((await offlinePage.locator(".lyric-jp").allTextContents()).join(""), /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u);
         await offlinePage.locator("#reading-btn").click({ noWaitAfter: true });
         await offlinePage.locator("#reading-btn").click({ noWaitAfter: true });
         await offlinePage.waitForFunction(() => document.getElementById("reading-value")?.textContent === "振り仮名");
+        await offlinePage.locator("#settings-close").click();
         assert.match(await offlinePage.locator("#song-content-status").innerText(), /原文歌詞已匯入/);
         assert.deepEqual((await offlinePage.locator(".lyric-zh").allTextContents()).map(readingText), content.lyrics.map(line => readingText(line.tr || "")));
         assert.equal(await offlinePage.locator("#video-status").getAttribute("data-state"), song.youtubeId ? "offline" : "pending");
