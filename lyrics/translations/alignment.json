@@ -1,3 +1,291 @@
 {
-  "songs": []
+  "songs": [
+    {
+      "id": "HaruGaTomori",
+      "pdf": "(歌詞)春が灯り.pdf",
+      "sha256": "696de28cb40400fe61df80bd9945163b93cdb3c6065d17f6655f2f4ebe38f05e",
+      "lines": [
+        {
+          "index": 0,
+          "jp": "茜色に染まるあなたの目",
+          "time": 16.84,
+          "tr": "茜紅色沾染的你的雙眼",
+          "sourcePairs": [
+            0
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 1,
+          "jp": "唇にひとひら花が落ちて",
+          "time": 20.21,
+          "tr": "唇間落下花瓣一片",
+          "sourcePairs": [
+            1
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 2,
+          "jp": "翳り立ち舞う風",
+          "time": 24.71,
+          "tr": "暗影風中盤旋",
+          "sourcePairs": [
+            2
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 3,
+          "jp": "誰　呼び声あげたのは",
+          "time": 27.42,
+          "tr": "是誰 呼喊出了聲音",
+          "sourcePairs": [
+            3
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 4,
+          "jp": "霞色に暮れて冴ゆる月",
+          "time": 37.5,
+          "tr": "日落霧霞色的月光皎潔",
+          "sourcePairs": [
+            4
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 5,
+          "jp": "指を食む小さな身体を抱き",
+          "time": 41.09,
+          "tr": "抱緊咬著指頭的小小身體",
+          "sourcePairs": [
+            5
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 6,
+          "jp": "わたしはみつける",
+          "time": 45.58,
+          "tr": "我終會明瞭",
+          "sourcePairs": [
+            6
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 7,
+          "jp": "あなたがいたことを",
+          "time": 47.82,
+          "tr": "你曾經就在這裡",
+          "sourcePairs": [
+            7
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 8,
+          "jp": "暗がり硝子窓に　篠突く村雨",
+          "time": 51.67,
+          "tr": "落於昏暗窗玻璃 傾盆驟雨時落時停",
+          "sourcePairs": [
+            8
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 9,
+          "jp": "今までどこにいたの　何をしていたの",
+          "time": 58.29,
+          "tr": "你至今都在哪裡呢 都做了些什麼呢",
+          "sourcePairs": [
+            9
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 10,
+          "jp": "あなたが笑うそのたび　想い暮れるたび　喜ぶたび",
+          "time": 65.46,
+          "tr": "每當你流露笑意 每當思念沉溺 每當心生歡喜",
+          "sourcePairs": [
+            10
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 11,
+          "jp": "その胸に春が灯り　花が咲きますように",
+          "time": 72.38,
+          "tr": "只願你胸中就會點亮春意 花呀花呀盛開遍地",
+          "sourcePairs": [
+            11
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 12,
+          "jp": "惑い憂い春が灯り　更紗の花をあなたに",
+          "time": 79.25,
+          "tr": "迷惘憂慮點亮春意 予你更紗似錦",
+          "sourcePairs": [
+            12
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 13,
+          "jp": "巡り巡り春が灯り",
+          "time": 86.04,
+          "tr": "歲月更迭點亮春意",
+          "sourcePairs": [
+            13
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 14,
+          "jp": "菜種色に跳ねる微笑みが",
+          "time": 92.6,
+          "tr": "油菜花色中雀躍的笑臉",
+          "sourcePairs": [
+            14
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 15,
+          "jp": "薄闇を柔に照らしていく",
+          "time": 95.96,
+          "tr": "漸漸將薄暮柔和照亮",
+          "sourcePairs": [
+            15
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 16,
+          "jp": "わたしは恐れる",
+          "time": 100.72,
+          "tr": "我卻感到惶恐",
+          "sourcePairs": [
+            16
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 17,
+          "jp": "あなたがいること",
+          "time": 103.4,
+          "tr": "你就在這裡",
+          "sourcePairs": [
+            17
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 18,
+          "jp": "今までどこにいたの　何をしていたの",
+          "time": 106.98,
+          "tr": "你至今都在哪裡呢 都做了些什麼呢",
+          "sourcePairs": [
+            18
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 19,
+          "jp": "探したよあなただけを　こんなところにいたの",
+          "time": 113.86,
+          "tr": "只為了你我找了好久 原來你在這裡啊",
+          "sourcePairs": [
+            19
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 20,
+          "jp": "夕間暮れにひらり翻り　跳ねる髪　背なに眼差し",
+          "time": 132.89,
+          "tr": "日暮之際 翻飛輕盈 髮絲躍起 背映眼底",
+          "sourcePairs": [
+            20
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 21,
+          "jp": "日々を結わうように　彩るように　ひとえに春が灯り",
+          "time": 139.49,
+          "tr": "為了將日子繫起 施以彩筆 一心一意 點亮春意",
+          "sourcePairs": [
+            21
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 22,
+          "jp": "あなたが笑うそのたび　想い暮れるたび　喜ぶたび",
+          "time": 149.99,
+          "tr": "每當你流露笑意 每當思念沉溺 每當心生歡喜",
+          "sourcePairs": [
+            22
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 23,
+          "jp": "その胸に春が灯り　花が咲きますように",
+          "time": 156.83,
+          "tr": "只願你胸中就會點亮春意 花呀花呀盛開遍地",
+          "sourcePairs": [
+            23
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 24,
+          "jp": "夕間暮れにひらり翻り　跳ねる髪　背なに眼差し",
+          "time": 163.7,
+          "tr": "日暮之際 翻飛輕盈 髮絲躍起 背映眼底",
+          "sourcePairs": [
+            24
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 25,
+          "jp": "日々を結わうように　彩るように　ひとえに春が灯り",
+          "time": 170.74,
+          "tr": "為了將日子繫起 施以彩筆 一心一意 點亮春意",
+          "sourcePairs": [
+            25
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 26,
+          "jp": "惑い憂い春が灯り　更紗の花をあなたに",
+          "time": 177.56,
+          "tr": "迷惘憂愁點亮春意 予你更紗似錦",
+          "sourcePairs": [
+            26
+          ],
+          "method": "exact-pdf-pair"
+        },
+        {
+          "index": 27,
+          "jp": "巡り巡り春が灯り",
+          "time": 184.33,
+          "tr": "歲月更迭點亮春意",
+          "sourcePairs": [
+            27
+          ],
+          "method": "exact-pdf-pair"
+        }
+      ]
+    }
+  ]
 }

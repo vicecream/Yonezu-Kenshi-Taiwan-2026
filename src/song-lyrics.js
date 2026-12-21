@@ -8636,7 +8636,7 @@ const prepared = {
   "HaruGaTomori": {
     "releaseStatus": "announced",
     "lyricsStatus": "imported",
-    "translationStatus": "pending",
+    "translationStatus": "ready",
     "timingStatus": "preview",
     "readingsStatus": "ready",
     "lyrics": [
@@ -8645,194 +8645,334 @@ const prepared = {
         "sourceTime": 16.84,
         "sourceEnd": 20.21,
         "time": 16.84,
-        "endTime": 20.21
+        "endTime": 20.21,
+        "tr": "茜紅色沾染的你的雙眼",
+        "translationRef": [
+          0
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "唇にひとひら花が落ちて",
         "sourceTime": 20.21,
         "sourceEnd": 24.71,
         "time": 20.21,
-        "endTime": 24.71
+        "endTime": 24.71,
+        "tr": "唇間落下花瓣一片",
+        "translationRef": [
+          1
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "翳り立ち舞う風",
         "sourceTime": 24.71,
         "sourceEnd": 27.42,
         "time": 24.71,
-        "endTime": 27.42
+        "endTime": 27.42,
+        "tr": "暗影風中盤旋",
+        "translationRef": [
+          2
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "誰　呼び声あげたのは",
         "sourceTime": 27.42,
         "sourceEnd": 37.5,
         "time": 27.42,
-        "endTime": 37.5
+        "endTime": 37.5,
+        "tr": "是誰 呼喊出了聲音",
+        "translationRef": [
+          3
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "霞色に暮れて冴ゆる月",
         "sourceTime": 37.5,
         "sourceEnd": 41.09,
         "time": 37.5,
-        "endTime": 41.09
+        "endTime": 41.09,
+        "tr": "日落霧霞色的月光皎潔",
+        "translationRef": [
+          4
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "指を食む小さな身体を抱き",
         "sourceTime": 41.09,
         "sourceEnd": 45.58,
         "time": 41.09,
-        "endTime": 45.58
+        "endTime": 45.58,
+        "tr": "抱緊咬著指頭的小小身體",
+        "translationRef": [
+          5
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "わたしはみつける",
         "sourceTime": 45.58,
         "sourceEnd": 47.82,
         "time": 45.58,
-        "endTime": 47.82
+        "endTime": 47.82,
+        "tr": "我終會明瞭",
+        "translationRef": [
+          6
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "あなたがいたことを",
         "sourceTime": 47.82,
         "sourceEnd": 51.67,
         "time": 47.82,
-        "endTime": 51.67
+        "endTime": 51.67,
+        "tr": "你曾經就在這裡",
+        "translationRef": [
+          7
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "暗がり硝子窓に　篠突く村雨",
         "sourceTime": 51.67,
         "sourceEnd": 58.29,
         "time": 51.67,
-        "endTime": 58.29
+        "endTime": 58.29,
+        "tr": "落於昏暗窗玻璃 傾盆驟雨時落時停",
+        "translationRef": [
+          8
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "今までどこにいたの　何をしていたの",
         "sourceTime": 58.29,
         "sourceEnd": 65.46,
         "time": 58.29,
-        "endTime": 65.46
+        "endTime": 65.46,
+        "tr": "你至今都在哪裡呢 都做了些什麼呢",
+        "translationRef": [
+          9
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "あなたが笑うそのたび　想い暮れるたび　喜ぶたび",
         "sourceTime": 65.46,
         "sourceEnd": 72.38,
         "time": 65.46,
-        "endTime": 72.38
+        "endTime": 72.38,
+        "tr": "每當你流露笑意 每當思念沉溺 每當心生歡喜",
+        "translationRef": [
+          10
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "その胸に春が灯り　花が咲きますように",
         "sourceTime": 72.38,
         "sourceEnd": 79.25,
         "time": 72.38,
-        "endTime": 79.25
+        "endTime": 79.25,
+        "tr": "只願你胸中就會點亮春意 花呀花呀盛開遍地",
+        "translationRef": [
+          11
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "惑い憂い春が灯り　更紗の花をあなたに",
         "sourceTime": 79.25,
         "sourceEnd": 86.04,
         "time": 79.25,
-        "endTime": 86.04
+        "endTime": 86.04,
+        "tr": "迷惘憂慮點亮春意 予你更紗似錦",
+        "translationRef": [
+          12
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "巡り巡り春が灯り",
         "sourceTime": 86.04,
         "sourceEnd": 92.6,
         "time": 86.04,
-        "endTime": 92.6
+        "endTime": 92.6,
+        "tr": "歲月更迭點亮春意",
+        "translationRef": [
+          13
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "菜種色に跳ねる微笑みが",
         "sourceTime": 92.6,
         "sourceEnd": 95.96,
         "time": 92.6,
-        "endTime": 95.96
+        "endTime": 95.96,
+        "tr": "油菜花色中雀躍的笑臉",
+        "translationRef": [
+          14
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "薄闇を柔に照らしていく",
         "sourceTime": 95.96,
         "sourceEnd": 100.72,
         "time": 95.96,
-        "endTime": 100.72
+        "endTime": 100.72,
+        "tr": "漸漸將薄暮柔和照亮",
+        "translationRef": [
+          15
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "わたしは恐れる",
         "sourceTime": 100.72,
         "sourceEnd": 103.4,
         "time": 100.72,
-        "endTime": 103.4
+        "endTime": 103.4,
+        "tr": "我卻感到惶恐",
+        "translationRef": [
+          16
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "あなたがいること",
         "sourceTime": 103.4,
         "sourceEnd": 106.98,
         "time": 103.4,
-        "endTime": 106.98
+        "endTime": 106.98,
+        "tr": "你就在這裡",
+        "translationRef": [
+          17
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "今までどこにいたの　何をしていたの",
         "sourceTime": 106.98,
         "sourceEnd": 113.86,
         "time": 106.98,
-        "endTime": 113.86
+        "endTime": 113.86,
+        "tr": "你至今都在哪裡呢 都做了些什麼呢",
+        "translationRef": [
+          18
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "探したよあなただけを　こんなところにいたの",
         "sourceTime": 113.86,
         "sourceEnd": 132.89,
         "time": 113.86,
-        "endTime": 132.89
+        "endTime": 132.89,
+        "tr": "只為了你我找了好久 原來你在這裡啊",
+        "translationRef": [
+          19
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "夕間暮れにひらり翻り　跳ねる髪　背なに眼差し",
         "sourceTime": 132.89,
         "sourceEnd": 139.49,
         "time": 132.89,
-        "endTime": 139.49
+        "endTime": 139.49,
+        "tr": "日暮之際 翻飛輕盈 髮絲躍起 背映眼底",
+        "translationRef": [
+          20
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "日々を結わうように　彩るように　ひとえに春が灯り",
         "sourceTime": 139.49,
         "sourceEnd": 149.99,
         "time": 139.49,
-        "endTime": 149.99
+        "endTime": 149.99,
+        "tr": "為了將日子繫起 施以彩筆 一心一意 點亮春意",
+        "translationRef": [
+          21
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "あなたが笑うそのたび　想い暮れるたび　喜ぶたび",
         "sourceTime": 149.99,
         "sourceEnd": 156.83,
         "time": 149.99,
-        "endTime": 156.83
+        "endTime": 156.83,
+        "tr": "每當你流露笑意 每當思念沉溺 每當心生歡喜",
+        "translationRef": [
+          22
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "その胸に春が灯り　花が咲きますように",
         "sourceTime": 156.83,
         "sourceEnd": 163.7,
         "time": 156.83,
-        "endTime": 163.7
+        "endTime": 163.7,
+        "tr": "只願你胸中就會點亮春意 花呀花呀盛開遍地",
+        "translationRef": [
+          23
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "夕間暮れにひらり翻り　跳ねる髪　背なに眼差し",
         "sourceTime": 163.7,
         "sourceEnd": 170.74,
         "time": 163.7,
-        "endTime": 170.74
+        "endTime": 170.74,
+        "tr": "日暮之際 翻飛輕盈 髮絲躍起 背映眼底",
+        "translationRef": [
+          24
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "日々を結わうように　彩るように　ひとえに春が灯り",
         "sourceTime": 170.74,
         "sourceEnd": 177.56,
         "time": 170.74,
-        "endTime": 177.56
+        "endTime": 177.56,
+        "tr": "為了將日子繫起 施以彩筆 一心一意 點亮春意",
+        "translationRef": [
+          25
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "惑い憂い春が灯り　更紗の花をあなたに",
         "sourceTime": 177.56,
         "sourceEnd": 184.33,
         "time": 177.56,
-        "endTime": 184.33
+        "endTime": 184.33,
+        "tr": "迷惘憂愁點亮春意 予你更紗似錦",
+        "translationRef": [
+          26
+        ],
+        "translationMapping": "exact-pdf-pair"
       },
       {
         "jp": "巡り巡り春が灯り",
         "sourceTime": 184.33,
-        "time": 184.33
+        "time": 184.33,
+        "tr": "歲月更迭點亮春意",
+        "translationRef": [
+          27
+        ],
+        "translationMapping": "exact-pdf-pair"
       }
     ],
     "lyricsSourceUrl": "https://www.youtube.com/watch?v=khwBi-fJ1Wo",
@@ -8842,6 +8982,17 @@ const prepared = {
       "youtubeId": "khwBi-fJ1Wo",
       "offsetSeconds": 0,
       "source": "user-provided LRC"
+    },
+    "translationUsageBasis": "使用者提供 MARUMARU 雙語 PDF，指定依此整理〈春が灯り〉的日文與繁中逐句對照。",
+    "translationCredit": "MARUMARU 提供（PDF 未列譯者）",
+    "translationCreditRole": "source",
+    "translationCreditUrl": "https://www.marumaru-x.com/japanese-song/play-14o71v3zok",
+    "translationSourceUrl": "https://www.marumaru-x.com/japanese-song/play-14o71v3zok",
+    "translationProvenance": {
+      "file": "(歌詞)春が灯り.pdf",
+      "sha256": "696de28cb40400fe61df80bd9945163b93cdb3c6065d17f6655f2f4ebe38f05e",
+      "method": "user-provided PDF; original wording retained",
+      "importedAt": "2026-12-21"
     }
   },
   "Karasu": {

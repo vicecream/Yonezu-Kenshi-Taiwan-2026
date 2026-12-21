@@ -8,9 +8,26 @@
     "translationCredit": "匯入對應供稿時使用的來源署名；不得套用到其他來源。",
     "translationCreditRole": "source 表示來源；沿用現有匯入工具的來源署名模式。",
     "usageBasis": "本次譯稿的提供方式及可使用依據；null 表示待補。",
-    "status": "awaiting-provided-text 表示只有文章連結；provided-text-ready／provided-text-partial 表示另有已對齊的使用者供稿，署名以 user-supplied.json 為準；source-not-found 表示本次未找到。"
+    "status": "awaiting-provided-text 表示只有文章連結；provided-text-ready／provided-text-partial 表示另有已對齊的使用者供稿，署名以 user-supplied.json 為準；provided-pdf-ready 表示已核對 PDF 的逐句翻譯，來源見 songs；source-not-found 表示本次未找到。"
   },
-  "songs": [],
+  "songs": [
+    {
+      "id": "HaruGaTomori",
+      "title": "春が灯り",
+      "file": "HaruGaTomori.zh.txt",
+      "referenceUrl": "https://www.marumaru-x.com/japanese-song/play-14o71v3zok",
+      "translationCredit": "MARUMARU 提供（PDF 未列譯者）",
+      "translationCreditRole": "source",
+      "translationCreditUrl": "https://www.marumaru-x.com/japanese-song/play-14o71v3zok",
+      "translationSourceUrl": "https://www.marumaru-x.com/japanese-song/play-14o71v3zok",
+      "pdf": "(歌詞)春が灯り.pdf",
+      "usageBasis": "使用者提供 MARUMARU 雙語 PDF，指定依此整理〈春が灯り〉的日文與繁中逐句對照。",
+      "providedAt": "2026-12-21",
+      "sha256": "696de28cb40400fe61df80bd9945163b93cdb3c6065d17f6655f2f4ebe38f05e",
+      "status": "ready",
+      "translatedLines": 28
+    }
+  ],
   "references": [
     {
       "id": "YellowGhost",
@@ -595,17 +612,17 @@
     {
       "id": "HaruGaTomori",
       "title": "春が灯り",
-      "referenceUrl": null,
+      "referenceUrl": "https://www.marumaru-x.com/japanese-song/play-14o71v3zok",
       "declaredTranslator": null,
-      "translationCredit": null,
+      "translationCredit": "MARUMARU 提供（PDF 未列譯者）",
       "translationCreditRole": "source",
-      "translationCreditUrl": null,
-      "translationSourceUrl": null,
+      "translationCreditUrl": "https://www.marumaru-x.com/japanese-song/play-14o71v3zok",
+      "translationSourceUrl": "https://www.marumaru-x.com/japanese-song/play-14o71v3zok",
       "file": "HaruGaTomori.zh.txt",
       "suggestedPdf": "春が灯り.pdf",
       "usageBasis": null,
-      "status": "source-not-found",
-      "checkedAt": "2026-11-19"
+      "status": "provided-pdf-ready",
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "KonnichiwaGokigenyou",

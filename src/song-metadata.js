@@ -309,7 +309,8 @@ export const SONGS = tracks.map(([id, title, album, youtubeId, romanizedTitle]) 
   videoReferenceUrl: id === "NineteenNinetyOne" ? "https://reissuerecords.net/2025/10/15/1991_mv/"
     : officialAudio.has(id) ? "https://www.youtube.com/channel/UCC_OGcKdYY-aWFvVMFVGbzw" : announcements[id] || ALBUMS[album].url,
   lyricsCandidateUrl: sourceCandidates[id][0] ? "https://lrclib.net/api/get/" + sourceCandidates[id][0] : null,
-  translationReferenceUrl: sourceCandidates[id][1] ? "https://alicepika.blog.fc2.com/blog-entry-" + sourceCandidates[id][1] + ".html" : null,
+  translationReferenceUrl: id === "HaruGaTomori" ? "https://www.marumaru-x.com/japanese-song/play-14o71v3zok"
+    : sourceCandidates[id][1] ? "https://alicepika.blog.fc2.com/blog-entry-" + sourceCandidates[id][1] + ".html" : null,
   translationReferenceCredit: sourceCandidates[id][1] ? "Alice／箱庭博物館" : null,
   listenUrl: youtubeId ? "https://www.youtube.com/watch?v=" + youtubeId : announcements[id] || ALBUMS[album].listenUrl || ALBUMS[album].url,
   previewUrl: announcements[id] || null,

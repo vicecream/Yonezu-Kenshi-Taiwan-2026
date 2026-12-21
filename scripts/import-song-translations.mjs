@@ -84,11 +84,12 @@ export async function importTranslations({ write = false, root = new URL("../", 
     requireValue(crypto.createHash("sha256").update(bytes).digest("hex") === entry.sha256, `${entry.id}: PDF changed; extract it again`);
     const song = applyTranslationAlignment(SONG_LYRICS.find(song => song.id === entry.id), entry, proof);
     const translated = song.lyrics.filter(line => line.tr?.trim()).length;
+    if (source.usageBasis) song.translationUsageBasis = source.usageBasis;
     song.translationCredit = source.translationCredit || "MARUMARU 提供（PDF 未列譯者）";
     song.translationCreditRole = source.translationCreditRole || "source";
     song.translationCreditUrl = source.translationCreditUrl || source.referenceUrl;
     song.translationSourceUrl = source.translationSourceUrl || source.referenceUrl;
-    song.translationProvenance = { file: entry.pdf, sha256: entry.sha256, method: "user-provided PDF; original wording retained", importedAt: new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()) };
+    song.translationProvenance = { file: entry.pdf, sha256: entry.sha256, method: "user-provided PDF; original wording retained", importedAt: song.translationProvenance?.sha256 === entry.sha256 ? song.translationProvenance.importedAt : new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()) };
     updates.set(entry.id, song);
     Object.assign(source, {
       pdf: entry.pdf, sha256: entry.sha256, translationCredit: song.translationCredit,

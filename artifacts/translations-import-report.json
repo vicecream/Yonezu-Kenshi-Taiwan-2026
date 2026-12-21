@@ -1,8 +1,19 @@
 {
   "source": "user-provided translation files",
   "videoTiming": "unchanged; LRC preview remains unverified",
-  "songs": [],
-  "translatedLines": 0,
+  "songs": [
+    {
+      "id": "HaruGaTomori",
+      "pdf": "(歌詞)春が灯り.pdf",
+      "sha256": "696de28cb40400fe61df80bd9945163b93cdb3c6065d17f6655f2f4ebe38f05e",
+      "totalLines": 28,
+      "translatedLines": 28,
+      "status": "ready",
+      "sharedLines": [],
+      "pending": []
+    }
+  ],
+  "translatedLines": 28,
   "pendingLines": 50,
   "userProvidedSongs": [
     {
@@ -596,6 +607,6 @@
     }
   ],
   "userProvidedTranslatedLines": 987,
-  "totalTranslatedLines": 987,
+  "totalTranslatedLines": 1015,
   "userProvidedPendingLines": 50
 }

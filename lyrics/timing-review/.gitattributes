@@ -1,2 +1,3 @@
 # Snapshot hashes cover exact record/draft bytes and CSV CRLF on every platform.
 current/** -text
+current/*.csv whitespace=cr-at-eol

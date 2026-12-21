@@ -56,7 +56,7 @@ for (const [index, song] of SONGS.entries()) {
     assert.equal(reference.status, "source-not-found");
   } else if (song.id === "HaruGaTomori") {
     assert.equal(song.youtubeId, "khwBi-fJ1Wo");
-    assert.equal(reference.referenceUrl, null);
+    assert.equal(new URL(reference.referenceUrl).hostname, "www.marumaru-x.com");
   } else {
     assert.equal(new URL(candidate.sourceUrl).hostname, "lrclib.net");
     assert.equal(new URL(reference.referenceUrl).hostname, "alicepika.blog.fc2.com");
@@ -69,6 +69,16 @@ const suppliedTranslations = JSON.parse(read("lyrics/translations/user-supplied.
 const localTranslations = new Map(suppliedTranslations.songs.map(entry => [entry.id, entry]));
 assert.equal(localTranslations.size, suppliedTranslations.songs.length, "Local translation imports must have unique song IDs");
 assert.equal(localInputs.size, lyricInputs.songs.length, "Local lyric imports must have unique song IDs");
+const pdfPairs = JSON.parse(read("lyrics/translations/extracted-pairs.json"));
+for (const source of translationInputs.songs) {
+  const evidence = pdfPairs.find(item => item.id === source.id);
+  assert.equal(evidence.sha256, source.sha256);
+  assert.ok(!localTranslations.has(source.id));
+  const entries = evidence.pairs.map(({ index, original, translation }) => ({
+    index, jp: original.replaceAll(" ", "　"), tr: translation,
+  }));
+  localTranslations.set(source.id, { ...source, entries });
+}
 for (const entry of localInputs.values()) {
   assert.ok(SONGS.some(song => song.id === entry.id), entry.id + ": known current song");
   assert.equal(entry.sourceUrl, lyricInputs.candidateEntries.find(candidate => candidate.id === entry.id).sourceUrl);

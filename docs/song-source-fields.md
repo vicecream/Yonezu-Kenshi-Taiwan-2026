@@ -46,7 +46,7 @@ node scripts/import-song-lyrics.mjs lyrics/import-manifest.json --write
 | `user-supplied.json` 的 `songs` | 使用者直接提供 TXT／貼文時 | `id`、`file`、來源署名、範圍、`entries` 的逐句映射 |
 | `line-map.json` | 本次 25 首 TXT 人工對照後 | 每列的供稿索引、拆合句、部分列、已核對重複段落及原文／供稿雜湊 |
 
-`alignment.json` 不是貼來源網址的地方；它記錄 PDF 原文與中文的逐句關係，目前沒有 PDF 供稿，因此維持空白。26 首直接供稿走 `user-supplied.json`；新增 25 首先以 `prepare-supplied-translations.mjs` 讀取 `line-map.json` 預覽並產生映射。`sourceRefs` 保存正文行與字元範圍，`partial` 記錄列內待補片段；`usageBasis`、`scope` 記錄提供方式與待補範圍。文章署名保留在 `references`，未註明譯者的供稿另標為「使用者提供（譯者未註明）」。不能只把文章網址放進 `sources.json.songs`。
+`alignment.json` 不是貼來源網址的地方；它記錄 PDF 原文與中文的逐句關係，目前收錄〈春が灯り〉28 句。26 首直接供稿走 `user-supplied.json`；新增 25 首先以 `prepare-supplied-translations.mjs` 讀取 `line-map.json` 預覽並產生映射。`sourceRefs` 保存正文行與字元範圍，`partial` 記錄列內待補片段；`usageBasis`、`scope` 記錄提供方式與待補範圍。文章署名保留在 `references`，未註明譯者的供稿另標為「使用者提供（譯者未註明）」。不能只把文章網址放進 `sources.json.songs`。
 
 現有 PDF 抽取工具依原始歌名配對檔名，所以 `suggestedPdf` 採原題，例如 `春雷.pdf`；TXT 仍採 `Shunrai.zh.txt`。抽取器原先處理 MARUMARU 雙語 PDF 版型，不能假定 Alice 文章的列印 PDF 可直接套用。直接提供的文章文字走 TXT 供稿與逐句映射；PDF 須先核對版型及抽取結果。
 
