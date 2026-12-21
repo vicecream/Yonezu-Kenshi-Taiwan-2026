@@ -8,7 +8,7 @@
 
 [專案說明](../README.md) · [28 首來源與 ID](../docs/lyric-sources.md) · [匯入步驟](../docs/karaoke-import.md)
 
-目前已從使用者提供的 LRCLIB JSON 匯入 26 首原文，共 1,021 行；本批新增 19 首、717 行，先前 7 首維持原有內容。對應原始檔保存在本資料夾的 `<歌曲 ID>.json`，下載資料夾中的原檔保留。`HaruGaTomori`（〈春が灯り〉）及 `KonnichiwaGokigenyou`（〈こんにちはごきげんよう！〉）原文仍待補。
+目前已從使用者提供的 LRCLIB JSON 匯入 26 首原文，共 1,021 行；本批新增 19 首、717 行，先前 7 首維持原有內容。對應原始檔保存在本資料夾的 `<歌曲 ID>.json`，下載資料夾中的原檔保留。2026-12-21 另以 `HaruGaTomori.lrc` 匯入〈春が灯り〉28 行，取自官方 MV 已發布的日文字幕，只有開始時間，各句沿用下一句開始作為句尾，末句不補結束時間。`KonnichiwaGokigenyou`（〈こんにちはごきげんよう！〉）原文仍待補。
 
 使用 UTF-8，檔名採固定歌曲 ID，例如 `Lemon.lrc` 或 LRCLIB 原始 `Lemon.json`。保留來源、可使用依據及影片版本；不要將舊歌手內容改名後匯入。
 

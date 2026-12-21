@@ -173,6 +173,14 @@
       "timingMode": "preview"
     },
     {
+      "id": "HaruGaTomori",
+      "file": "HaruGaTomori.lrc",
+      "sourceUrl": "https://www.youtube.com/watch?v=khwBi-fJ1Wo",
+      "usageBasis": "YouTube 公開影片 khwBi-fJ1Wo 的已發布日文字幕（非自動字幕）",
+      "allowPendingReadings": true,
+      "timingMode": "preview"
+    },
+    {
       "id": "Karasu",
       "file": "Karasu.json",
       "sourceUrl": "https://lrclib.net/api/get/36156838",
@@ -385,10 +393,10 @@
     {
       "id": "HaruGaTomori",
       "file": "HaruGaTomori.lrc",
-      "sourceUrl": null,
+      "sourceUrl": "https://www.youtube.com/watch?v=khwBi-fJ1Wo",
       "usageBasis": null,
       "allowPendingReadings": true,
-      "candidateStatus": "source-not-found"
+      "candidateStatus": "provided-local-file"
     },
     {
       "id": "KonnichiwaGokigenyou",

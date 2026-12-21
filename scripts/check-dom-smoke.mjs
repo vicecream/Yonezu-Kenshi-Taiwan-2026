@@ -107,7 +107,7 @@ document.getElementById("seat-toggle").click();
 const image = document.querySelector("#seat-panel img");
 assert.equal(image.getAttribute("src"), EVENT.seatMap);
 await route("#/guide");
-assert.equal(document.querySelectorAll(".song-row").length, 26);
+assert.equal(document.querySelectorAll(".song-row").length, 27);
 assert.deepEqual([...document.querySelectorAll(".song-row")].map(button => button.dataset.id), SONGS.map(song => song.id));
 const search = document.getElementById("song-search-input");
 search.value = "M87";
@@ -120,7 +120,7 @@ assert.equal(document.querySelector("#song-list > li:not([hidden]) button").data
 search.value = "23";
 search.dispatchEvent(new window.Event("input"));
 assert.equal(document.querySelector("#song-list > li:not([hidden]) button").dataset.id, "Karasu", "Visible songs retain original preparation numbers");
-for (const query of ["21", "22", ...ALL_SONGS.filter(song => song.hidden).flatMap(song => [song.title, song.romanizedTitle])]) {
+for (const query of ["22", ...ALL_SONGS.filter(song => song.hidden).flatMap(song => [song.title, song.romanizedTitle])]) {
   search.value = query;
   search.dispatchEvent(new window.Event("input"));
   assert.equal(document.querySelectorAll("#song-list > li:not([hidden])").length, 0, query + ": hidden songs are not searchable");
@@ -145,7 +145,7 @@ assert.equal(document.getElementById("autoscroll-btn").disabled, false);
 assert.equal(document.querySelectorAll(".lyric-line").length, SONG_LYRICS.find(song => song.id === "Lemon").lyrics.length);
 assert.ok(document.querySelectorAll("button.lyric-line").length > 0, "Requested LRC preview enables lyric seeking");
 assert.ok(document.getElementById("watch-on-yt").href.includes("SX_ViT4Ra7k"));
-assert.equal(document.querySelectorAll(".song-sheet-item").length, 26);
+assert.equal(document.querySelectorAll(".song-sheet-item").length, 27);
 const sheetSearch = document.getElementById("sheet-search-input");
 sheetSearch.value = "M87";
 sheetSearch.dispatchEvent(new window.Event("input"));
@@ -164,12 +164,12 @@ Object.assign(previousSongKey, { key: "ArrowLeft" });
 document.dispatchEvent(previousSongKey);
 assert.equal(previousSongKey.defaultPrevented, true);
 assert.equal(location.hash, "#/song/NineteenNinetyOne", "An unmodified arrow still changes songs");
-await route("#/song/IrisOut");
+await route("#/song/HaruGaTomori");
 document.getElementById("next-song").click();
-assert.equal(location.hash, "#/song/Karasu", "Next skips both hidden songs");
+assert.equal(location.hash, "#/song/Karasu", "Next skips the hidden song");
 await route(location.hash);
 document.getElementById("prev-song").click();
-assert.equal(location.hash, "#/song/IrisOut", "Previous skips both hidden songs");
+assert.equal(location.hash, "#/song/HaruGaTomori", "Previous skips the hidden song");
 for (const song of ALL_SONGS.filter(song => song.hidden)) {
   await route("#/song/" + song.id);
   assert.match(document.getElementById("app").textContent, /此歌曲暫未開放/);
@@ -209,4 +209,4 @@ await route("#/song/Prema");
 assert.match(document.getElementById("app").textContent, /米津玄師台北/);
 await route("#/");
 assert.equal(document.querySelector('[data-show-id="2026-12-26"]').getAttribute("aria-pressed"), "true");
-console.log("PASS DOM: two shows, 26 visible routes, hidden routes/search, preserved numbering, skipped neighbors, synthetic media/readings/timing, legacy routes and lazy images.");
+console.log("PASS DOM: two shows, 27 visible routes, hidden routes/search, preserved numbering, skipped neighbors, synthetic media/readings/timing, legacy routes and lazy images.");

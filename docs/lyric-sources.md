@@ -4,9 +4,9 @@
 
 曲目由使用者指定，依以下順序固定編號，並非台北場歌單或演出順序。作品頁於 2026-11-14 核對；YouTube 與翻譯來源於 2026-11-19 補查。官方連結不等同歌詞或時間已核實。
 
-本文件保留完整 28 首資料；網站目前顯示 26 首，〈春が灯り〉、〈こんにちはごきげんよう！〉暫時隱藏，其餘歌曲保留原預習編號。顯示設定為 `src/song-metadata.js` 的 `hiddenSongIds`，不影響原始來源及匯入資料。
+本文件保留完整 28 首資料；網站目前顯示 27 首，〈こんにちはごきげんよう！〉暫時隱藏，其餘歌曲保留原預習編號。顯示設定為 `src/song-metadata.js` 的 `hiddenSongIds`，不影響原始來源及匯入資料。
 
-26 首已從使用者提供的本機 LRCLIB JSON 匯入 1,021 行原文；2026-11-20 已對齊 26 首中文稿，共 987 列有中文，19 首完整、7 首部分整理。34 列未附譯文，另 16 列內的和聲或片段待補，詳見[逐首對照報告](../artifacts/translations-alignment-review-2026-11-20.md)。26 首原文皆已有振り仮名與羅馬拼音參考讀音，整理與修正方式見[讀音維護](furigana.md)。兩首隱藏曲的原文、逐行讀音及影片同步仍待補。26 首已有 YouTube 入口（20 首 MV、6 首官方發行音源），另 2 首保留公告／預告來源。中文文章與本機供稿分開記錄，供稿譯者未註明，不套用參考文章署名。
+26 首已從使用者提供的本機 LRCLIB JSON 匯入 1,021 行原文；2026-11-20 已對齊 26 首中文稿，共 987 列有中文，19 首完整、7 首部分整理。34 列未附譯文，另 16 列內的和聲或片段待補，詳見[逐首對照報告](../artifacts/translations-alignment-review-2026-11-20.md)。26 首原文皆已有振り仮名與羅馬拼音參考讀音，整理與修正方式見[讀音維護](furigana.md)。〈春が灯り〉另從官方 MV 已發布的日文字幕匯入 28 行，已有參考讀音與逐句試播，中文待補。隱藏曲的原文、逐行讀音及影片同步仍待補。27 首已有 YouTube 入口（21 首 MV、6 首官方發行音源），另 1 首保留公告／預告來源。中文文章與本機供稿分開記錄，供稿譯者未註明，不套用參考文章署名。
 
 2026-11-17 歌詞與時間來源另見[逐首核對報告](../artifacts/lyrics-audit-2026-11-17.md)：當時 26 首已找到外部候選，尚未匯入或核對影片同步。
 
@@ -34,7 +34,7 @@
 | 18 | PeaceSign | ピースサイン | [BOOTLEG](https://reissuerecords.net/discography/bootleg/) | [MV](https://www.youtube.com/watch?v=9aJVr5tTTWk) | [LRCLIB JSON](https://lrclib.net/api/get/10123611) | [Alice／箱庭博物館](https://alicepika.blog.fc2.com/blog-entry-549.html) |
 | 19 | KickBack | KICK BACK | [LOST CORNER](https://reissuerecords.net/discography/lost-corner/) | [MV](https://www.youtube.com/watch?v=M2cckDmNLMI) | [LRCLIB JSON](https://lrclib.net/api/get/952051) | [Alice／箱庭博物館](https://alicepika.blog.fc2.com/blog-entry-739.html) |
 | 20 | IrisOut | IRIS OUT | [IRIS OUT / JANE DOE](https://reissuerecords.net/discography/irisout_janedoe/) | [MV](https://www.youtube.com/watch?v=LmZD-TU96q4) | [LRCLIB JSON](https://lrclib.net/api/get/24226683) | [Alice／箱庭博物館](https://alicepika.blog.fc2.com/blog-entry-819.html) |
-| 21 | HaruGaTomori | 春が灯り | [已公布新曲](https://reissuerecords.net/2026/10/22/kusuriyanohitorigoto_movie/) | [公告／預告](https://reissuerecords.net/2026/10/22/kusuriyanohitorigoto_movie/) | 待補 | 待補 |
+| 21 | HaruGaTomori | 春が灯り | [已公布新曲](https://reissuerecords.net/2026/10/22/kusuriyanohitorigoto_movie/) | [MV](https://www.youtube.com/watch?v=khwBi-fJ1Wo) | [MV 日文字幕](https://www.youtube.com/watch?v=khwBi-fJ1Wo)（本機 `HaruGaTomori.lrc`） | 待補 |
 | 22 | KonnichiwaGokigenyou | こんにちはごきげんよう！ | [已公布新曲](https://reissuerecords.net/2026/11/02/toranitsubasa_movie/) | [公告／預告](https://reissuerecords.net/2026/11/02/toranitsubasa_movie/) | 待補 | 待補 |
 | 23 | Karasu | 烏 | [烏](https://reissuerecords.net/discography/karasu/) | [MV](https://www.youtube.com/watch?v=YjPMupS1Lg4) | [LRCLIB JSON](https://lrclib.net/api/get/36156838) | [Alice／箱庭博物館](https://alicepika.blog.fc2.com/blog-entry-833.html) |
 | 24 | MayoeruHitsuji | 迷える羊 | [STRAY SHEEP](https://reissuerecords.net/discography/stray-sheep/) | [官方音源](https://www.youtube.com/watch?v=DAeERkHEy00) | [LRCLIB JSON](https://lrclib.net/api/get/1319865) | [Alice／箱庭博物館](https://alicepika.blog.fc2.com/blog-entry-686.html) |
@@ -43,6 +43,6 @@
 | 27 | Chikyugi | 地球儀 | [LOST CORNER](https://reissuerecords.net/discography/lost-corner/) | [MV](https://www.youtube.com/watch?v=VUsURj_OYdA) | [LRCLIB JSON](https://lrclib.net/api/get/3069994) | [Alice／箱庭博物館](https://alicepika.blog.fc2.com/blog-entry-758.html) |
 | 28 | EineKleine | アイネクライネ | [YANKEE](https://reissuerecords.net/discography/yankee/) | [MV](https://www.youtube.com/watch?v=-EKxzId_Sj4) | [LRCLIB JSON](https://lrclib.net/api/get/1883354) | [Alice／箱庭博物館](https://alicepika.blog.fc2.com/blog-entry-625.html) |
 
-〈こんにちはごきげんよう！〉依官方名稱保留驚嘆號；〈春が灯り〉與該曲目前只確認主題歌公告與預告，發行及完整歌曲影片狀態仍需後續核實。
+〈こんにちはごきげんよう！〉依官方名稱保留驚嘆號；該曲目前只確認主題歌公告與預告，發行及完整歌曲影片狀態仍需後續核實。〈春が灯り〉已於 2026-12-14 由官方頻道公開完整 MV（約 3 分 27 秒）。
 
 來源中繼資料：[2026-11-14 核對紀錄](../artifacts/yonezu-source-check-2026-11-14.json) · [2026-11-19 影片／LRC／翻譯核對](../artifacts/song-source-review-2026-11-19.json)。

@@ -8633,6 +8633,217 @@ const prepared = {
       "source": "user-provided LRC"
     }
   },
+  "HaruGaTomori": {
+    "releaseStatus": "announced",
+    "lyricsStatus": "imported",
+    "translationStatus": "pending",
+    "timingStatus": "preview",
+    "readingsStatus": "ready",
+    "lyrics": [
+      {
+        "jp": "茜色に染まるあなたの目",
+        "sourceTime": 16.84,
+        "sourceEnd": 20.21,
+        "time": 16.84,
+        "endTime": 20.21
+      },
+      {
+        "jp": "唇にひとひら花が落ちて",
+        "sourceTime": 20.21,
+        "sourceEnd": 24.71,
+        "time": 20.21,
+        "endTime": 24.71
+      },
+      {
+        "jp": "翳り立ち舞う風",
+        "sourceTime": 24.71,
+        "sourceEnd": 27.42,
+        "time": 24.71,
+        "endTime": 27.42
+      },
+      {
+        "jp": "誰　呼び声あげたのは",
+        "sourceTime": 27.42,
+        "sourceEnd": 37.5,
+        "time": 27.42,
+        "endTime": 37.5
+      },
+      {
+        "jp": "霞色に暮れて冴ゆる月",
+        "sourceTime": 37.5,
+        "sourceEnd": 41.09,
+        "time": 37.5,
+        "endTime": 41.09
+      },
+      {
+        "jp": "指を食む小さな身体を抱き",
+        "sourceTime": 41.09,
+        "sourceEnd": 45.58,
+        "time": 41.09,
+        "endTime": 45.58
+      },
+      {
+        "jp": "わたしはみつける",
+        "sourceTime": 45.58,
+        "sourceEnd": 47.82,
+        "time": 45.58,
+        "endTime": 47.82
+      },
+      {
+        "jp": "あなたがいたことを",
+        "sourceTime": 47.82,
+        "sourceEnd": 51.67,
+        "time": 47.82,
+        "endTime": 51.67
+      },
+      {
+        "jp": "暗がり硝子窓に　篠突く村雨",
+        "sourceTime": 51.67,
+        "sourceEnd": 58.29,
+        "time": 51.67,
+        "endTime": 58.29
+      },
+      {
+        "jp": "今までどこにいたの　何をしていたの",
+        "sourceTime": 58.29,
+        "sourceEnd": 65.46,
+        "time": 58.29,
+        "endTime": 65.46
+      },
+      {
+        "jp": "あなたが笑うそのたび　想い暮れるたび　喜ぶたび",
+        "sourceTime": 65.46,
+        "sourceEnd": 72.38,
+        "time": 65.46,
+        "endTime": 72.38
+      },
+      {
+        "jp": "その胸に春が灯り　花が咲きますように",
+        "sourceTime": 72.38,
+        "sourceEnd": 79.25,
+        "time": 72.38,
+        "endTime": 79.25
+      },
+      {
+        "jp": "惑い憂い春が灯り　更紗の花をあなたに",
+        "sourceTime": 79.25,
+        "sourceEnd": 86.04,
+        "time": 79.25,
+        "endTime": 86.04
+      },
+      {
+        "jp": "巡り巡り春が灯り",
+        "sourceTime": 86.04,
+        "sourceEnd": 92.6,
+        "time": 86.04,
+        "endTime": 92.6
+      },
+      {
+        "jp": "菜種色に跳ねる微笑みが",
+        "sourceTime": 92.6,
+        "sourceEnd": 95.96,
+        "time": 92.6,
+        "endTime": 95.96
+      },
+      {
+        "jp": "薄闇を柔に照らしていく",
+        "sourceTime": 95.96,
+        "sourceEnd": 100.72,
+        "time": 95.96,
+        "endTime": 100.72
+      },
+      {
+        "jp": "わたしは恐れる",
+        "sourceTime": 100.72,
+        "sourceEnd": 103.4,
+        "time": 100.72,
+        "endTime": 103.4
+      },
+      {
+        "jp": "あなたがいること",
+        "sourceTime": 103.4,
+        "sourceEnd": 106.98,
+        "time": 103.4,
+        "endTime": 106.98
+      },
+      {
+        "jp": "今までどこにいたの　何をしていたの",
+        "sourceTime": 106.98,
+        "sourceEnd": 113.86,
+        "time": 106.98,
+        "endTime": 113.86
+      },
+      {
+        "jp": "探したよあなただけを　こんなところにいたの",
+        "sourceTime": 113.86,
+        "sourceEnd": 132.89,
+        "time": 113.86,
+        "endTime": 132.89
+      },
+      {
+        "jp": "夕間暮れにひらり翻り　跳ねる髪　背なに眼差し",
+        "sourceTime": 132.89,
+        "sourceEnd": 139.49,
+        "time": 132.89,
+        "endTime": 139.49
+      },
+      {
+        "jp": "日々を結わうように　彩るように　ひとえに春が灯り",
+        "sourceTime": 139.49,
+        "sourceEnd": 149.99,
+        "time": 139.49,
+        "endTime": 149.99
+      },
+      {
+        "jp": "あなたが笑うそのたび　想い暮れるたび　喜ぶたび",
+        "sourceTime": 149.99,
+        "sourceEnd": 156.83,
+        "time": 149.99,
+        "endTime": 156.83
+      },
+      {
+        "jp": "その胸に春が灯り　花が咲きますように",
+        "sourceTime": 156.83,
+        "sourceEnd": 163.7,
+        "time": 156.83,
+        "endTime": 163.7
+      },
+      {
+        "jp": "夕間暮れにひらり翻り　跳ねる髪　背なに眼差し",
+        "sourceTime": 163.7,
+        "sourceEnd": 170.74,
+        "time": 163.7,
+        "endTime": 170.74
+      },
+      {
+        "jp": "日々を結わうように　彩るように　ひとえに春が灯り",
+        "sourceTime": 170.74,
+        "sourceEnd": 177.56,
+        "time": 170.74,
+        "endTime": 177.56
+      },
+      {
+        "jp": "惑い憂い春が灯り　更紗の花をあなたに",
+        "sourceTime": 177.56,
+        "sourceEnd": 184.33,
+        "time": 177.56,
+        "endTime": 184.33
+      },
+      {
+        "jp": "巡り巡り春が灯り",
+        "sourceTime": 184.33,
+        "time": 184.33
+      }
+    ],
+    "lyricsSourceUrl": "https://www.youtube.com/watch?v=khwBi-fJ1Wo",
+    "lyricsUsageBasis": "YouTube 公開影片 khwBi-fJ1Wo 的已發布日文字幕（非自動字幕）",
+    "timingSourceUrl": "https://www.youtube.com/watch?v=khwBi-fJ1Wo",
+    "timingPreview": {
+      "youtubeId": "khwBi-fJ1Wo",
+      "offsetSeconds": 0,
+      "source": "user-provided LRC"
+    }
+  },
   "Karasu": {
     "releaseStatus": "released",
     "lyricsStatus": "imported",

@@ -33,7 +33,7 @@ try {
   await page.route("https://www.youtube.com/iframe_api", route => route.fulfill({ contentType: "text/javascript", body: fixture }));
   await page.goto(running.url);
   await page.locator("#workspace:not([hidden])").waitFor();
-  check("26 songs, 1,021 lines and explicit pending word timing", await page.locator("#song option").count() === 26 && /1,021/.test(await page.locator("#catalog-info").innerText()));
+  check("27 songs, 1,049 lines and explicit pending word timing", await page.locator("#song option").count() === 27 && /1,049/.test(await page.locator("#catalog-info").innerText()));
   for (const song of running.catalog.songs) {
     await page.locator("#song").selectOption(song.id);
     await page.waitForFunction(id => location.hash === "#" + id && !document.querySelector("#song").disabled, song.id);
@@ -141,7 +141,7 @@ try {
   check("LRC exports revised video anchors", (await getDownload("#export-lrc")).text.includes("[00:16.410]"));
   check("Word CSV exports missing timing explicitly", (await getDownload("#export-words")).text.includes('"pending"'));
   const all = await getDownload("#export-all");
-  check("All-song CSV includes current edits and all 26 IDs", all.text.includes('"16.41"') && running.catalog.songs.every(song => all.text.includes(`"${song.id}"`)));
+  check("All-song CSV includes current edits and all 27 IDs", all.text.includes('"16.41"') && running.catalog.songs.every(song => all.text.includes(`"${song.id}"`)));
   await page.locator("#line-start").fill("16.51"); await saved();
   await page.locator("#import-json").setInputFiles({ name: "review.json", mimeType: "application/json", buffer: Buffer.from(json.text) });
   await page.waitForFunction(() => document.querySelector("#line-start").value === "16.41"); await saved();

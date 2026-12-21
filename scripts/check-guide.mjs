@@ -16,10 +16,10 @@ const read = file => fs.readFileSync(path.join(root, file), "utf8");
 const pkg = JSON.parse(read("package.json"));
 assert.equal(SONGS.length, 28);
 assert.equal(new Set(SONGS.map(song => song.id)).size, 28);
-assert.equal(VISIBLE_SONGS.length, 26);
-assert.deepEqual(SONGS.filter(song => song.hidden).map(song => song.id), ["HaruGaTomori", "KonnichiwaGokigenyou"]);
+assert.equal(VISIBLE_SONGS.length, 27);
+assert.deepEqual(SONGS.filter(song => song.hidden).map(song => song.id), ["KonnichiwaGokigenyou"]);
 assert.ok(VISIBLE_SONGS.every(song => !song.hidden && SONGS.includes(song)));
-assert.deepEqual(VISIBLE_SONGS.map(song => SONGS.indexOf(song) + 1), [...Array.from({ length: 20 }, (_, index) => index + 1), 23, 24, 25, 26, 27, 28]);
+assert.deepEqual(VISIBLE_SONGS.map(song => SONGS.indexOf(song) + 1), [...Array.from({ length: 21 }, (_, index) => index + 1), 23, 24, 25, 26, 27, 28]);
 assert.deepEqual(SONGS.map(song => song.title), ["YELLOW GHOST", "春雷", "感電", "Flamingo", "LADY", "ゆめうつつ", "クランベリーとパンケーキ", "死神", "さよーならまたいつか！", "メランコリーキッチン", "1991", "Lemon", "JANE DOE", "海の幽霊", "夜鷹", "LOSER", "BOW AND ARROW", "ピースサイン", "KICK BACK", "IRIS OUT", "春が灯り", "こんにちはごきげんよう！", "烏", "迷える羊", "Plazma", "M八七", "地球儀", "アイネクライネ"]);
 for (const song of SONGS) {
   assert.equal(song.artist, "Kenshi Yonezu");
@@ -29,7 +29,7 @@ for (const song of SONGS) {
   else assert.ok(song.listenUrl && !song.videoSourceUrl);
   assert.ok(song.karaokeArtists.includes("米津玄師"));
 }
-assert.equal(SONGS.filter(song => song.youtubeId).length, 26);
+assert.equal(SONGS.filter(song => song.youtubeId).length, 27);
 assert.equal(SONGS.filter(song => song.videoType === "official-audio").length, 6);
 assert.equal(SONGS.find(song => song.id === "Shinigami").youtubeId, "YwntuDTDgA8", "Full LRC requires the full official audio, not the short MV");
 assert.equal(SONGS.filter(song => song.previewUrl).length, 2);
@@ -41,7 +41,8 @@ for (const [index, song] of SONGS.entries()) {
   const candidate = lyricInputs.candidateEntries[index];
   const reference = translationInputs.references[index];
   assert.equal(candidate.file, song.id + ".lrc");
-  assert.equal(candidate.sourceUrl, song.lyricsCandidateUrl);
+  // 春が灯り has no LRCLIB candidate; its supplied LRC comes from the official video's published subtitles.
+  assert.equal(candidate.sourceUrl, song.id === "HaruGaTomori" ? song.videoSourceUrl : song.lyricsCandidateUrl);
   assert.equal(reference.referenceUrl, song.translationReferenceUrl);
   assert.equal(reference.declaredTranslator, song.translationReferenceCredit);
   assert.equal(reference.file, song.id + ".zh.txt");
@@ -53,6 +54,9 @@ for (const [index, song] of SONGS.entries()) {
     assert.equal(reference.referenceUrl, null);
     assert.equal(candidate.candidateStatus, "source-not-found");
     assert.equal(reference.status, "source-not-found");
+  } else if (song.id === "HaruGaTomori") {
+    assert.equal(song.youtubeId, "khwBi-fJ1Wo");
+    assert.equal(reference.referenceUrl, null);
   } else {
     assert.equal(new URL(candidate.sourceUrl).hostname, "lrclib.net");
     assert.equal(new URL(reference.referenceUrl).hostname, "alicepika.blog.fc2.com");

@@ -76,8 +76,8 @@ try {
   const saved = await fs.readFile(path.join(storage, "Flamingo.json"), "utf8");
   assert.deepEqual(JSON.parse(saved).draft, draft, "Chunked saves preserve every character");
   const preview = await extendReviewGaps({ base: running.url, output });
-  assert.equal(preview.songCount, 26);
-  assert.equal(preview.lineCount, 1021);
+  assert.equal(preview.songCount, 27);
+  assert.equal(preview.lineCount, 1049);
   assert.ok(preview.extendedLines > 300 && preview.extendedLines < 400);
   assert.equal(await fs.readFile(path.join(storage, "Flamingo.json"), "utf8"), saved, "Preview never writes drafts");
   assert.deepEqual((await fs.readdir(storage)).sort(), ["Flamingo.json", "Flamingo.json.bak", "exports"]);
@@ -106,7 +106,7 @@ try {
     assert.equal(retractLongGapExtensions(savedDraft, previousChanges).restored.length, 0);
     assert.equal(extendLineGaps(savedDraft).changes.length, 0);
   }
-  console.log("PASS gap thresholds, final words, missing data, overlaps, approvals, preview, exact backups and 26-song save/readback");
+  console.log("PASS gap thresholds, final words, missing data, overlaps, approvals, preview, exact backups and 27-song save/readback");
 } finally {
   await running.close();
   assert.equal(path.dirname(path.resolve(storage)), path.resolve(os.tmpdir()));

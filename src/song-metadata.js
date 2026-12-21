@@ -221,7 +221,7 @@ const tracks = [
     "HaruGaTomori",
     "春が灯り",
     "announced",
-    null,
+    "khwBi-fJ1Wo",
     "Haru ga Tomori"
   ],
   [
@@ -276,7 +276,7 @@ const tracks = [
 ];
 // Temporarily hidden on the website; keep the full catalog and original numbers.
 // Remove an ID from this set to show that song again.
-const hiddenSongIds = new Set(["HaruGaTomori", "KonnichiwaGokigenyou"]);
+const hiddenSongIds = new Set(["KonnichiwaGokigenyou"]);
 const announcements = {
   "HaruGaTomori": "https://reissuerecords.net/2026/10/22/kusuriyanohitorigoto_movie/",
   "KonnichiwaGokigenyou": "https://reissuerecords.net/2026/11/02/toranitsubasa_movie/"
@@ -313,7 +313,8 @@ export const SONGS = tracks.map(([id, title, album, youtubeId, romanizedTitle]) 
   translationReferenceCredit: sourceCandidates[id][1] ? "Alice／箱庭博物館" : null,
   listenUrl: youtubeId ? "https://www.youtube.com/watch?v=" + youtubeId : announcements[id] || ALBUMS[album].listenUrl || ALBUMS[album].url,
   previewUrl: announcements[id] || null,
-  releaseStatus: announcements[id] ? "announced" : "released",
+  // An announced song with a verified full-song YouTube ID counts as released.
+  releaseStatus: announcements[id] && !youtubeId ? "announced" : "released",
   lyricsStatus: "pending", translationStatus: "pending", timingStatus: "pending", readingsStatus: "pending",
 }));
 export const VISIBLE_SONGS = SONGS.filter(song => !song.hidden);

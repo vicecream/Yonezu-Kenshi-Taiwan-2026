@@ -39,8 +39,8 @@ for (const profile of data.songs) {
 }
 assert.equal(JSON.stringify(SONG_LYRICS), original, "Authoring baselines must stay unchanged");
 assert.equal(data.snapshotAt, manifest.exportedAt);
-assert.equal(data.songs.length, 26);
-assert.equal(ready + pending, 1021);
+assert.equal(data.songs.length, 27);
+assert.equal(ready + pending, 1049);
 assert.equal(missingEnd, savedMissingEnd, "Keep unmeasured last-line ends null");
 for (const forbidden of ["reviewer", "note", "timingSignature", "sourceFingerprint", "wordAlignment", "candidateBasis"]) {
   assert.ok(!JSON.stringify(data).includes(`"${forbidden}":`));

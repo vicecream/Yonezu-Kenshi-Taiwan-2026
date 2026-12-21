@@ -11,10 +11,10 @@ import { startServer } from "../tools/timing-review/server.mjs";
 setDefaultResultOrder("ipv4first");
 
 const catalog = await buildCatalog({ includeCandidates: false });
-assert.equal(catalog.songCount, 26);
-assert.equal(catalog.lineCount, 1021);
-assert.equal(catalog.songs.flatMap(song => song.lines).filter(line => line.sourceEnd !== null).length, 1020);
-assert.equal(catalog.songs.find(song => song.id === "NineteenNinetyOne").lines.at(-1).sourceEnd, null, "Do not fabricate the final missing source end");
+assert.equal(catalog.songCount, 27);
+assert.equal(catalog.lineCount, 1049);
+assert.equal(catalog.songs.flatMap(song => song.lines).filter(line => line.sourceEnd !== null).length, 1047);
+for (const id of ["NineteenNinetyOne", "HaruGaTomori"]) assert.equal(catalog.songs.find(song => song.id === id).lines.at(-1).sourceEnd, null, id + ": do not fabricate the final missing source end");
 for (const song of catalog.songs) {
   const original = SONG_LYRICS.find(item => item.id === song.id);
   assert.ok(!original.hidden);
@@ -92,8 +92,8 @@ const running = await startServer({ port: 0, storage });
 try {
   const base = running.url;
   assert.equal((await fetch(base)).status, 200);
-  assert.equal((await (await fetch(base + "api/catalog")).json()).lineCount, 1021);
-  for (const route of ["archive/fujii-kaze-2026/src/song-lyrics.js", "sw.js", "api/song/HaruGaTomori", ".git/config"]) assert.equal((await fetch(base + route)).status, 404);
+  assert.equal((await (await fetch(base + "api/catalog")).json()).lineCount, 1049);
+  for (const route of ["archive/fujii-kaze-2026/src/song-lyrics.js", "sw.js", "api/song/KonnichiwaGokigenyou", ".git/config"]) assert.equal((await fetch(base + route)).status, 404);
   assert.equal((await fetch(base + "api/catalog", { headers: { Origin: "https://example.com" } })).status, 403);
   const url = base + "api/song/Flamingo";
   const put = (value, revision = null) => fetch(url, { method: "PUT", headers: { "Content-Type": "application/json", Origin: base.slice(0, -1) }, body: JSON.stringify({ draft: value, revision }) });
@@ -120,7 +120,7 @@ try {
     body: JSON.stringify({ revision: "legacy-test", draft: migratedResponse.draft }) });
   assert.equal(migratedSave.status, 200);
   assert.equal(JSON.parse(await fs.readFile(path.join(storage, "before-end-recovery/Lady.legacy-test.json"), "utf8")).draft.sourceFingerprint, lady.previousFingerprint);
-  console.log("PASS 26 songs / 1,021 lines; exact source mapping, pending words, offsets, missing times, signatures, CSV/LRC, local persistence, backups and revision conflicts");
+  console.log("PASS 27 songs / 1,049 lines; exact source mapping, pending words, offsets, missing times, signatures, CSV/LRC, local persistence, backups and revision conflicts");
 } finally {
   await running.close();
   assert.ok(path.dirname(path.resolve(storage)) === path.resolve(os.tmpdir()) && path.basename(storage).startsWith("yonezu-timing-test-"), "Cleanup stays in the created temporary directory");

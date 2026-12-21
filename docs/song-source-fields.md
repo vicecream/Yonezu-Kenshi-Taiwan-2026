@@ -6,11 +6,11 @@
 
 ## 程式內對應欄位
 
-完整曲庫 `SONGS` 保留 28 首；網站以 `VISIBLE_SONGS` 顯示 26 首。`src/song-metadata.js` 的 `hiddenSongIds` 暫時包含 `HaruGaTomori`、`KonnichiwaGokigenyou`；從集合移除 ID 即可恢復顯示，其他歌曲的固定預習編號不變。
+完整曲庫 `SONGS` 保留 28 首；網站以 `VISIBLE_SONGS` 顯示 27 首。`src/song-metadata.js` 的 `hiddenSongIds` 暫時包含 `KonnichiwaGokigenyou`；從集合移除 ID 即可恢復顯示，其他歌曲的固定預習編號不變。
 
 | 需求 | 設定位置／欄位 | 意義 |
 |---|---|---|
-| YouTube | `src/song-metadata.js`：`youtubeId`、`videoSourceUrl` | 播放器實際使用的完整歌曲入口；兩首新曲為 null |
+| YouTube | `src/song-metadata.js`：`youtubeId`、`videoSourceUrl` | 播放器實際使用的完整歌曲入口；〈こんにちはごきげんよう！〉為 null |
 | 影片或音源 | 同檔：`videoType` | `music-video` 為 MV；`official-audio` 為官方發行音源；`pending` 為完整歌曲入口待補 |
 | 影片核對依據 | 同檔：`videoReferenceUrl`、`videoCheckedAt` | 官方公告、作品頁或官方發行音源頻道；不是已逐首實播的聲明 |
 | LRC 網址 | 同檔：`lyricsCandidateUrl` | LRCLIB 單筆 JSON API 候選，沒有自動下載或啟用同步 |

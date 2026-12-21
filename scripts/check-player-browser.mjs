@@ -96,7 +96,7 @@ try {
   }
   await page.locator("#guide-btn").click();
   await page.locator(".song-row").last().waitFor();
-  check("Only the 26 visible songs render in the browser", await page.locator(".song-row").count() === VISIBLE_SONGS.length);
+  check("Only the 27 visible songs render in the browser", await page.locator(".song-row").count() === VISIBLE_SONGS.length);
   for (const song of SONGS.filter(song => song.hidden)) {
     check(song.id + " is absent from the guide", await page.locator(`.song-row[data-id="${song.id}"]`).count() === 0);
     await page.locator("#song-search-input").fill(song.title);
@@ -139,8 +139,8 @@ try {
   check("Returning to a verified video reuses the player", await page.evaluate(() => __ytTest.instances.length === 1) && await state() === "playing");
   check("Returning from a hidden route restores the visible player", await page.locator("#yt-player").isVisible());
   await page.locator("#song-picker-btn").click();
-  check("Song picker contains only the 26 visible songs", await page.locator(".song-sheet-item").count() === VISIBLE_SONGS.length
-    && await page.locator('.song-sheet-item[data-id="HaruGaTomori"], .song-sheet-item[data-id="KonnichiwaGokigenyou"]').count() === 0);
+  check("Song picker contains only the 27 visible songs", await page.locator(".song-sheet-item").count() === VISIBLE_SONGS.length
+    && await page.locator('.song-sheet-item[data-id="KonnichiwaGokigenyou"]').count() === 0);
   await page.locator("#sheet-search-input").fill("M87");
   check("Song picker alias search preserves M八七", await page.locator("#song-sheet-list > li:visible button").getAttribute("data-id") === "M87");
   await page.locator(".song-sheet-close").click();
@@ -218,7 +218,7 @@ try {
   const lyricsRequested = delayedPage.waitForRequest(lyricsUrl);
   await delayedPage.goto(base + "#/song/Lemon", { waitUntil: "domcontentloaded" });
   await lyricsRequested;
-  await delayedPage.evaluate(() => location.hash = "#/song/HaruGaTomori");
+  await delayedPage.evaluate(() => location.hash = "#/song/KonnichiwaGokigenyou");
   await delayedPage.locator(".pending-page").waitFor();
   const lyricsReceived = delayedPage.waitForResponse(lyricsUrl);
   releaseLyrics();
