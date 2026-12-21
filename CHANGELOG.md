@@ -2,6 +2,13 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
+## v3.3.4
+
+2026-12-21 更新逐字卡拉 OK 時間與雙聲部校對預覽，採 PATCH 升版。
+
+- [PR #14](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/14) 同步 26 首、1,021 句的逐字播放時間，修正〈JANE DOE〉第 10 句首字越界與曲庫中 25 處字詞跨句，調整 6 處字詞空檔，保留其餘停頓。逐字時間仍待人工聽校。
+- [PR #14](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/14) 保留〈JANE DOE〉第 9 句的主唱與回應聲部。校對工具預覽〈ゆめうつつ〉第 13、17、30、34 句時可同時反白主唱與和聲，銜接字詞時也會保留聲部交界。
+
 ## [**v3.3.3**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/1b761d4279dd3d410bb033715696b52d4d7f9f6b)
 
 2026-12-21 補齊〈春が灯り〉繁中翻譯，採 PATCH 升版。

@@ -4,7 +4,7 @@
 
 [正式網站](https://yonezu-kenshi-taiwan-2026.pages.dev/) · [專案儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [主辦專頁](https://yk2026.abigart.com/?lang=zh) · [藝人官方網站](https://reissuerecords.net/)
 
-目前來源版本為 **3.3.3**，本次發布內容見 [PR #13](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/13) 與[更新紀錄](CHANGELOG.md)。[正式網站](https://yonezu-kenshi-taiwan-2026.pages.dev/)已連接 Cloudflare Pages 原生 GitHub 整合；main 推送後，Cloudflare 執行含驗證的建置並發布 dist，GitHub Actions 另外執行檢查。設定與部署核對方式見[部署指南](CLOUDFLARE_DEPLOY.md)。
+目前來源版本為 **3.3.4**，本次發布內容見 [PR #14](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/14) 與[更新紀錄](CHANGELOG.md)。[正式網站](https://yonezu-kenshi-taiwan-2026.pages.dev/)已連接 Cloudflare Pages 原生 GitHub 整合；main 推送後，Cloudflare 執行含驗證的建置並發布 dist，GitHub Actions 另外執行檢查。設定與部署核對方式見[部署指南](CLOUDFLARE_DEPLOY.md)。
 
 ## 文件導覽
 
