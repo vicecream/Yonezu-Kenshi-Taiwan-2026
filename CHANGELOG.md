@@ -2,7 +2,7 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
-## v3.3.5
+## [**v3.3.5**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/2879dd3ba5d020f028c5a25ad47ec1e2b302d8f5)
 
 2026-12-21 補齊〈春が灯り〉逐字卡拉 OK 時間，採 PATCH 升版。
 
