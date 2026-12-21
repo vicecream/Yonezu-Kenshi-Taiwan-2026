@@ -2,6 +2,10 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
+## v3.3.2
+2026-12-21 開放〈春が灯り〉歌詞與逐句試播，屬內容更新，採 PATCH 升版。本次直接推送 main，未建立 PR，條目改連結對應提交。
+- [提交 e54077d](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/e54077d5b00ba37b6b6ef2fc541dc442f8171425)：〈春が灯り〉改為顯示，播放器使用官方頻道 2026-12-14 公開的完整 MV。原文取自該 MV 已發布的日文字幕，共 28 句，啟用逐句高亮、跟隨及點句跳轉。LRC 只有開始時間，各句延續到下一句開始，末句不補結束時間，影片時差待逐句校正。
+- [提交 e54077d](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/e54077d5b00ba37b6b6ef2fc541dc442f8171425)：〈春が灯り〉提供振り仮名與羅馬拼音參考讀音，其中 9 個詞彙以本曲限定修正處理。中文翻譯與逐字卡拉 OK 時間仍待補，網站顯示待補狀態。〈こんにちはごきげんよう！〉維持隱藏。
 ## [**v3.3.1**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/7f9f1e3865952a940af3ae18cff03e1a5f2d6a96)
 
 2026-12-21 調整首頁海報、字體與導覽，採 PATCH 升版。
