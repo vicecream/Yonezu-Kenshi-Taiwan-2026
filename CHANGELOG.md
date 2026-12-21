@@ -2,7 +2,7 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
-## v3.3.1
+## [**v3.3.1**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/7f9f1e3865952a940af3ae18cff03e1a5f2d6a96)
 
 2026-12-21 調整首頁海報、字體與導覽，採 PATCH 升版。
 
