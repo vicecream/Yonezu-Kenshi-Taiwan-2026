@@ -2,6 +2,12 @@
 
 [專案說明](README.md) · [儲存庫](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026) · [歷史封存](archive/fujii-kaze-2026/README.md)
 
+## v3.3.5
+
+2026-12-21 補齊〈春が灯り〉逐字卡拉 OK 時間，採 PATCH 升版。
+
+- [PR #15](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/pull/15) 〈春が灯り〉全曲 28 句、369 個字詞可隨播放進度反白。依官方 MV 的日文字幕與分離人聲自動對齊，保留演唱停頓與間奏，繁中字幕維持不變。逐字時間仍待人工聽校。
+
 ## [**v3.3.4**](https://github.com/vicecream/Yonezu-Kenshi-Taiwan-2026/commit/954c8837a74432c4f7c991e3af3209c5d8366893)
 
 2026-12-21 更新逐字卡拉 OK 時間與雙聲部校對預覽，採 PATCH 升版。
